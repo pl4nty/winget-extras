@@ -12,7 +12,7 @@
 		"manifests:move": "bun scripts/move-package.ts"
 	},
 	"dependencies": {
-		"@ai-sdk/groq": "4.0.86",
+		"@ai-sdk/groq": "4.0.87",
 		"anthelion": "github:UnownPlain/anthelion-external#2b4491050bf74234cda50ac9fbda92317ae69e9f",
 		"fflate": "0.8.3",
 		"unicode-case-folding": "1.1.2"
