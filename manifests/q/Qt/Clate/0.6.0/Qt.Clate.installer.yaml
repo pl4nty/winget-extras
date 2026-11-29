@@ -6,8 +6,8 @@ PackageVersion: 0.6.0
 InstallerType: exe
 Scope: user
 InstallerSwitches:
-  Silent: install --disable-telemetry
-  SilentWithProgress: install --disable-telemetry
+  Silent: install --accept-licenses --default-answer --confirm-command --disable-telemetry
+  SilentWithProgress: install --accept-licenses --default-answer --confirm-command --disable-telemetry
   InstallLocation: --install-folder "<INSTALLPATH>"
 ReleaseDate: 2026-10-26
 Installers:
