@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.0
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: KDE.Merkuro
-PackageVersion: '6719'
+PackageVersion: '6886'
 PackageLocale: en-US
 Publisher: KDE
 PackageName: Merkuro

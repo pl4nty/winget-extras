@@ -162,82 +162,82 @@ checksum = "sha256:3c081c73865e7a3453a9d514cc2ba3d699880621bcf67bb17241ff5194cb1
 url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline.zip"
 
 [[tools."github:unpn-org/Komac"]]
-version = "0.0.87"
+version = "0.0.88"
 backend = "github:unpn-org/Komac"
 
 [tools."github:unpn-org/Komac".options]
 matching_regex = "^komac-"
 
 [tools."github:unpn-org/Komac"."platforms.linux-arm64"]
-checksum = "sha256:4cda8f8f1a6297aa649e0fcecbc5af3c282a71091dc55a241763b8c0a674af7c"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-aarch64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883639"
+checksum = "sha256:bd9777ab020caabeaa0a1abbe5dba27450a987c51ec6ac26d779ed81de77ffce"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-aarch64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489173"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.linux-arm64-musl"]
-checksum = "sha256:4cda8f8f1a6297aa649e0fcecbc5af3c282a71091dc55a241763b8c0a674af7c"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-aarch64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883639"
+checksum = "sha256:bd9777ab020caabeaa0a1abbe5dba27450a987c51ec6ac26d779ed81de77ffce"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-aarch64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489173"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.linux-x64"]
-checksum = "sha256:6f430abef6a9851b8104f5ef29afc99f6bd851ed75bddff1028d2f15264fc28d"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883663"
+checksum = "sha256:c2a2493cab72d3d217034444218becb738b83d23e66966b0530618eb8b8dad7c"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489231"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.linux-x64-baseline"]
-checksum = "sha256:6f430abef6a9851b8104f5ef29afc99f6bd851ed75bddff1028d2f15264fc28d"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883663"
+checksum = "sha256:c2a2493cab72d3d217034444218becb738b83d23e66966b0530618eb8b8dad7c"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489231"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.linux-x64-musl"]
-checksum = "sha256:6f430abef6a9851b8104f5ef29afc99f6bd851ed75bddff1028d2f15264fc28d"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883663"
+checksum = "sha256:c2a2493cab72d3d217034444218becb738b83d23e66966b0530618eb8b8dad7c"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489231"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:6f430abef6a9851b8104f5ef29afc99f6bd851ed75bddff1028d2f15264fc28d"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883663"
+checksum = "sha256:c2a2493cab72d3d217034444218becb738b83d23e66966b0530618eb8b8dad7c"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489231"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.macos-arm64"]
-checksum = "sha256:a83cea070b9e0e32cea5f1c7f695089a0ef377339e38faec1866269dae49a3ad"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-aarch64-apple-darwin.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883612"
+checksum = "sha256:2a8a523ba1abe4c2d4640d855e2c896c13833d3680587bb21ae64bb14702266f"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-aarch64-apple-darwin.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489130"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.macos-x64"]
-checksum = "sha256:60a3c7a585e2af3acb4524d732973de2ddc5038234ccbc99ec38c152487ba19c"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-apple-darwin.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883654"
+checksum = "sha256:2e832621aa2df9300ee91bd34118779e2493e0b610a12abbbf364145f3900d98"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-apple-darwin.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489177"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.macos-x64-baseline"]
-checksum = "sha256:60a3c7a585e2af3acb4524d732973de2ddc5038234ccbc99ec38c152487ba19c"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-apple-darwin.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883654"
+checksum = "sha256:2e832621aa2df9300ee91bd34118779e2493e0b610a12abbbf364145f3900d98"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-apple-darwin.tar.zst"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489177"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.windows-arm64"]
-checksum = "sha256:cd03106e1b38f032a966bbec282e3a23895316b638093fca2806ed9e6acfaa33"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-aarch64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883627"
+checksum = "sha256:1b2b5799edebb954f8c144f7cd7924e6470ae41b2f68242842c75fd94179e650"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-aarch64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489131"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.windows-x64"]
-checksum = "sha256:44e8722d2f95fe537b628c30985ca526aa12151bec06f8cc0eb97396e8c323db"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883657"
+checksum = "sha256:f6a2eb64390c99977c34f29c3c0da158121ea4f26f62e81a012dfcc9002bb306"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489182"
 provenance = "github-attestations"
 
 [tools."github:unpn-org/Komac"."platforms.windows-x64-baseline"]
-checksum = "sha256:44e8722d2f95fe537b628c30985ca526aa12151bec06f8cc0eb97396e8c323db"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.87/komac-0.0.87-x86_64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/773883657"
+checksum = "sha256:f6a2eb64390c99977c34f29c3c0da158121ea4f26f62e81a012dfcc9002bb306"
+url = "https://github.com/unpn-org/Komac/releases/download/v0.0.88/komac-0.0.88-x86_64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/794489182"
 provenance = "github-attestations"
 
 [[tools.rclone]]
