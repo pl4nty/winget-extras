@@ -7,5 +7,6 @@
 	},
 	"urls": [
 		"https://cdn.kde.org/ci-builds/pim/merkuro/master/windows/merkuro-master-{version}-windows-cl-msvc2022-x86_64.exe"
-	]
+	],
+	"replace": true
 }
