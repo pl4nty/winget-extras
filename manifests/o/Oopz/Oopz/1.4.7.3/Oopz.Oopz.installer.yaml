@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Oopz.Oopz
+PackageVersion: 1.4.7.3
+InstallerType: nullsoft
+Scope: user
+ReleaseDate: 2026-11-13
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloadcdn.oopz.cn/release/147/oopz_setup_v1.4.7.3.exe
+  InstallerSha256: 347B1329D1C0B5725AD9BA0A8577CCD36E24E634047C1818DD682C40786AF071
+ManifestType: installer
+ManifestVersion: 1.28.0
