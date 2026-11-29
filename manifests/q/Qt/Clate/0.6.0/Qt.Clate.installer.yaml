@@ -5,10 +5,8 @@ PackageIdentifier: Qt.Clate
 PackageVersion: 0.6.0
 InstallerType: exe
 Scope: user
-InstallerSwitches:
-  Silent: install --accept-licenses --default-answer --confirm-command --disable-telemetry
-  SilentWithProgress: install --accept-licenses --default-answer --confirm-command --disable-telemetry
-  InstallLocation: --install-folder "<INSTALLPATH>"
+InstallModes:
+- interactive
 ReleaseDate: 2026-10-26
 Installers:
 - Architecture: x64
