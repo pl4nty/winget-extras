@@ -141,13 +141,21 @@ function Use-OwnSource {
     winget source add --name $SourceName --type Microsoft.PreIndexed.Package --arg $SourceUrl --accept-source-agreements
     winget source remove --name winget
 }
+function Install-Dependencies {
+    $process = Start-Process winget -ArgumentList $dependencyArgs -PassThru -NoNewWindow
+    if ($process.WaitForExit(5 * 60 * 1000)) { return $process.ExitCode }
+    # Interactive-only dependencies never finish a silent install
+    taskkill /T /F /PID $process.Id | Out-Null
+    Write-Host 'Dependency install timed out, continuing without it'
+    0
+}
 if ($dependencyArgs) {
-    winget @dependencyArgs
-    if ($LASTEXITCODE -and $SourceUrl) {
+    $exitCode = Install-Dependencies
+    if ($exitCode -and $SourceUrl) {
         Use-OwnSource
-        winget @dependencyArgs
+        $exitCode = Install-Dependencies
     }
-    if ($LASTEXITCODE) { throw "Dependency install failed with exit code $LASTEXITCODE" }
+    if ($exitCode) { throw "Dependency install failed with exit code $exitCode" }
 }
 $installer = Start-Process winget -ArgumentList $wingetArgs -PassThru -NoNewWindow
 # 2GB+ zips like Cinebench need longer than 2 mins to extract
