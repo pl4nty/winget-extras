@@ -5,7 +5,14 @@ PackageIdentifier: Oopz.Oopz
 PackageVersion: 1.4.7.3
 InstallerType: nullsoft
 Scope: user
+ProductCode: oopz
 ReleaseDate: 2026-11-13
+AppsAndFeaturesEntries:
+- Publisher: 绍兴未来山海科技有限公司
+  ProductCode: oopz
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\oopz'
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloadcdn.oopz.cn/release/147/oopz_setup_v1.4.7.3.exe
