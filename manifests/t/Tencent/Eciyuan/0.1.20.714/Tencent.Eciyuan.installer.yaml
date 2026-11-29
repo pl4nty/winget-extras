@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tencent.Eciyuan
+PackageVersion: 0.1.20.714
+InstallerType: exe
+Scope: user
+InstallModes:
+- interactive
+UpgradeBehavior: install
+ProductCode: com.tencent.Eciyuan
+ReleaseDate: 2026-11-25
+ElevationRequirement: elevationRequired
+Installers:
+- Architecture: x64
+  InstallerUrl: https://material.eprj.qq.com/scripts/channels/eciyuan-installer-0.1.20.714_100100100.exe
+  InstallerSha256: 924B9E21F7C230F9B50F828C7AFDE06BB0162CC22642562D675FFE78C847AD61
+ManifestType: installer
+ManifestVersion: 1.28.0
