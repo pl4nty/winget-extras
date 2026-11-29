@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.17.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Features
+  - feat(rules): select rules per target with the include rules option by @dyoshikawa in #4017
+  - feat(rules): add preserveUnmanagedRuleContent to keep hand edits in root rule files by @dyoshikawa in #4019
+  - feat(config): add preserveUnownedSkills to keep unmanaged skills under --delete by @dyoshikawa in #4018
+
+  Fixes
+  - fix: security follow-ups from the 2026-11-26 issue run (skills allowlist, Devin fail-closed, Codex .git) by @dyoshikawa in #4020
+
+  CI and dependencies
+  - ci(publish): require the release PR to be merged before npm publish by @dyoshikawa in #3989
+  - ci: remove the unused draft-release workflow and its unpinned opencode install by @dyoshikawa in #3988
+  - ci(cicd-sensor): bump the pinned agent to v0.0.49 by @dyoshikawa in #3990
+  - chore(deps): Bump the all-dependencies group across 1 directory with 69 updates by @dependabot in #4013
+  - chore(deps): Bump the major-dependencies group with 5 updates by @dependabot in #4014
+  - ci(deps): Bump jdx/mise-action from 5.2.10 to 5.3.0 in the all-actions group by @dependabot in #4011
+  - ci(deps): Bump sigstore/cosign-installer from 4.1.3 to 4.1.4 in /.github/actions/cicd-sensor in the all-actions group by @dependabot in #4012
+
+  Contributors
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v43.17.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
