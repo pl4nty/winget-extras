@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Qt.Clate
+PackageVersion: 0.6.0
+InstallerType: exe
+Scope: user
+InstallerSwitches:
+  Silent: install --disable-telemetry
+  SilentWithProgress: install --disable-telemetry
+  InstallLocation: --install-folder "<INSTALLPATH>"
+ReleaseDate: 2026-10-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.qt.io/hubfs/Clate/clate-0.6.0-windows-x86_64.exe
+  InstallerSha256: A43B1A1B6482BBA62D07A051FD020D149F7C7A5585EF0FEBCAC6091EE5C6F05A
+ManifestType: installer
+ManifestVersion: 1.28.0

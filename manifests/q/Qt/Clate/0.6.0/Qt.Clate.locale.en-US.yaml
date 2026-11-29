@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Qt.Clate
+PackageVersion: 0.6.0
+PackageLocale: en-US
+Publisher: The Qt Company Oy
+PublisherUrl: https://www.qt.io/
+PublisherSupportUrl: https://www.qt.io/qt-support/
+PrivacyUrl: https://www.qt.io/terms-conditions/privacy-policy
+PackageName: Clate
+PackageUrl: https://www.qt.io/design/clate
+License: Proprietary
+LicenseUrl: https://www.qt.io/terms-conditions
+ShortDescription: AI-native UX design tool for embedded and HMI applications.
+Description: Clate is the first AI-native UX design tool for crafting the full user experience of embedded and HMI applications, without writing code.
+Moniker: clate
+Tags:
+- design
+- embedded
+- hmi
+- qt
+- ui
+- ux
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://doc.qt.io/clate/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
