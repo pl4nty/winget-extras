@@ -6,8 +6,8 @@ PackageVersion: 0.1.20.714
 InstallerType: exe
 Scope: user
 InstallerSwitches:
-  Silent: --silent
-  SilentWithProgress: --silent
+  Silent: /S /silent /quiet /verysilent --quiet -s -q
+  SilentWithProgress: /S /silent /quiet /verysilent --quiet -s -q
 UpgradeBehavior: install
 ProductCode: com.tencent.Eciyuan
 ReleaseDate: 2026-11-25
