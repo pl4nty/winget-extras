@@ -5,6 +5,8 @@ PackageIdentifier: Oopz.Oopz
 PackageVersion: 1.4.7.3
 InstallerType: nullsoft
 Scope: user
+InstallModes:
+- interactive
 ProductCode: oopz
 ReleaseDate: 2026-11-13
 AppsAndFeaturesEntries:
