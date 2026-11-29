@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Tencent.Eciyuan
+PackageVersion: 0.1.20.714
+PackageLocale: en-US
+PackageName: Eciyuan
+License: Proprietary
+ShortDescription: Tencent's AI game companion desktop client that runs alongside PC games and talks to the player as a character companion.
+Tags:
+- ai
+- companion
+- gaming
+ManifestType: locale
+ManifestVersion: 1.28.0
