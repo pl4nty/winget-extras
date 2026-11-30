@@ -1,0 +1,178 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ryanbr.fop-rs
+PackageVersion: 6.3.0
+PackageLocale: en-NZ
+Publisher: FanboyNZ
+PublisherUrl: https://github.com/ryanbr
+PublisherSupportUrl: https://github.com/ryanbr/fop-rs/issues
+PackageName: Filter Orderer and Preener
+PackageUrl: https://github.com/ryanbr/fop-rs
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/ryanbr/fop-rs/blob/HEAD/LICENSE
+ShortDescription: A Rust port of the EasyList FOP tool for sorting and cleaning ad-blocking filter lists.
+Description: |
+  A Rust port of the EasyList FOP tool for sorting and cleaning ad-blocking filter lists.
+
+  Features
+  - Filter sorting: Alphabetically sorts blocking rules and element hiding rules
+  - Domain combining: Merges rules with identical selectors/patterns but different domains
+  - Option normalization: Converts uBO-specific options to standard ABP format (can be disabled)
+  - Wildcard cleanup: Removes unnecessary wildcards from filters
+  - Validation: Removes invalid/overly-broad rules (TLD-only, too short, etc.)
+  - Git integration: Commit changes directly to repositories (can be disabled)
+  - easylist_adservers.txt validation: Ensures rules start with | or /
+  - :has-text() merging: Combines rules with same base selector into single regex
+  - Parallel processing: Processes files in parallel via Rayon, using up to 8 worker threads. Past that, extra workers mostly buy memory rather than speed; set --threads=N (or RAYON_NUM_THREADS) to override.
+Moniker: fop-rs
+Tags:
+- adblockers
+- adblocking
+- easylist
+- easyprivacy
+- filter-lists
+- filter-orderer-and-preener
+ReleaseNotes: |-
+  - --add-timestamp= stamps the files it names and no others. It had become a
+    single global flag -- true as soon as anything was named -- which the sort
+    then applied to every file it wrote, so naming one list rewrote
+    ! Last modified in all of them. That is the same silent publish as the
+    checksum bug by another route: a file handed a fresh timestamp, with no
+    checksum pass of its own, goes out carrying a checksum for its previous text.
+    Both options resolve through one file_named helper now, by file name or
+    path suffix, as --add-checksum= already did; a [filename] section is
+    unaffected, having always been scoped to its file.
+  - Tests run the built binary where the behaviour lives in main.rs's own
+    wiring. Which file a named option resolves to, and which passes open, sit
+    inside process_location and its closures, out of reach of the unit tests --
+    and mutations there survived a suite that covered every helper they call.
+    Reverting either fix above now fails tests/cli.rs.
+  - A [filename] section asking for add-checksum is honoured on its own. It
+    was parsed and then dropped: the pass that writes checksums only opened for a
+    file named on the command line or in the global list, and the test for
+    overrides sat inside that pass, where it never ran. The two options are
+    written in different places -- the timestamp inside the sort, the checksum
+    only afterwards -- so a file with both came out carrying a fresh
+    ! Last modified and a checksum for the text before it. That fails
+    validation, in the published list, with nothing said: EasyListHebrew escaped
+    it only because their workflow calls --add-checksum= again afterwards, a
+    call that looked redundant and was not. The sort is told as well, so it stops
+    advising that add-checksum = true be added to a file that already has it.
+  - The documented config example covers every setting FOP reads. Eight were
+    missing -- check-rules-on-add, remove-bad-rules,
+    remove-non-domain-on-add, disable-ignored, ignore-all-but,
+    localhost-files, limited-quiet and parse-adguard-files -- seven of them
+    documented as command-line flags only, so a reader had no way to know they
+    belong in .fopconfig too, and the last not documented at all. A test now
+    reads the ini block out of README.md and checks each key against the table,
+    because a misspelling in the documentation is worse than an omission: it gets
+    copied, does nothing, and says so only through a warning the reader has to
+    notice.
+    Nine more followed on a second look: min-rule-length and
+    ignore-line-minimum, the three conversion options, add-checksum and
+    add-timestamp, git-binary and output-diff. The first audit had searched
+    the whole file for each name and found min-rule-length in the flag table,
+    which answered "is it mentioned" rather than "is it where a reader would
+    look", so the test checks both directions now: a documented setting FOP does
+    not read, and a setting FOP reads that the example leaves out. The example
+    covers all 61. add-checksum and add-timestamp say outright that they take
+    file names globally and booleans only in a [filename] section, since a bare
+    add-checksum = true names a file called "true" and does nothing.
+  - --min-rule-length=N and min-rule-length set how many characters a rule
+    must have to be kept. The floor was hardcoded at 3 -- ##a, */* and /a/
+    are all valid at that length -- and now it is a number, settable globally or
+    under a [filename] section, with 0 meaning no floor, as
+    --ignore-line-minimum already asked for. The default is unchanged, so
+    nothing moves unless the number is.
+    Raising it removes rules, each removal reported, and the cost climbs quickly:
+    over easylist's 201,258 rules a floor of 5 drops t.me, 6 drops at.ua and
+    wp.pl as well, 7 drops sixteen, and 8 drops 217 -- among them real ad-id
+    patterns like /72890-. Bounded at 64 so a mistyped value cannot empty a
+    list. A value that is not a whole number is ignored, as threads is.
+  - A misspelled .fopconfig setting is reported instead of ignored. Every key
+    FOP reads is listed in one table, and anything else in the file -- at the top
+    level or in a [filename] section -- is named once after the config is read:
+    Ignoring 4 unrecognised setting(s) in .fopconfig: [l.txt] no-sorts, ignoredir, no-combine-hastext, sort-by-domains. Silence was the wrong answer
+    for a hand-written file: no-combine-hastext leaves the has-text merge on
+    and sort-by-domains leaves the order alone, while the reader believes
+    otherwise. It warns and continues, so a config carrying a key for a newer FOP
+    still runs, and a correct key beside a typo still applies. The table is kept
+    level with the code by a test that extracts the keys from main.rs itself, and
+    dropping an entry fails to compile on the array length before that test even
+    runs. ; counts as a comment now alongside # -- it never set anything, a
+    ; note = x line being read as a key called "; note" and dropped, but
+    reporting unknown keys would have told anyone used to INI files that their
+    comment was a bad setting.
+  - --show-config no longer blocks when nothing is watching. It ended with
+    "Press Enter to continue...", which made it unusable from a script -- it hung
+    until stdin closed, in a git repository or out of one, with --no-commit or
+    without. The pause is now gated on an interactive stdin: 124 under timeout
+    before, 0 now, and no prompt in piped output.
+  - Two lists sharing a stem no longer race on the file the sort writes through.
+    It was filename.with_extension("temp"), so a.txt and a.list both became
+    a.temp -- and with more than one extension in file-extensions the two are
+    sorted in parallel, on that one path. Measured at 20k lines each: one of the
+    pair was left unsorted in all six runs, and in one run content crossed
+    between the two files. Appending instead gives a.txt.temp, unique per file,
+    and keeps the temp extension the walker skips. The default is a single
+    extension, so a list set like easylist was never exposed.
+  - The unsettled-sort warning tells a two-result cycle from a sort still on the
+    move. It claimed "another run will change it again", which is wrong for the
+    shape that actually occurs: Eyeo's exception snapshot alternates between two
+    orders, so four passes land back on the same one and five consecutive runs
+    wrote identical bytes. It now says the order is arbitrary rather than
+    unsettled, and names sort-by-domain = true, which stops it.
+    The cause, found by dumping each pass: the pre-merge sort keys on the line
+    with its domain list stripped, so every rule sharing a selector ties, and a
+    stable sort leaves them in arrival order. combine_filters merges adjacent
+    lines only, so which rules merge depends on that order -- and without
+    sort-by-domain no later sort imposes a total order, so the dependence
+    carries into the next pass. Two #@# rules with domain lists of 584KB and
+    52KB drift eight and ten lines each pass, byte-identical, which is what
+    proves the order is not a function of the content. The sort itself is
+    unchanged: fixing that means tie-breaking the pre-merge sort on the whole
+    line, which would re-order every tie group in every list FOP touches.
+  - The cosmetic typo fixes skip a slash-delimited regex rule. Inside one, #,
+    , and .. are regex syntax: uAssets carries a $doc rule whose pattern
+    ends \/#[A-Z][a-z]{5,}@[a-z]+\.com$/, and the single-# fix read the
+    #[A-Z] as a cosmetic rule missing its second # and rewrote it to ##,
+    corrupting a live rule. fix_double_separator already carried that guard;
+    it is now one is_regex_rule both use, and a regex rule's options are still
+    checked -- only its pattern is off limits.
+  - The wrong-domain-separator fix only looks at the options. The | it keys on
+    was meant to continue a domain= list, but || opens a network rule's host
+    anchor too, so a comma anywhere in a pattern was rewritten: AdGuard's own
+    list carries @@||cloudssh.us,kissmanga.in^$generichide, which matches
+    nothing because a hostname cannot hold a comma, and the "repair" to
+    |kissmanga.in was just as dead. A comma in a query string went the same
+    way.
+  - Both were found by running the scan over current sources rather than
+    reasoning about it: 189 AdGuard filter files and 35 uAssets files (387k
+    lines, 17.6k scriptlet rules) now draw one claim between them, and it is a
+    real typo -- odstranitvirus.cz,,utanvirus.se in uAssets' badware.txt.
+  - The double-comma fix no longer rewrites scriptlet arguments. It ran over the
+    whole rule although its own note said "in domain list", so a comma run after
+    the cosmetic separator -- where a comma is data, not a separator -- was
+    collapsed: ##+js(aeld,, adb) became ##+js(aeld, adb), which moves adb
+    from the handler pattern to the event type. uBO compiles the type anchored,
+    so only an event literally named adb would match and the rule goes quiet.
+    All seven such rules in this repo's own fixtures were being rewritten, among
+    them a positional gap in trusted-click-element and comma runs inside
+    trusted-set-cookie values. Escaped commas are left alone too: \, is a
+    literal inside a value, so a run containing one was never a doubled
+    separator. A genuine domain,,domain list is still repaired, in every
+    cosmetic variant.
+  - The typo scan says nothing when it finds nothing. With fix-typos = true in
+    .fopconfig the scan runs on every publish and the lists are clean nearly
+    every time, so "No typos found" was a line per run -- around 250 a day in
+    easylist -- announcing that nothing had happened. The count is still printed
+    when something was fixed, with the per-line before and after.
+  - The retry sequence as a whole now stops after half the time a FOP waiting for
+    the repository lock will sit through. Bounding each limit alone was not
+    enough: the fetch retry nests inside each push cycle, so the two multiply
+    rather than add, and push-retries = 20 with fetch-retries = 10 was a
+ReleaseNotesUrl: https://github.com/ryanbr/fop-rs/releases/tag/v6.3.0
+InstallationNotes: This package installs the AVX2 version for ≥~2015 x64 CPUs. A "Baseline" version for legacy CPUs, and an MSVC-PGO version deemed a trial by the app's dev, are also available from the Homepage.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

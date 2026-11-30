@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ryanbr.fop-rs
+PackageVersion: 6.3.0
+InstallerType: portable
+Commands:
+- fop
+ReleaseDate: 2026-11-30
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/ryanbr/fop-rs/releases/download/v6.3.0/fop-6.3.0-windows-x86_32.exe
+  InstallerSha256: 1A9CD9C4BEF6FEE7CE71BC760C09AEBE82B6A4484797F6C86C0D58E6B4CBF5BB
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+      MinimumVersion: 14.51.36247.0
+- Architecture: x64
+  InstallerUrl: https://github.com/ryanbr/fop-rs/releases/download/v6.3.0/fop-6.3.0-windows-x86_64-v3.exe
+  InstallerSha256: 38EB42F4897C59B3E3CFBE1DA01C160D36CBC7CB42561B634D5FACD65A7E3E63
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+      MinimumVersion: 14.51.36247.0
+- Architecture: arm64
+  InstallerUrl: https://github.com/ryanbr/fop-rs/releases/download/v6.3.0/fop-6.3.0-windows-arm64-v2.exe
+  InstallerSha256: BB5B6814EC1AF719A2D8665126CD96A7F6E73D934E02E98349BF9A32998B99B0
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+      MinimumVersion: 14.51.36247.0
+ManifestType: installer
+ManifestVersion: 1.28.0
