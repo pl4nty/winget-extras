@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Lenovo.RescueSmartAssistant
+PackageVersion: 7.7.3.12
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+ProductCode: Rescue and Smart Assistant
+ReleaseDate: 2026-12-01
+AppsAndFeaturesEntries:
+- DisplayName: Software Fix
+  ProductCode: Rescue and Smart Assistant
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Software Fix'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.lenovo.com/consumer/mobiles/software_fix_v7.7.3.12_setup.exe
+  InstallerSha256: 80B20509834A1E34828FE0AEDE1E8D038AE8A159B224F6871DDCFDBD117E0E71
+ManifestType: installer
+ManifestVersion: 1.28.0
