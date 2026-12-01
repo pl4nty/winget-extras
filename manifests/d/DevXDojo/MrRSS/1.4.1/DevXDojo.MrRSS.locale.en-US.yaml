@@ -1,0 +1,66 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevXDojo.MrRSS
+PackageVersion: 1.4.1
+PackageLocale: en-US
+Publisher: DevXDojo
+PublisherUrl: https://github.com/DevXDojo
+PublisherSupportUrl: https://github.com/DevXDojo/MrRSS/issues
+PackageName: MrRSS
+PackageUrl: https://github.com/DevXDojo/MrRSS
+License: GPL-3.0-only
+LicenseUrl: https://github.com/DevXDojo/MrRSS/blob/main/LICENSE
+Copyright: © Ch3nyang.
+ShortDescription: Desktop RSS feed reader.
+Moniker: mrrss
+Tags:
+- ai
+- atom
+- feed-reader
+- feeds
+- rss
+- rss-reader
+ReleaseNotes: |-
+  English
+
+  Added
+  - Search saved articles offline with keywords or natural-language queries, and find related articles from your subscriptions while reading.
+  - Find settings by name or by describing what you want to do. Search results open the matching controls, and the search page surfaces frequently used settings.
+  - Choose from five accent colors in both light and dark modes.
+  - Discover feeds from links in recent articles, preview recent posts, and rank candidates by topic similarity. MrRSS can suggest an existing category when you subscribe.
+  - Choose the articles for an AI reading report, preview the source passages, and follow citations with quotes checked against the source text.
+
+  Changed
+  - Reorganize Settings with more compact controls and a horizontal tab bar on narrow screens. AI profile and rule editors ask before discarding changes, and the data directory controls show pending moves in place.
+  - Show a reading activity chart in Statistics and group version, update, and feedback actions on the About page.
+  - Use consistent layouts and keyboard focus across dialogs and menus. Organize subscription, AI profile, and rule forms into tabs and highlight incomplete conditions before saving.
+  - Align the feed and article search bars, preview and reorder article toolbar actions, and show the affected list before marking articles as read in bulk.
+  - Rank AI-assisted search results locally and fall back to local results when the AI service is unavailable or over quota. Use more context for translations, article chat, and long summaries, and use provider-reported token counts when available.
+
+  Fixed
+  - Keep distinct RSS articles that share a page address. Refreshing an affected feed restores articles still in the feed. (#1315)
+  - Require a new API key to test an AI endpoint on a different origin from the saved profile.
+
+  中文
+
+  新增
+  - 可用关键词或自然语言离线搜索本地文章，阅读时也可以从订阅中找到相关文章。
+  - 可按名称搜索设置，或直接描述想做的事。搜索结果可跳转到对应控件，搜索页也会展示常用设置。
+  - 新增五种主题色，适用于浅色和深色模式。
+  - 从近期文章的外链中发现订阅源，预览最近发布的文章，并按主题相关度排序。添加订阅时可使用推荐的已有分类。
+  - 生成 AI 阅读报告前可挑选文章并预览取材段落。报告引文会与原文核对，并可跳转到对应来源。
+
+  变更
+  - 设置控件布局更紧凑，窄窗口使用横向标签栏。编辑 AI 配置或规则时，丢弃未保存的改动前会提示确认。数据目录一栏可直接查看待执行的迁移。
+  - 统计页新增阅读趋势图，「关于」页集中展示版本、检查更新和反馈入口。
+  - 统一弹窗和菜单的布局及键盘焦点行为。订阅、AI 配置和规则表单按标签组织，条件未填完整时会定位到对应项。
+  - 对齐订阅和文章搜索栏。可预览并调整文章工具栏操作顺序，批量标记已读前会显示受影响的列表范围。
+  - AI 搜索在本地排序，服务不可用或超出额度时显示本地匹配结果。AI 翻译、文章对话和长文摘要会保留更多上下文，AI 用量优先采用服务返回的 Token 数。
+
+  修复
+  - 保留共用页面链接的不同 RSS 文章。刷新受影响的订阅可恢复仍在源中的文章。 (#1315)
+  - 测试与已保存配置不同源的 AI 接口时，须重新输入 API Key。
+ReleaseNotesUrl: https://github.com/DevXDojo/MrRSS/releases/tag/v1.4.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
