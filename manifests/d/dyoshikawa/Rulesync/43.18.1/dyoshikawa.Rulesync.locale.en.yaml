@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.18.1
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Fixes
+  - rulesync convert now honours preserveUnownedMcpServers and preserveUnownedHooks from rulesync.jsonc, as generate does, so converting into an existing .codex/config.toml or hooks file keeps the entries Rulesync did not write when the options are on. The convert reference lists the options it reads. (#4034)
+  - The fold-root overwrite warning now also fires when a fold target's appended localRoot body is lost because a later target overwrites the shared root file without it (for example pi,rovodev). A later writer that appends the same body stays quiet. (#4034)
+  - Docs: the OpenCode V2 postToolUse note now says that the 1 MiB stderr cap and the background-output cut-off apply on the Bun CLI path only. (#4034)
+
+  Contributors
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v43.18.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
