@@ -2,11 +2,11 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: KDE.Cantor
-PackageVersion: 26.12.2658
+PackageVersion: 26.12.2673
 InstallerType: nullsoft
 Scope: machine
 ProductCode: cantor
-ReleaseDate: 2026-11-21
+ReleaseDate: 2026-11-30
 AppsAndFeaturesEntries:
 - DisplayVersion: release/26.12
   ProductCode: cantor
@@ -14,7 +14,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\cantor'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://cdn.kde.org/ci-builds/education/cantor/release-26.12/windows/cantor-release_26.12-2658-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 28288A2F38F16AD1092E0B2DB9CD949E6982EA64AFC7108AD95E69F1C4CFD438
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/cantor/release-26.12/windows/cantor-release_26.12-2673-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: 8C2F9B661E8E03C264B63D91B48BD77E838AFDBD770D8E69C68BB002906AEA13
 ManifestType: installer
 ManifestVersion: 1.28.0
