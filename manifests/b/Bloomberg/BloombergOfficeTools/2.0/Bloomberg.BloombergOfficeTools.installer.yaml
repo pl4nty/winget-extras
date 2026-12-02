@@ -1,4 +1,4 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Bloomberg.BloombergOfficeTools
@@ -12,11 +12,11 @@ InstallerSwitches:
 Dependencies:
   PackageDependencies:
   - PackageIdentifier: Bloomberg.BloombergTerminal
-ReleaseDate: 2026-10-29
+ReleaseDate: 2026-12-01
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x64
-  InstallerUrl: https://bdn-ak-ssl.bloomberg.com/software/trv/bxla94_3_52.exe
-  InstallerSha256: D02B74CC4D932C2BA5FAB22B46AF1FAD5D7E0013F68A81855CFF9766700696ED
+  InstallerUrl: https://bdn-ak-ssl.bloomberg.com/software/trv/bxla95_5_52.exe
+  InstallerSha256: 525551B0B5BBDC7FC5D92B04BF3508A39B1EE6CEA9346A72FE965D3B367629BA
 ManifestType: installer
 ManifestVersion: 1.28.0
