@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PFU.ScanSnapHome
+PackageVersion: 4.2.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+InstallerSwitches:
+  Silent: /s
+  SilentWithProgress: /s
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1150
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1201
+  ReturnResponse: diskFull
+- InstallerReturnCode: 1203
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x86
+  InstallerUrl: https://origin.pfultd.com/downloads/ss/sshinst/w-420/WinSSHOfflineInstaller_4_2_0.exe
+  InstallerSha256: 66BF7A37C82228B18AEBEB72E63CE4B217A53C71518FDCA7D057BD71110E46E5
+ManifestType: installer
+ManifestVersion: 1.28.0
