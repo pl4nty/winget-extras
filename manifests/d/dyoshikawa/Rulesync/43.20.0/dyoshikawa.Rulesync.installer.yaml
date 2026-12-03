@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.20.0
+InstallerType: portable
+Commands:
+- rulesync
+ReleaseDate: 2026-12-03
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dyoshikawa/rulesync/releases/download/v43.20.0/rulesync-windows-x64.exe
+  InstallerSha256: 7A7249D6B7688EF1E7A6BC3BAC57205DA4F816BB2496F4161A31908CE9FCD17E
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.20.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Features
+  - The grokcli target is renamed to grokbuild (display name "Grok Build"), following xAI's product name. grokcli keeps working as a deprecated alias everywhere a target name is read (CLI flags, rulesync.jsonc, frontmatter targets, MCP server targets, tool-scoped config blocks and the programmatic API) and prints a deprecation warning once. Generated files are unchanged. by @dyoshikawa in #4085
+
+  Fixes
+  - Target alias rewriting skips prototype-pollution keys, and the grokcli alias is resolved in command/subagent sections, MCP server targets and gitignore entries. by @dyoshikawa in #4085
+  - Hooks: generate now warns when a commandRegex filter is dropped for a target that cannot represent it; kiro-ide warns about the CLI-only sessionEnd / subagentStop triggers; Codebuff import deduplicates plain-name matchers; the Zed always_confirm replacement behavior is documented. by @dyoshikawa in #4086
+
+  Contributors
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v43.20.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
