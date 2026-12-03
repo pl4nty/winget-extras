@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Bloomberg.BloombergOfficeTools
-PackageVersion: '2.0'
+PackageVersion: 95.5.52
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -18,5 +18,7 @@ Installers:
 - Architecture: x64
   InstallerUrl: https://bdn-ak-ssl.bloomberg.com/software/trv/bxla95_5_52.exe
   InstallerSha256: 525551B0B5BBDC7FC5D92B04BF3508A39B1EE6CEA9346A72FE965D3B367629BA
+  AppsAndFeaturesEntries:
+  - DisplayVersion: '2.0'
 ManifestType: installer
 ManifestVersion: 1.28.0
