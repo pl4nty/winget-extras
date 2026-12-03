@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Qualcomm.SoftwareCenter
+PackageVersion: 1.34.0
+InstallerType: exe
+InstallerSwitches:
+  Silent: -Silent
+  SilentWithProgress: -Silent
+ProductCode: Qualcomm Software Center
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: Qualcomm Software Center
+Installers:
+- Architecture: x86
+  InstallerUrl: https://softwarecenter.qualcomm.com/api/download/software/tools/Qualcomm_Software_Center/Windows/1.34.0/Qualcomm_Software_Center.1.34.0.Windows-x86.exe
+  InstallerSha256: 1716633AB9C45AE8EF3D079928E947EC4C7C2B8D2501F30999F7B4F9979CC8E8
+ManifestType: installer
+ManifestVersion: 1.28.0
