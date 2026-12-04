@@ -12,7 +12,7 @@
 		"manifests:move": "bun scripts/move-package.ts"
 	},
 	"dependencies": {
-		"@ai-sdk/groq": "4.0.88",
+		"@ai-sdk/groq": "4.0.90",
 		"anthelion": "github:UnownPlain/anthelion-external#a952dad23e5ce502fc99c3d96d080d7b9765fc80",
 		"fflate": "0.8.3",
 		"unicode-case-folding": "1.1.2"
@@ -22,6 +22,6 @@
 		"@types/bun": "1.4.5",
 		"oxfmt": "0.81.0",
 		"oxlint": "1.96.0",
-		"oxlint-tsgolint": "7.0.2008"
+		"oxlint-tsgolint": "7.0.2009"
 	}
 }
