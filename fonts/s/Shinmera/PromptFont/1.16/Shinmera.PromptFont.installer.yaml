@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Shinmera.PromptFont
+PackageVersion: '1.16'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: promptfont.otf
+ReleaseDate: 2026-12-04
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://codeberg.org/shinmera/promptfont/releases/download/v1.16/promptfont.zip
+  InstallerSha256: B89E1748210676876CD38C2239D93A525138A92155D75B06570F7429371F0F89
+ManifestType: installer
+ManifestVersion: 1.28.0

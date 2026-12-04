@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tencent.Eciyuan
+PackageVersion: 0.1.20.714
+PackageLocale: zh-CN
+Publisher: Tencent
+PublisherUrl: https://www.tencent.com/
+PackageName: 鹅次元
+PackageUrl: https://eciyuan.qq.com/
+License: 专有软件
+ShortDescription: 腾讯出品的 AI 游戏伙伴桌面客户端，在 PC 游戏旁以角色伙伴的身份陪你聊天、陪你玩。
+Moniker: eciyuan
+Tags:
+- ai
+- 游戏
+- 陪玩
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

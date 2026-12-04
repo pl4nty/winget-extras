@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.18.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Features
+  - feat(mcp): add preserveUnownedMcpServers to keep host-app Codex CLI servers by @dyoshikawa in #4028
+  - feat(rules): warn on diverging include selections for a shared root file by @dyoshikawa in #4029
+
+  Fixes
+  - fix(hooks): show an OpenCode V2 postToolUse command's exit-2 stderr to the model by @dyoshikawa in #4030
+  Thanks to @wei292224644 (#4025) and @Ygilany (#4027) for the reports.
+
+  Contributors
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v43.18.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

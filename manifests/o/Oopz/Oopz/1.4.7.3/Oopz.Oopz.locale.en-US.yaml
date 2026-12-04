@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Oopz.Oopz
+PackageVersion: 1.4.7.3
+PackageLocale: en-US
+Publisher: Shaoxing Weilai Shanhai Technology Co., Ltd.
+PublisherUrl: https://www.oopz.cn/
+PrivacyUrl: https://www.oopz.cn/agreement/privacy
+PackageName: Oopz
+PackageUrl: https://www.oopz.cn/
+License: Proprietary
+LicenseUrl: https://www.oopz.cn/agreement/service
+Copyright: © 2025 oopz.cn.
+ShortDescription: Game voice chat client with voice rooms, noise suppression, screen sharing, squads and communities.
+Moniker: oopz
+Tags:
+- chat
+- community
+- gaming
+- requires-interactive-installation
+- screen-sharing
+- voice
+- voice-chat
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

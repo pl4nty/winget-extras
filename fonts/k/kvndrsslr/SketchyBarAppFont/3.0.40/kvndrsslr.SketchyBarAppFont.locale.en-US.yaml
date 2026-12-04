@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: kvndrsslr.SketchyBarAppFont
+PackageVersion: 3.0.40
+PackageLocale: en-US
+Publisher: kvndrsslr
+PublisherUrl: https://github.com/kvndrsslr
+PublisherSupportUrl: https://github.com/kvndrsslr/sketchybar-app-font/issues
+Author: kvndrsslr
+PackageName: sketchybar-app-font
+PackageUrl: https://github.com/kvndrsslr/sketchybar-app-font
+License: CC0-1.0
+LicenseUrl: https://github.com/kvndrsslr/sketchybar-app-font/blob/HEAD/LICENSE
+ShortDescription: Ligature-based symbol font and application-icon mapping for SketchyBar.
+Description: sketchybar-app-font is a ligature-based symbol font for SketchyBar, inspired by simple-bar's use of community-contributed minimalistic application icons. It includes mappings from application names to icon ligatures.
+Moniker: sketchybar-app-font
+ReleaseNotes: |-
+  What's Changed
+  - Seerr by @wiggly-sheets in #595
+  - Fix svg using oslllo-svg-fixer to stop malformation during rendering by @wiggly-sheets in #596
+  - Fix Jellyseerr by @wiggly-sheets in #597
+  - Aurral by @wiggly-sheets in #598
+  - Beszel by @wiggly-sheets in #599
+  - Cleanuparr by @wiggly-sheets in #600
+  - Dashdot by @wiggly-sheets in #601
+  - Dispatcharr by @wiggly-sheets in #602
+  - Homarr by @wiggly-sheets in #603
+  - Homebridge by @wiggly-sheets in #604
+  - Holyarrs by @wiggly-sheets in #605
+  - i2p by @wiggly-sheets in #606
+  - Nginx Proxy Manager by @wiggly-sheets in #607
+  - Update Pi-hole mapping to include additional label by @wiggly-sheets in #608
+  - Portainer by @wiggly-sheets in #609
+  - Router by @wiggly-sheets in #610
+  - slskd by @wiggly-sheets in #611
+  - Update SVG content for tautulli icon by @wiggly-sheets in #612
+  - Yab by @wiggly-sheets in #613
+ReleaseNotesUrl: https://github.com/kvndrsslr/sketchybar-app-font/releases/tag/v3.0.40
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

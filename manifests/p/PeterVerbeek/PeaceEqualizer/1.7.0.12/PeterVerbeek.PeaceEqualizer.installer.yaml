@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PeterVerbeek.PeaceEqualizer
+PackageVersion: 1.7.0.12
+InstallerType: exe
+InstallModes:
+- interactive
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: EqualizerAPO.EqualizerAPO
+ReleaseDate: 2026-11-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/peace-equalizer-apo-extension/files/PeaceSetup.exe/download
+  InstallerSha256: 72B3759019931969A040DF573E79BE65045C990A9F7D22A4388DCCC7D4259C7B
+ManifestType: installer
+ManifestVersion: 1.28.0

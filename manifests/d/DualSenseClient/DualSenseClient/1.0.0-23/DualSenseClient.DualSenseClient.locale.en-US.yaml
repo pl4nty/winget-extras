@@ -1,0 +1,72 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DualSenseClient.DualSenseClient
+PackageVersion: 1.0.0-23
+PackageLocale: en-US
+Publisher: DualSenseClient
+PublisherUrl: https://github.com/DualSenseClient
+PublisherSupportUrl: https://github.com/DualSenseClient/DualSenseClient/issues
+PackageName: DualSenseClient
+PackageUrl: https://github.com/DualSenseClient/DualSenseClient
+License: GPL-3.0-only
+LicenseUrl: https://github.com/DualSenseClient/DualSenseClient/blob/main/LICENSE
+ShortDescription: Unlock the full DualSense experience on Windows & Linux.
+Description: "Unofficial DualSense client for Windows. Customize and monitor your PS5 DualSense controller: lighting, profiles, input monitoring, rumble, adaptive triggers, and audio to the controller's speaker and haptics."
+Moniker: dualsenseclient
+Tags:
+- adaptive-triggers-pc
+- controller-emulation
+- csharp
+- dotnet
+- dualsense
+- gamepad
+- gamepad-mapper
+- haptics
+- playstation-5
+- ps5
+- sony-dualsense
+- virtual-controller
+ReleaseNotes: |-
+  This is an automated pre-release build containing the latest changes from the main branch.
+  ⚠️ Warning: This is a development build and may contain bugs or incomplete features.
+  📝 Commit: 7823add
+  🌿 Branch: main
+  Changelog
+
+  Features
+  - dongle: Firmware update workflow (e55165a)
+  - dongle: Touchpad configuration section (52b87b4)
+  - gui: Explain when Linux emulation needs the helper (48c14fc)
+  - emulation: Attach Linux virtual controllers through the helper (d1e28fb)
+  - core: Add the Linux helper protocol and availability check (912b797)
+  - linux-helper: Attach and detach VHCI devices (161eb32)
+  - linux-helper: Parse and validate USB/IP attach requests (6c7900d)
+  - release: Publish Linux hiding helper as separate asset (6fa9b0f)
+  - hiding: Linux hiding helper (c8189aa)
+  - hiding: Linux hiding service and GUI integration (44d7260)
+  - hiding: Linux hiding protocol and identity (209bbee)
+  - audio: Route Linux audio forwarding through PipeWire (68cc98e)
+  - audio: Capture PipeWire application streams (75fc149)
+  - audio: Capture the PipeWire default sink (a7bcb79)
+  - audio: Add PipeWire topology and capture process (19bdc25)
+  - audio: Parse PipeWire graph data (d93e8d4)
+
+  Bug Fixes
+  - controllers: Retry transient HID read failures (7823add)
+  - controllers: Rescan dongles after same-path USB reconnects (b46a144)
+  - emulation: Dispose the Linux helper connection and surface attach errors (978e464)
+  - audio: Prefer the physical DualSense render endpoint (29e3e3a)
+  - emulation: Keep HID input reading off the emulation lock (6dbe00e)
+
+  Other
+  - lint: Enforce CRLF line endings across platforms (75172e3)
+  - linux-helper: Rename the hiding helper to LinuxHelper (47fb3c8)
+  - audio: Move Windows capture implementations into a Windows folder (ca06839)
+  - emulation: Cover Linux helper attachment paths (7f5b878)
+ReleaseNotesUrl: https://github.com/DualSenseClient/DualSenseClient/releases/tag/v1.0.0-23.7823add
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://dualsenseclient.github.io/DualSenseClient/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

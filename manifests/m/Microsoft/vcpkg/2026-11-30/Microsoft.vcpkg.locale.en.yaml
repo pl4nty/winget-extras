@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.vcpkg
+PackageVersion: 2026-11-30
+PackageLocale: en
+Publisher: Microsoft
+PublisherUrl: https://github.com/microsoft
+PublisherSupportUrl: https://github.com/microsoft/vcpkg-tool/issues
+PackageName: vcpkg (.exe version)
+PackageUrl: https://github.com/microsoft/vcpkg
+License: MIT
+LicenseUrl: https://github.com/microsoft/vcpkg-tool/blob/HEAD/LICENSE.txt
+ShortDescription: A free and open-source C/C++ package manager maintained by Microsoft and the C++ community.
+Description: A free and open-source C/C++ package manager maintained by Microsoft and the C++ community.
+Moniker: vcpkg
+Tags:
+- requirescmd
+- vc-pkg
+- vcpkg-tool
+- visual-cplusplus-package-manager
+- visualc++packagemanager
+ReleaseNotes: |-
+  What's Changed
+  - OpenBSD: Use getexecpath(3) when available in get_exe_path_of_current_process() by c2qd in #2161
+  - x-add-version: Remove the "version tree shortcut" by Billy O'Neal (@BillyONeal) in #2169
+  - Write a BOM to the z-applocal tlog by Koi (@ck0i) in #2179
+  - Add end-to-end coverage for MSBuild install property forwarding by Billy O'Neal (@BillyONeal) in #2158
+  - Avoid listing installed packages for no-op manifest installs by Osyotr (@Osyotr) in #2180
+  - Fix test-features cascade suggestion catch-22 by Billy O'Neal (@BillyONeal) in #2181
+  - test-features: add --[no-]enforce-cascades by Billy O'Neal (@BillyONeal) in #2182
+  - x-add-version --overwrite-version: update the version scheme by Joel Kiptoo (@Kiptoo-Deus) in #2153
+  - Update scripts-sha 2026-11-23 by Billy O'Neal (@BillyONeal) in #2188
+
+  New Contributors
+  - c2qd made their first contribution in #2161
+  - Koi (@ck0i) made their first contribution in #2179
+  - Joel Kiptoo (@Kiptoo-Deus) made their first contribution in #2153
+ReleaseNotesUrl: https://github.com/microsoft/vcpkg-tool/releases/tag/2026-11-30
+InstallationNotes: Please set the VCPKG_ROOT environment variable to the path to a cloned copy of https://github.com/Microsoft/vcpkg
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

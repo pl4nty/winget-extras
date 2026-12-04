@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.18.2
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Fixes
+  - Qwen Code output styles (.qwen/output-styles/*.md) now import the way Qwen Code reads them: frontmatter fences with trailing whitespace, a BOM or CRLF line endings are recognized, a body that starts with a Markdown thematic break (---) is kept as prose, quoted keep-coding-instructions values become booleans, an omitted flag stays unset so Qwen Code applies its default, and oversized styles are skipped before parsing. (#4037)
+  - Qwen Code output style import now warns when keep-coding-instructions is neither true nor false (it is imported as false, as Qwen Code treats it), and reads frontmatter that is not valid YAML line by line, as Qwen Code's own fallback does, instead of skipping the style. Generate writes an empty frontmatter before a bare style body that would otherwise start with a block Qwen Code reads as frontmatter, so that block stays part of the body. (#4039)
+
+  Contributors
+  - @Oscar-Williams
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v43.18.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

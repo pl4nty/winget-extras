@@ -130,7 +130,7 @@ runs:
       if: (inputs.storage-backend == 's3' || inputs.storage-backend == 'cloudflare-r2') || (inputs.signing-backend == 'azuresigntool' && inputs.dry-run != 'true')
       uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       with:
-        version: 2026.11.14
+        version: 2026.12.0
         working_directory: ${{ github.action_path }}
         install_args: >-
           ${{ (inputs.storage-backend == 's3' || inputs.storage-backend == 'cloudflare-r2') && 'rclone' || '' }}

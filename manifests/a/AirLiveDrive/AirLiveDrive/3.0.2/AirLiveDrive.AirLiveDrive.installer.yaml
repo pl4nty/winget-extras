@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AirLiveDrive.AirLiveDrive
+PackageVersion: 3.0.2
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Air Live Drive
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- Publisher: http://www.airlivedrive.com
+  ProductCode: Air Live Drive
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\AirLiveDrive'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.airlivedrive.com/downloads/AirLiveDrive-OfflineInstaller.exe
+  InstallerSha256: 2A69FBFBF6EBF1C6015F699C9B67903C237F3B67E788B199E5A5955A58E8C683
+ManifestType: installer
+ManifestVersion: 1.28.0
