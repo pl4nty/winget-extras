@@ -1,0 +1,75 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BeyondDimension.WattToolkit
+PackageVersion: 3.3.0
+PackageLocale: en-US
+Publisher: BeyondDimension
+PublisherUrl: https://github.com/BeyondDimension
+PublisherSupportUrl: https://github.com/BeyondDimension/SteamTools/issues
+PackageName: Watt Toolkit
+PackageUrl: https://steampp.net/
+License: GPL-3.0-only
+LicenseUrl: https://github.com/BeyondDimension/SteamTools/blob/develop/LICENSE
+Copyright: © ️ 江苏蒸汽凡星科技有限公司. All rights reserved.
+ShortDescription: Network acceleration and script tools for game platforms.
+Moniker: watttoolkit
+Tags:
+- android-app
+- avalonia
+- avaloniaui
+- cross-platform
+- csharp
+- dotnet
+- dotnetcore
+- ios-app
+- linux-app
+- macos-app
+- mvvm
+- steam
+- steamtools
+- windows-app
+- wpf
+- xaml
+ReleaseNotes: |-
+  更新说明
+  1.  升级至 .NET 11 正式版
+  2.  新发布 Native AOT 构建包，大幅减少程序体积，提高性能，AOT 版本内置插件只可禁用无法删除
+  3.  改版 Windows 托盘面板，可快速开关网络加速、查看加速项和流量，以及切换已保存的 Steam 账号
+  4.  Steam 成就窗口按游戏本体和 DLC 分组，显示解锁进度，隐藏未拥有 DLC 的成就，并在修改成就时校验 DLC 权限
+  5.  兼容支持 SteamBeta 新版库存数据格式
+  6.  Steam 交易确认可选择模拟网页登录或模拟 App 登录。使用令牌扫描屏幕二维码功能时，必需以模拟 App 方式登录
+  7.  Steam 挂时长及挂卡后台进程内存占用优化
+  8.  Windows 11 本地令牌支持用 Windows Hello 解锁，可使用 PIN、指纹或人脸验证。启用后，令牌数据会绑定当前 Windows 账户
+  9.  网络加速在系统代理模式下透传无需加速或注入脚本的 HTTPS 连接，修复 winget 访问 Microsoft Store 源时的证书校验失败 #4157
+  10. 修复系统 DOTNET_ROOT 指向其他 .NET 安装时，加速组件可能无法启动的问题 #4163
+  11. 更新网络加速流量图表，移除旧控件
+  12. 改进日志查看，可在设置中直接查看主程序和插件的本地日志
+  13. 修复从托盘恢复主窗口时的界面可能出现错位或闪退问题
+  14. 更新发布工具和脚本，依赖包升级
+
+  文件校验
+  ──────────────────────────────────┬────────────────────────────────────────────────────────────────
+  File                              │Checksum (SHA256)
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_win_x64_aot.7z     │1755A0085712BEA1A389DB5445AF13F1D48AB39CC713DF061AA67F60D27BF26D
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_win_x64_aot.exe    │4907C9CD6596456C4BAD01269375BFD2B65D09195B39AF637A3545B3C5E780FC
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_win_x64_jit.7z     │6EF6691934C17615B9F4836CECCDA0EADE0DC557E858A78690D164A893DC71DC
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_win_x64_jit.exe    │14499E1E50C08ACE127CBD0D182D9CCE858FCF02BC46CAF1E6C4DB86D9D7DDF2
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_linux_x64_aot.tgz  │E0FD438FD6764F9F26ED4458AAC6C8968BFC659B0A96BCC79D4FBCD592261FE1
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_linux_arm64_aot.tgz│58FC7A91E9D2C595459836BC0064989A0D067715F700193F2CA7C1B38C3219BD
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_macos_x64_aot.dmg  │0A56304073A9FAADF2CD07C9DABFE6220B7E06091D1B707C7276F89E87A89055
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.3.0_macos_arm64_aot.dmg│02E8D61DE4E62EF1486508ABC4CF2D32F474CF7888415D4C70C1B5F316308047
+  ──────────────────────────────────┴────────────────────────────────────────────────────────────────
+
+  不知道该下载哪个文件?
+ReleaseNotesUrl: https://github.com/BeyondDimension/SteamTools/releases/tag/3.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
