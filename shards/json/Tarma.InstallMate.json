@@ -1,12 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "product" },
-	"urls": ["https://tarma.com/download/tin11.17.exe"],
-	"state": {
-		"source": "response-header",
-		"url": "https://tarma.com/download/tin11.17.exe",
-		"header": "etag"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://tarma.com/support/im11/whatsnew.htm",
+		"regex": "<th\\b[^>]*>Build</th>[\\s\\S]*?</tr>\\s*<tr\\b[^>]*>\\s*<td\\b[^>]*>\\s*(?<version>(?<series>\\d+\\.\\d+)\\.\\d+)\\s*</td>\\s*<td\\b[^>]*>\\s*(?<build>\\d+)\\s*</td>"
 	},
+	"version": "{version}.{captures.build}",
+	"urls": ["https://tarma.com/download/tin{captures.series}.exe"],
 	"replace": true
 }
