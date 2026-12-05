@@ -3,7 +3,7 @@
 	"strategy": "sourceforge",
 	"sourceforge": {
 		"project": "screenruler",
-		"file": "ScreenRuler-v.{version}-Portable.zip"
+		"regex": "/ScreenRuler-v\\.(\\d+(?:\\.\\d+)+)-Portable\\.zip(?:[?#]|$)"
 	},
 	"urls": [
 		"https://downloads.sourceforge.net/project/screenruler/v.{version}/ScreenRuler-v.{version}-Portable.zip"

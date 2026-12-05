@@ -3,6 +3,7 @@
 	"strategy": "sourceforge",
 	"sourceforge": {
 		"project": "wmrx00",
+		"method": "rss",
 		"file": "WSDL-{version}-Installer.exe"
 	},
 	"urls": [
