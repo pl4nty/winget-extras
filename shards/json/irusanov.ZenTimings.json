@@ -1,8 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"github": { "owner": "irusanov", "repo": "ZenTimings" },
-	"urls": [
-		"https://github.com/irusanov/ZenTimings/releases/download/v{version}/ZenTimings_v{version}.zip"
-	]
+	"github": {
+		"owner": "irusanov",
+		"repo": "ZenTimings",
+		"method": "api-sort",
+		"assetRegex": "^ZenTimings_v[0-9]+(?:\\.[0-9]+)*\\.zip$"
+	}
 }
