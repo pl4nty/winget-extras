@@ -3,7 +3,7 @@
 	"strategy": "sourceforge",
 	"sourceforge": {
 		"project": "pyscripter",
-		"file": "PyScripter-{version}-x64-Setup.exe"
+		"regex": "/PyScripter-(\\d+(?:\\.\\d+)+)-x(?:86|64)-Setup\\.exe(?:[?#]|$)"
 	},
 	"urls": [
 		"https://sourceforge.net/projects/pyscripter/files/PyScripter-{version}-x86-Setup.exe/download",

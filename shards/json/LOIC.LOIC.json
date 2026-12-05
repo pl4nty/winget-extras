@@ -3,7 +3,7 @@
 	"strategy": "sourceforge",
 	"sourceforge": {
 		"project": "loic",
-		"file": "LOIC-{version}-binary.zip"
+		"regex": "/LOIC-(\\d+(?:\\.\\d+)+)-binary\\.zip(?:[?#]|$)"
 	},
 	"urls": [
 		"https://sourceforge.net/projects/loic/files/loic/loic-{version}/LOIC-{version}-binary.zip/download"
