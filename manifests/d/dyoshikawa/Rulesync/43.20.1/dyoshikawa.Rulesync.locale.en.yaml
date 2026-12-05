@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 43.20.1
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Security
+  - OpenCode import path traversal fixed. Importing opencode.json(c) with inline agent / command entries no longer writes outside .rulesync/. Keys with .. / . segments, a leading /, backslashes, colons or control characters are refused with a warning. Applies to the opencode, opencodev1 and mimocode targets. (#4098)
+  - Curated command bodies can no longer become frontmatter. If a source-installed command's cleaned frontmatter is empty and its body opens with a --- block, rulesync now writes an explicit empty frontmatter block, so the body's block cannot bypass the curation allowlist. (#4098)
+
+  Fixes
+  - Antigravity (antigravity-ide, antigravity-cli): project-scope generate warns once per target when a hook command uses a relative path such as node scripts/check.mjs. Antigravity documents no project-directory variable, and agy CLI runs hooks from .agents/, so such paths do not resolve against the project root. Commands written in an antigravity-cli / antigravity-ide override block are not warned about. (#4099, closes #4090)
+  - Codex CLI (codexcli): when rulesync generate runs on Windows, a permission profile with a filesystem deny entry now triggers a warning. Codex has been seen to hang indefinitely on Windows with such a profile, likely openai/codex#53537. The warning lists the denied paths and the workarounds. (#4101, closes #4089)
+
+  Tests
+  - Pin the Freebuff regex-matcher passthrough on import, and assert that the commandRegex warning is emitted exactly once per target. (#4100, closes #4087)
+
+  Dependencies
+  - Dependency group bumps (#4092, #4094, #4095, #4096, #4097).
+
+  Contributors
+  - @dyoshikawa
+  - @dependabot
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v43.20.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
