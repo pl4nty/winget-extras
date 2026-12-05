@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevXDojo.MrRSS
+PackageVersion: 1.4.2
+PackageLocale: en-US
+Publisher: DevXDojo
+PublisherUrl: https://github.com/DevXDojo
+PublisherSupportUrl: https://github.com/DevXDojo/MrRSS/issues
+PackageName: MrRSS
+PackageUrl: https://github.com/DevXDojo/MrRSS
+License: GPL-3.0-only
+LicenseUrl: https://github.com/DevXDojo/MrRSS/blob/main/LICENSE
+Copyright: © Ch3nyang.
+ShortDescription: Desktop RSS feed reader.
+Moniker: mrrss
+Tags:
+- ai
+- atom
+- feed-reader
+- feeds
+- rss
+- rss-reader
+ReleaseNotes: |-
+  English
+
+  Added
+  - Select a range of articles with Shift-click and toggle individual selections with Ctrl-click or Command-click. Use Batch actions to mark the selection as read or unread, add or remove favorites, or manage Read Later. (#1323)
+  - Edit an article's source subscription directly from the article list context menu. (#1325)
+  - Show excerpts from feed descriptions in the article card layout when available.
+
+  Changed
+  - Open the article contents from the reading pane and jump to headings, including translated headings. Enable Keep the contents visible to dock it beside the text when the pane is wide enough.
+  - Refresh the article header, summary controls, related articles, media players, and image viewer. The full-text action shows the source site, and audio articles can display their cover art.
+  - Group AND conditions together in article filters and rules so you can see which groups are joined by OR.
+  - Improve subscription previews and discovery progress, adapt subscription management to narrow panes, and put reading totals above the trend chart.
+  - Search saved articles as you type, entirely on your device. Locally ranked matches appear first, followed by additional literal text matches with duplicates removed.
+
+  Fixed
+  - Show Microsoft Edge translation help alongside the translation provider setting. (#1319)
+  - Reuse a previously downloaded macOS installer after checking it against the official release checksum. Expired installers are cleaned up the next time an update is downloaded. (#1320)
+  - Keep the feed's article when automatic full-text fetching returns a shorter page or loses embedded media or tables. (#1321)
+
+  Removed
+  - Remove AI-assisted article search and its settings. API clients can search saved articles with GET /api/articles/search?q=… in place of POST /api/ai/search.
+
+  Security
+  - Update the transitive glob development dependency to address GHSA-qxr8-q827-836c.
+  - Update cross-spawn in the app and website toolchains, and ws and minimatch in the app's test tooling. cross-spawn advisories · Windows argument handling · ws advisory · minimatch advisory
+
+  中文
+
+  新增
+  - 按住 Shift 点击可选中一段文章，按住 Ctrl 或 Command 点击可切换单篇文章的选中状态。批量操作支持标记已读或未读、收藏、取消收藏，以及添加到或移出稍后读。 (#1323)
+  - 可从文章列表的右键菜单直接编辑这篇文章所属的订阅。 (#1325)
+  - 卡片布局会显示订阅源提供的文章简介。
+
+  变更
+  - 可在阅读区打开文章目录并跳转到标题，支持译文标题。启用「常驻文章目录」后，阅读区足够宽时会将目录固定在正文旁。
+  - 调整文章标题区、摘要控件、相关文章、媒体播放器和图片查看器。获取全文按钮旁会显示来源网站，音频文章可显示封面。
+  - 在文章筛选和规则编辑中，将「且」条件显示在同一组内，并标明哪些组以「或」连接。
+  - 改进订阅预览和发现进度显示，让订阅管理适配窄窗口，并将统计总览移到阅读趋势图上方。
+  - 输入时即时搜索本地已保存的文章。结果先显示按相关性排序的匹配，再补充直接包含搜索词的文章，并去除重复项。
+
+  修复
+  - 将 Microsoft Edge 翻译的说明放到翻译服务设置旁。 (#1319)
+  - 再次更新 macOS 应用时，校验并复用已下载的官方安装包。下次下载更新时会清理过期的安装包。 (#1320)
+  - 自动获取全文时，如果提取出的正文更短，或缺失订阅原文中的媒体或表格，保留订阅原文。 (#1321)
+
+  移除
+  - 移除 AI 辅助文章搜索及其设置。API 客户端可改用 GET /api/articles/search?q=… 搜索本地文章，原 POST /api/ai/search 接口已移除。
+
+  安全
+  - 升级前端开发依赖间接引入的 glob，修复 GHSA-qxr8-q827-836c。
+  - 更新应用和网站工具链的 cross-spawn，并更新应用测试工具链中的 ws 和 minimatch。cross-spawn 公告 · Windows 参数处理 · ws 公告 · minimatch 公告
+ReleaseNotesUrl: https://github.com/DevXDojo/MrRSS/releases/tag/v1.4.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
