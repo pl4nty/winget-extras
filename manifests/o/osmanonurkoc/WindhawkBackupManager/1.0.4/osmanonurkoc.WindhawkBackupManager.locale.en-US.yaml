@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: osmanonurkoc.WindhawkBackupManager
+PackageVersion: 1.0.4
+PackageLocale: en-US
+Publisher: Osman Onur Koç
+PublisherUrl: https://github.com/osmanonurkoc
+PublisherSupportUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/issues
+PackageName: Windhawk Backup Manager
+PackageUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager
+License: MIT
+LicenseUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/blob/main/LICENSE
+Copyright: www.osmanonurkoc.com
+ShortDescription: A WPF utility to backup, review and restore Windhawk mods, engine binaries and registry configuration.
+Moniker: windhawk-backup-manager
+Tags:
+- backup
+- backup-script
+- backup-tool
+- backup-utility
+- windhawk
+- windhawk-mod
+- windhawk-mods
+ReleaseNotes: |-
+  This release improves day-to-day usability with human-readable mod names and timestamped backup files, alongside key stability fixes for locked DLLs, temporary file cleanup, and UAC self-elevation.
+  What's New
+  - Readable Mod Names & Tooltips: Mods are now displayed using their actual @name metadata parsed directly from .wh.cpp source files instead of raw mod IDs. Local mods are tagged with (Local), the list is sorted alphabetically by display name, and hovering over any mod shows its ID, version, and description. If source metadata isn't available, it cleanly falls back to the mod ID.
+  - Timestamped Backup Filenames: Exported ZIP archives now include the hour, minute, and AM/PM indicator (e.g., WindhawkBackup_20261126_0310AM.zip), preventing accidental overwrites when taking multiple backups on the same day.
+
+  Bug Fixes
+  - Locked DLL Handling During Restore: Fixed an IOException that could interrupt restoration and skip the completion dialog when an injected mod DLL was still held open by a running process (such as explorer.exe). Restores now compare SHA256 hashes to skip identical binaries and safely hot-swap modified locked files via .old_* renaming, with leftover files cleaned up automatically on subsequent launches.
+  - Temporary Folder Cleanup Fix: Fixed a file-handle leak in Windows PowerShell 5.1 where metadata parsing kept extracted .wh.cpp files locked, causing WindhawkRestoreTemp cleanup errors.
+  - Self-Elevation & Registry Reliability: Self-elevation now preserves the active PowerShell host (pwsh or powershell.exe) with -NoProfile -ExecutionPolicy Bypass instead of dropping back to default Windows PowerShell. Also improved BOM-aware .reg parsing for ZIP imports and added exit code validation for reg.exe operations.
+  - Underscore Rendering in Mod List: Disabled WPF access-key interpretation on mod toggle labels so underscores in mod names or IDs are displayed properly instead of being stripped.
+
+  Downloads
+  - Windhawk_Backup_Manager.exe — Standalone executable
+  - Windhawk_Backup_Manager.ps1 — Raw PowerShell script
+ReleaseNotesUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/releases/tag/1.0.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
