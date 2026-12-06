@@ -5,7 +5,7 @@
     "": {
       "dependencies": {
         "@ai-sdk/groq": "4.0.90",
-        "anthelion": "github:UnownPlain/anthelion-external#a952dad23e5ce502fc99c3d96d080d7b9765fc80",
+        "anthelion": "github:UnownPlain/anthelion-external#c8df9acdff874746393c7b8c080381b87403382b",
         "fflate": "0.8.3",
         "unicode-case-folding": "2.1.0",
       },
@@ -215,7 +215,7 @@
 
     "ansis": ["ansis@4.5.0", "", {}, "sha512-KwIVkfFfJSSzBmZhDGuTmkhWqTdyB5oNVzzznBJbBZ5bZtHiqSrcugRF0RKJKT4Ss3d7ZrcjnlFVDlQNmtWfWw=="],
 
-    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#a952dad", { "dependencies": { "@rcompat/fs": "0.40.0", "@unownplain/anthelion-komac": "0.0.89", "ai": "7.0.183", "ansis": "4.5.0", "es-toolkit": "1.53.2", "ky": "2.2.0", "octokit": "5.0.5", "txml": "6.0.3", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-a952dad", "sha512-DK+yoQC93u9y+NiA2RbhXYEtjxzGpmBH94xRxYx7VDTAO6mSGCQkUQPWuIWD33u8sb+gEv7oN1w0CWKdK4WMHQ=="],
+    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#c8df9ac", { "dependencies": { "@rcompat/fs": "0.40.0", "@unownplain/anthelion-komac": "0.0.89", "ai": "7.0.183", "ansis": "4.5.0", "es-toolkit": "1.53.2", "ky": "2.2.0", "octokit": "5.0.5", "txml": "6.0.3", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-c8df9ac", "sha512-QqgQ654BLuEe3kBiTmMAMXWQhLY01G4xZQElawExyRYUZusd760G/B6dXd7zEoEEiGn/sOJAQSI+1lTHhkQjuA=="],
 
     "before-after-hook": ["before-after-hook@4.0.0", "", {}, "sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ=="],
 
