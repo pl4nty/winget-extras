@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.0.0 — stable
+
+  Airclone is out of beta
+  Airclone 1.0 is the first stable release. More than 70 beta releases across
+  Windows, macOS, Linux, Android and iOS led here, and the last several went out
+  with few problems reported, so the version number now says what the app
+  already is.
+  Nothing changes in how the app works: 1.0.0 is the same app as v0.31.2, with
+  the rclone 1.76.0 engine.
+
+  What 1.0 means
+  - Version numbers follow semantic versioning from here
+    on: a patch release only fixes things, a minor release adds features, and a
+    change to how saved remotes, tasks or settings work waits for a major
+    version and is called out in its release notes.
+  - Each release reaches GitHub, Google Play, the Microsoft Store and the App
+    Store (iPhone, iPad and Mac) at about the same time.
+
+  Notes
+  - Signing is unchanged: Windows, macOS, Android and iOS builds are signed as
+    in v0.31.2.
+  - What works on each platform is listed in
+    docs/guide/platforms.md.
+  - Found a problem? Open an issue
+    and attach a problem report (Settings → Diagnostics → Problem report).
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
