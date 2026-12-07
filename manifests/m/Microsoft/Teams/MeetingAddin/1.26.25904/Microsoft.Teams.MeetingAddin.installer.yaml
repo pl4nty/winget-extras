@@ -1,19 +1,19 @@
-# Created by Anthelion using komac v2.17.0
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Microsoft.Teams.MeetingAddin
 PackageVersion: 1.26.25904
 InstallerType: zip
 NestedInstallerType: msi
-ReleaseDate: 2026-10-15
+ReleaseDate: 2026-12-02
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   NestedInstallerFiles:
   - RelativeFilePath: MicrosoftTeamsMeetingAddinInstallerX86.msi
   Scope: machine
-  InstallerUrl: https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x86/26276.513.5241.9675/MSTeams-x86.msix
-  InstallerSha256: 46426D07CDE70A0DCA98740AD97F4B97EE8E97FB20886D763C8BEDF46F7DE0E6
+  InstallerUrl: https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x86/26304.1215.5447.8183/MSTeams-x86.msix
+  InstallerSha256: 2E56B9C9493423FDBF9558145A20E1DF03194DDE03417C691299ABE7050124E1
   ProductCode: '{6C5FD2BE-C855-4BEC-AAFA-ADE7E194ABB9}'
   AppsAndFeaturesEntries:
   - ProductCode: '{6C5FD2BE-C855-4BEC-AAFA-ADE7E194ABB9}'
@@ -21,8 +21,8 @@ Installers:
 - Architecture: x64
   NestedInstallerFiles:
   - RelativeFilePath: MicrosoftTeamsMeetingAddinInstaller.msi
-  InstallerUrl: https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26276.513.5241.9675/MSTeams-x64.msix
-  InstallerSha256: E41B24BF7E2944B268BDE7C7F6E8970700578B07CBEAF5DA302DB14E1A999E94
+  InstallerUrl: https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26304.1215.5447.8183/MSTeams-x64.msix
+  InstallerSha256: 362506E203577279707C2F45DF25790229D498D2B487ED3E1FB7AEAF2799819F
   ProductCode: '{A7AB73A3-CB10-4AA5-9D38-6AEFFBDE4C91}'
   AppsAndFeaturesEntries:
   - ProductCode: '{A7AB73A3-CB10-4AA5-9D38-6AEFFBDE4C91}'
