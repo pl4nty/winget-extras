@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Purslane.RustDesk
+PackageVersion: 1.5.4
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x86
+  InstallerType: exe
+  InstallerUrl: https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86-sciter.exe
+  InstallerSha256: 5601B408DC8A9DAEDCD576CAB65BA824C9AE1D4835D38143827A7B3A1E6B5DE1
+  InstallerSwitches:
+    Silent: --silent-install
+    Interactive: --install
+  ProductCode: RustDesk
+  AppsAndFeaturesEntries:
+  - ProductCode: RustDesk
+- Architecture: x64
+  InstallerType: exe
+  InstallerUrl: https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.exe
+  InstallerSha256: 9661A978CF138453DFFFD6DB3140FD5A8775A66C98BC676D247DB576388673E0
+  InstallerSwitches:
+    Silent: --silent-install
+    Interactive: --install
+  ProductCode: RustDesk
+  AppsAndFeaturesEntries:
+  - ProductCode: RustDesk
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.msi
+  InstallerSha256: ED73B724F3E35ADADF5C8EC424A03FEE88729B37B7553379719A50F2B99C65FD
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER_INNER="<INSTALLPATH>"
+  ProductCode: '{C6F3291A-351E-482E-98E9-6DA02A32BF68}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.5.4.29940808
+    ProductCode: '{C6F3291A-351E-482E-98E9-6DA02A32BF68}'
+    UpgradeCode: '{D3DC41E3-3C37-5D52-BB47-F6673705C01B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\RustDesk'
+- Architecture: arm64
+  InstallerType: exe
+  InstallerUrl: https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.exe
+  InstallerSha256: 109842699CCAF178CACFFD6BF33F215E0E6D37FA2F14C708083BEF70FE7D7D7A
+  InstallerSwitches:
+    Silent: --silent-install
+    Interactive: --install
+  ProductCode: RustDesk
+  AppsAndFeaturesEntries:
+  - ProductCode: RustDesk
+- Architecture: arm64
+  InstallerType: wix
+  InstallerUrl: https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.msi
+  InstallerSha256: 284A34CD94820FE75474612745D25032BCC1CE056EDC0EF4D8E626A17052D77C
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER_INNER="<INSTALLPATH>"
+  ProductCode: '{DA9D13DF-A939-466D-A9BA-9080A8B7C21D}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.5.4.29940809
+    ProductCode: '{DA9D13DF-A939-466D-A9BA-9080A8B7C21D}'
+    UpgradeCode: '{D3DC41E3-3C37-5D52-BB47-F6673705C01B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\RustDesk'
+ManifestType: installer
+ManifestVersion: 1.28.0
