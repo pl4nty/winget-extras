@@ -1,0 +1,72 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 44.0.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Breaking Changes
+  - The firebender target has been removed. Firebender's plugin coding agent shut down on 2026-10-31. The target was deprecated in 43.14.0 and is now gone: targets: [firebender] in frontmatter or config is rejected, and Rulesync no longer writes, imports or deletes .firebender/ or firebender.json. To clean up existing Firebender output, run rulesync@43 (see the removal note in the README / supported tools docs). (#4117)
+  - Project-scope shared config files that Rulesync empties are now deleted, even without --delete. When a write removes the last Rulesync-managed key from a project-scope shared config file (one Rulesync never creates empty), the file is now deleted instead of being rewritten as {} / an empty document. OpenHands' empty .openhands/hooks.json is handled the same way. Global runs, output roots equal to the home directory, and symbolic links are never deleted this way. (#4124)
+    - generate --json plan format is now version 3. A file deletion can now come from a write, with or without --delete. Such removals appear as delete file operations (and in deletedPathsByFeature) instead of write operations, and are no longer counted as writes. Consumers of the plan JSON should handle version: 3.
+    - --dry-run / --check now read every file through a preview of what earlier writes in the same run would have left, so plans for files written by more than one feature (e.g. .claude/settings.json, .codex/config.toml) match the real run.
+  - Codex CLI MCP environment_id: the canonical experimentalEnvironment is now written as environment_id, the key Codex reads since rust-v0.135.0, instead of experimental_environment. Import reads environment_id and lifts a leftover experimental_environment with a warning. Values Codex rejects for the whole config.toml (a non-string environment_id, a blank http_headers_helper, an http_headers_helper on a non-local environment, and oauth.authorization_server_issuer without auth = "ema_auth") are now dropped. (#4128)
+
+  New Features
+  - New models feature. Declare model providers and their models once in .rulesync/models.jsonc using models.dev field names, and Rulesync writes OpenCode's provider config from it: the V2 providers map for OpenCode 2.x, the V1 provider map for OpenCode 1.x, in project and global scope, plus the default model. Credentials are only ever environment variable references. Import reads both maps back. Builds on design work by @Fe2-O3. (#4119)
+  - New copilotcli-plugin target. Packages skills, MCP servers, subagents, commands and hooks into a GitHub Copilot CLI plugin in the Agent Plugins 1.0 (Open Plugin Spec) layout: skills/ and mcp.json at the plugin root, and agents, commands and hooks under com.github.copilot/. A missing root plugin.json is created; an existing one is never rewritten. (#4137, #4139)
+  - Claude Code checks: checks targeting claudecode are written to the repository-root REVIEW.md read by Claude Code's Code Review service and /code-review. A check targeting either claudecode or kilo lands in both, since they share the file. (#4123)
+  - Copilot (copilot): global MCP servers are written to ~/.copilot/mcp-config.json, the file the VS Code Copilot harness reads natively, with the same content copilotcli writes; preserveUnownedMcpServers is honored. (#4135)
+  - Codex CLI (codexcli): import hooks declared inline under [hooks] in .codex/config.toml and warn on generate while that table still declares events; warn when network.enabled = true with domain rules but features.network_proxy is off; add a project trust note to the docs. (#4128)
+  - rulesync doctor: checks the skills that subagents reference in their per-target skills key and reports missing, excluded, disabled or unsupported skills. (#4110, #4136)
+  - Amp (amp): subagents are generated as a Rulesync-owned Amp plugin (.amp/plugins/rulesync-subagents.ts / ~/.config/amp/plugins/rulesync-subagents.ts), with a new amp.model frontmatter key. (#4132)
+  - Hermes Agent (hermesagent): project-scope skills (.hermes/skills/) and commands. (#4131)
+  - Zed (zed): commands are emitted as Zed skills with disable-model-invocation: true, with a warning on the skill catalog budget. (#4130)
+  - Takt (takt): a new takt.facet: workflow-rules writes rules to Takt's workflow-wide rule directory (.takt/workflows/rules/). (#4129)
+  - Kiro (kiro-cli, kiro-ide): preCompact / postCompact hooks map to Kiro's PreCompact / PostCompact triggers. (#4133)
+  - Kimi Code (kimi-code): project-scope permissions in .kimi-code/local.toml and import of the legacy [permission] array form. (#4125)
+  - Kimi Code plugin (kimi-code-plugin): MCP servers and hooks are written into kimi.plugin.json. (#4126)
+  - Grok Build (grokbuild): a new grokbuild.toolset permissions override writes the [toolset] web_search / web_fetch domain lists in global mode. (#4127)
+  - Codewhale (codewhale): codewhale.approval_policy and codewhale.sandbox_mode permissions overrides. (#4120)
+  - oh-my-pi (omp): global output follows OMP_PROFILE, PI_CODING_AGENT_DIR and PI_CONFIG_DIR. (#4121)
+  - Devin (devin, devin-plugin): list-form hook matchers are imported as regex alternations, with warnings for lists that would change or widen scope. (#4118)
+  - Copilot CLI (copilotcli): warn when a project-root .mcp.json hides .github/mcp.json. (#4114)
+
+  Fixes
+  - Goose (goose): global MCP regenerate keeps extension keys Rulesync does not model (e.g. available_tools, client_id, socket), writes envs on streamable_http extensions and imports the env alias. (#4134)
+  - Hooks / permissions: refined the Antigravity relative hook command warning (cd prefixes, option values, file: URLs) and the Codex Windows deny warning. (#4112)
+  - oh-my-pi hooks: the generated tool-path resolver mirrors oh-my-pi's Windows path forms; Vibe's ignored agent keys are refreshed from v3.2.1. (#4116)
+  - Subagent tool sections, oh-my-pi reserved names and sweep merge follow-ups. (#4115)
+
+  Tests
+  - Cover mixed shared and override Antigravity hook warnings. (#4106)
+
+  Other
+  - Update the Homebrew formula to v43.20.1. (#4104)
+
+  Contributors
+  - @dyoshikawa
+  - @521Peter
+  - @Fe2-O3
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v44.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
