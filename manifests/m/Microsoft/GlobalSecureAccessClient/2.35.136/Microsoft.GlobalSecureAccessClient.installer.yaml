@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.GlobalSecureAccessClient
+PackageVersion: 2.35.136
+InstallerType: burn
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-11-11
+Installers:
+- Architecture: x86
+  InstallerUrl: https://gsa-installers-prod-ehchedbkcjeqg3hp.b01.azurefd.net/installers/preview/GlobalSecureAccessInstaller_2.35.136.exe
+  InstallerSha256: 7F0CCE800AFB248669721757725B0F3080A18BD9995C1E88449558582D69B192
+  AppsAndFeaturesEntries:
+  - DisplayName: Global Secure Access Client Installer 2.35.136 (x64)
+    ProductCode: '{1F7E69BA-CAEC-435A-AA8B-C3B008E0AACF}'
+    UpgradeCode: '{34B513B6-FE24-4CE3-9696-0389177BF7B4}'
+- Architecture: arm64
+  InstallerUrl: https://gsa-installers-prod-ehchedbkcjeqg3hp.b01.azurefd.net/installers/preview/GlobalSecureAccessInstaller_arm64_2.35.136.exe
+  InstallerSha256: F73455836EB3CDF1B2A0E55970953929621422A55C2D44741224674BB4C5DB40
+  AppsAndFeaturesEntries:
+  - DisplayName: Global Secure Access Client Installer 2.35.136 (arm64)
+    ProductCode: '{2B7E1135-54BD-455F-BECB-59681BE128F8}'
+    UpgradeCode: '{34B513B6-FE24-4CE3-9696-0389177BF7B4}'
+ManifestType: installer
+ManifestVersion: 1.28.0
