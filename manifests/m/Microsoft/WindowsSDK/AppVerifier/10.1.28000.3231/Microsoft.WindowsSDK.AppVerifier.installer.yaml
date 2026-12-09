@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.WindowsSDK.AppVerifier
+PackageVersion: 10.1.28000.3231
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x86
+  InstallerUrl: https://winget.tplant.com.au/download/m/Microsoft/WindowsSDK/AppVerifier/10.0.28000.3231/Application%20Verifier%20x86%20External%20Package%20(DesktopEditions)-x86_en-us.msi
+  InstallerSha256: 03AF2659FD3C5F8879E805FC7D9A907640116E6DED5FAAD7D8850B2656AC48AF
+  ProductCode: '{13BBD442-B808-B22B-BDB4-03F8F793EB91}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Application Verifier x86 External Package (DesktopEditions)
+    ProductCode: '{13BBD442-B808-B22B-BDB4-03F8F793EB91}'
+    UpgradeCode: '{90360B86-D9CE-7362-E020-5456217A9ACF}'
+- Architecture: x64
+  InstallerUrl: https://winget.tplant.com.au/download/m/Microsoft/WindowsSDK/AppVerifier/10.0.28000.3231/Application%20Verifier%20x64%20External%20Package%20(DesktopEditions)-x64_en-us.msi
+  InstallerSha256: 121FBCB98F4DEA4E337199105BEB8A5C3B5559A712203348A567EBBFBADDB0EB
+  ProductCode: '{19CF0A89-466D-2A21-0710-8AA6A25B6586}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Application Verifier x64 External Package (DesktopEditions)
+    ProductCode: '{19CF0A89-466D-2A21-0710-8AA6A25B6586}'
+    UpgradeCode: '{7EB78DEB-C754-B456-DA42-15BFA52849C8}'
+- Architecture: arm64
+  InstallerUrl: https://winget.tplant.com.au/download/m/Microsoft/WindowsSDK/AppVerifier/10.0.28000.3231/Application%20Verifier%20arm64%20External%20Package%20(DesktopEditions)-arm64_en-us.msi
+  InstallerSha256: C63D8320B897F5E0AE21964788A5F475AB727892E7BB2CF34B0D5FE5A152E21B
+  ProductCode: '{F8A1F4FB-C9A6-4921-BEB9-2B0602264D6F}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Application Verifier arm64 External Package (DesktopEditions)
+    ProductCode: '{F8A1F4FB-C9A6-4921-BEB9-2B0602264D6F}'
+    UpgradeCode: '{282FC8BF-C4B3-DC71-57C4-ADD5172B3994}'
+ManifestType: installer
+ManifestVersion: 1.28.0
