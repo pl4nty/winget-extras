@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EdenwareApps.Megacubo
+PackageVersion: 17.8.2
+InstallerType: inno
+ProductCode: '{D95E0592-5CD5-4D5F-A382-3A00BC2F6196}_is1'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: '{D95E0592-5CD5-4D5F-A382-3A00BC2F6196}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_win_x86.exe
+  InstallerSha256: 54635E2ACF1D0A04B576549D2028D99B1929C57578EC8EFA3C7A818CC22B71F3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_win_x86.exe
+  InstallerSha256: 54635E2ACF1D0A04B576549D2028D99B1929C57578EC8EFA3C7A818CC22B71F3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_win_x64.exe
+  InstallerSha256: 649A686DF319860B5592D375112682A15355556A2DC0B5DD90D9E11849689F77
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_win_x64.exe
+  InstallerSha256: 649A686DF319860B5592D375112682A15355556A2DC0B5DD90D9E11849689F77
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_win_arm64.exe
+  InstallerSha256: 326C3AA1119A210FA2092D2AD28B2794E7BB01264775D8210261C381D556B4F4
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_win_arm64.exe
+  InstallerSha256: 326C3AA1119A210FA2092D2AD28B2794E7BB01264775D8210261C381D556B4F4
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
