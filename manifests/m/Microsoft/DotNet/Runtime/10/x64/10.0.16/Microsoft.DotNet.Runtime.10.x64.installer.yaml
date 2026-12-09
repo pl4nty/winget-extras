@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.DotNet.Runtime.10.x64
+PackageVersion: 10.0.16
+MinimumOSVersion: 10.0.21277.0
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  Custom: /norestart
+ProductCode: '{E24F2852-9CF1-4E84-8159-2C8BC77AB99F}'
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- DisplayVersion: 10.0.16.36719
+  ProductCode: '{F4A1CD7C-3760-47CE-B2FD-E0AA2DC6522A}'
+  UpgradeCode: '{F26E8E07-5A1A-54CA-FA89-99DAC5DB6C52}'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: arm64
+  InstallerUrl: https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-win-x64.exe
+  InstallerSha256: 259DA996C3C0A53E785602978964F4DED48EDA3E108CEF27B3B0C0D8D74BEFA1
+ManifestType: installer
+ManifestVersion: 1.28.0
