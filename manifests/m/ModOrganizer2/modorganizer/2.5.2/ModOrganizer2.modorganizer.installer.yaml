@@ -3,7 +3,6 @@
 
 PackageIdentifier: ModOrganizer2.modorganizer
 PackageVersion: 2.5.2
-InstallerLocale: en-US
 InstallerType: inno
 Scope: machine
 InstallerSwitches:
@@ -24,11 +23,14 @@ FileExtensions:
 - zip
 ProductCode: '{68ADD8CF-0653-48BD-8B14-26E43B93933C}_is1'
 ReleaseDate: 2024-08-04
+AppsAndFeaturesEntries:
+- ProductCode: '{68ADD8CF-0653-48BD-8B14-26E43B93933C}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%SystemDrive%\Modding\MO2'
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/ModOrganizer2/modorganizer/releases/download/v2.5.2/Mod.Organizer-2.5.2.exe
   InstallerSha256: D3F699D4042FF209F596D98DACD7EBAA99D27E01C3A17CD5D4E19C2BAB6ED006
-  AppsAndFeaturesEntries:
-  - DisplayVersion: 2.5.2.0
 ManifestType: installer
 ManifestVersion: 1.28.0
