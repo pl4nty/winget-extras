@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 45.0.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  Breaking Changes
+  - Copilot (copilot) commands are now emitted as agent skills instead of prompt files. VS Code runs *.prompt.md files only in the Local harness, which is scheduled for removal, while skills load in every harness. Each command is now written to .github/skills/<name>/SKILL.md (with disable-model-invocation: true by default; the copilot: section can set argument-hint, user-invocable, disable-model-invocation and context), instead of .github/prompts/<name>.prompt.md. Import still reads legacy prompt files, and generate --delete removes the leftover *.prompt.md files in .github/prompts/. A rulesync skill with the same name takes precedence over a command. (#4158)
+  - generate --json plan format is now version 4. Key operations carry a new keyPath: string[] and are reported at the deepest key a write changes (for example delete ["permissions","deny"]), instead of only the top-level key. key is kept and is always the top-level segment; keys Rulesync owns outright are still reported whole. The gateway adding $schema now appears as a write. Consumers of the plan JSON should handle version: 4. (#4152)
+  - OpenCode global instructions use home-rooted paths. In global mode, opencode and opencodev1 now register non-root rules in instructions as ~/.config/opencode/memories/<rule>.md; the previous relative memories/<rule>.md entries were never resolved by OpenCode inside a project. Old-style entries are treated as Rulesync's and replaced on the next generate, and any ~/.config/opencode/memories/* entry for a file Rulesync no longer generates is removed. (#4159)
+  - Amp global skills follow amp.skills.disableGlobalAgentsSkills. When ~/.config/amp/settings.json(c) sets it to true, generate --global --targets amp, import and --delete use ~/.config/amp/skills/ (the only root Amp then reads) instead of ~/.config/agents/skills/. Run import first or set preserveUnownedSkills before the first --delete in that mode. (#4156)
+
+  New Features
+  - New workflows feature for Claude Code dynamic workflows. .rulesync/workflows/*.js is copied byte for byte to .claude/workflows/ (claudecode), ~/.claude/workflows/ (claudecode --global) and the plugin-root workflows/ (claudecode-plugin), and imported back. Note that a first generate --delete with --features "*" removes .claude/workflows/*.js files that are not in .rulesync/workflows/; run import first to keep them. (#4151)
+  - New gitlabduo-plugin target. Packages skills, commands and MCP servers (Agent Plugins mcp.json) into a GitLab Duo CLI plugin. Project-only and excluded from *, like the other packaging targets; plugin MCP needs Duo CLI 9.15.0 or later. (#4148)
+  - models: new pi target. Writes the providers map of ~/.pi/agent/models.json (keys always as ${VAR} references) and the default model to ~/.pi/agent/settings.json, and imports both back. Global only. (#4150)
+  - ZCode (zcode) permissions. Generates and imports the permission block of .zcode/config.json / ~/.zcode/cli/config.json (allowedTools / disallowedTools), plus a zcode override for mode, autoApproveHighRisk and allowMediumRiskInAuto, with warnings for auto-approving modes. (#4147)
+  - Kiro (kiro-cli, kiro-ide) universal agent format. .kiro/agents/default.json now carries both the legacy allowedTools / toolsSettings fields and a permissions.rules block, so Kiro CLI 2.x, CLI V3 and IDE 1.0 all read it without rewriting it. ask rules are written as effect: ask. (#4157)
+  - Codex CLI (codexcli): the permissions override can author [agents], [skills] / [[skills.config]], project_doc_max_bytes, project_doc_fallback_filenames, mcp_oauth_callback_port and mcp_oauth_callback_url, with validation for values Codex would reject. (#4153)
+  - Trae (trae): global rules are generated and imported in ~/.trae/user_rules/. Global generated rules are not deleted, since the directory also holds rules created in Trae's settings UI. Import reads up to three subfolder levels. (#4149)
+  - Takt (takt): rules written to the policies facet are registered in assistant.init_files of .takt/config.yaml, within Takt's file count and size limits. (#4155)
+  - rulesync doctor: reports hooks and permissions conversion warnings per target (hooks/conversion-warning, permissions/conversion-warning) without writing anything, and notes subagents whose skills are not attached on some targets (subagents/skills-not-attached). (#4144)
+
+  Fixes
+  - Antigravity: legacy nested rule import strips the subproject from ./, / and **/ globs; GitLab Duo / Muse Code shared subagent precedence is unified, and a warning is shown when a gitlabduo block reaches the shared .agents/agents/ file. (#4145)
+
+  Tests
+  - Tighten Antigravity hooks override key selection tests. (#4108, #4143)
+
+  Other
+  - Update the Homebrew formula to v44.0.0. (#4141)
+
+  Contributors
+  - @dyoshikawa
+  - @521Peter
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v45.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
