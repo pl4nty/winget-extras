@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BeyondDimension.WattToolkit
+PackageVersion: 3.4.0
+PackageLocale: en-US
+Publisher: BeyondDimension
+PublisherUrl: https://github.com/BeyondDimension
+PublisherSupportUrl: https://github.com/BeyondDimension/SteamTools/issues
+PackageName: Watt Toolkit
+PackageUrl: https://steampp.net/
+License: GPL-3.0-only
+LicenseUrl: https://github.com/BeyondDimension/SteamTools/blob/develop/LICENSE
+Copyright: © ️ 江苏蒸汽凡星科技有限公司. All rights reserved.
+ShortDescription: Network acceleration and script tools for game platforms.
+Moniker: watttoolkit
+Tags:
+- android-app
+- avalonia
+- avaloniaui
+- cross-platform
+- csharp
+- dotnet
+- dotnetcore
+- ios-app
+- linux-app
+- macos-app
+- mvvm
+- steam
+- steamtools
+- windows-app
+- wpf
+- xaml
+ReleaseNotes: |-
+  更新说明
+  1.  新增 Steam 本地存档管理，可按账号扫描游戏存档、查看截图位置和磁盘占用，支持批量备份存档与恢复
+  2.  改版 Steam 库存游戏页面，提供列表、详细和网格视图，支持排序
+  3.  新增游戏详情页，集中展示游戏资料、安装信息、DLC 和常用操作
+  4.  改进 Steam 游戏信息编辑，可预览基本信息和启动项的修改，支持撤销以及导入、导出修改备份
+  5.  新增游戏缓存清理，支持在 Windows、Linux 和 macOS 上扫描并选择清理 Steam、部分游戏平台及显卡的缓存
+  6.  新增 Windows 游戏进程 CPU 调度工具，可调整进程优先级和 CPU 核心分配，在系统支持时设置效率模式和内存优先级，并保存自动应用规则
+  7.  改进 Windows 游戏窗口工具，支持无边框铺满、跨屏移动、置顶、透明度、鼠标穿透和后台静音
+  8.  改版网络加速的脚本管理和脚本工坊，支持从链接导入脚本，可识别 GitHub、脚本猫和 Greasy Fork 的脚本页面。安装前可查看匹配规则、权限和依赖，已安装脚本支持筛选、检查更新和批量更新
+  9.  改进脚本生效范围设置，可按 Steam 内置浏览器、Chrome、Edge 或自定义 User-Agent 限制注入范围
+  10. Windows 账号切换新增新版 Epic Games 客户端支持
+  11. 修复Ubisoft Connect、EA app、Riot、Rockstar、Battle.net 等平台的账号切换失效问题
+  12. 优化 Windows 托盘面板，Steam 当前或最近登录的账号也可以再次点击切换 #4192
+  13. 恢复 Windows 任务栏右键菜单的 Steam 账号快速切换
+  14. 修复 Windows 桌面版与 Microsoft Store 版的账号切换桌面快捷方式失效问题
+  15. 修复 网络加速 游戏加速 点开时可能闪退的问题 #4191 #4163
+  16. 修复设置页切换导航时的滚动定位，改进主窗口启动时的位置和尺寸恢复 #4187 #4129
+  17. 升级至 Avalonia 12.2.0
+
+  文件校验
+  ──────────────────────────────────┬────────────────────────────────────────────────────────────────
+  File                              │Checksum (SHA256)
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_win_x64_aot.7z     │4735F9E2A4147D05F612FFE1296712C7C93F2CC3BBA06B8383FD4341AA7CF565
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_win_x64_aot.exe    │95BF6EFFE0A9A2ADE6B8E4F1531725A1E9048D9D3605778735F327E54397CB5C
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_win_x64_jit.7z     │00CE47B30E63377ABA468E0E5097A826A90C3EBFA01F44081960490C8662BAB2
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_win_x64_jit.exe    │A5DC8C17ECAF8727C5D27CB38EEC98A24EC6E1FAEF93CE3B430110466DC569AC
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_linux_x64_aot.tgz  │61DB1229B993B87E3627FCEE6C688BE4B49227A8CAAB9F2807F407210DEC37B5
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_linux_arm64_aot.tgz│515E93DB4240B2FA419D35BA01FD2D262941849FDDDCD233D1865196FC6DDDB8
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_macos_x64_aot.dmg  │3ABF3933BD13560BF958D98C88BAD66DB093CDA3CC5328B02BEA5E6420CE0ADD
+  ──────────────────────────────────┼────────────────────────────────────────────────────────────────
+  Steam++_v3.4.0_macos_arm64_aot.dmg│751156C66D55AC5BC59CA42BA5DC956C99879E635EFD10D799022AA718EFA716
+  ──────────────────────────────────┴────────────────────────────────────────────────────────────────
+
+  不知道该下载哪个文件?
+ReleaseNotesUrl: https://github.com/BeyondDimension/SteamTools/releases/tag/3.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
