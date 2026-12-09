@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10.x86
+PackageVersion: 10.0.16
+MinimumOSVersion: 6.1.7601.0
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  Custom: /norestart
+ProductCode: '{E14E4768-A765-4C2B-8DFC-70750BFECF62}'
+ReleaseDate: 2026-12-08
+UnsupportedOSArchitectures:
+- x86
+AppsAndFeaturesEntries:
+- DisplayName: Microsoft Windows Desktop Runtime 10.0.16 (x86)
+  DisplayVersion: 10.0.16.50000
+  ProductCode: '{E5FCB59F-DDFD-4202-B0D2-6CCB5EA2FE06}'
+  UpgradeCode: '{0F62FF89-5CC3-5DFE-EC82-DB9D826B6527}'
+  InstallerType: burn
+- DisplayName: Microsoft Windows Desktop Runtime
+  ProductCode: '{AC2874EA-51AC-47F0-8C61-DA9D6B235238}'
+  UpgradeCode: '{46BE55BC-56E7-6583-EF94-B2DDE046FB5A}'
+  InstallerType: wix
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.16/windowsdesktop-runtime-10.0.16-win-x86.exe
+  InstallerSha256: 4C2F5F103CABE571433FD5DEA6E8BEA2BB7A9128580D4F379CD1CBE5C4E7C1A6
+ManifestType: installer
+ManifestVersion: 1.28.0
