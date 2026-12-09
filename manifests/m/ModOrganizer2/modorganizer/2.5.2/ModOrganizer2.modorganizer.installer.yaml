@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ModOrganizer2.modorganizer
+PackageVersion: 2.5.2
+InstallerLocale: en-US
+InstallerType: inno
+Scope: machine
+InstallerSwitches:
+  Custom: /DIR="expand:{autopf}\MO2"
+UpgradeBehavior: install
+Protocols:
+- nxm
+FileExtensions:
+- 7z
+- ba2
+- bain
+- bsa
+- dds
+- esm
+- esp
+- fomod
+- ini
+- zip
+ProductCode: '{68ADD8CF-0653-48BD-8B14-26E43B93933C}_is1'
+ReleaseDate: 2024-08-04
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ModOrganizer2/modorganizer/releases/download/v2.5.2/Mod.Organizer-2.5.2.exe
+  InstallerSha256: D3F699D4042FF209F596D98DACD7EBAA99D27E01C3A17CD5D4E19C2BAB6ED006
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 2.5.2.0
+ManifestType: installer
+ManifestVersion: 1.28.0
