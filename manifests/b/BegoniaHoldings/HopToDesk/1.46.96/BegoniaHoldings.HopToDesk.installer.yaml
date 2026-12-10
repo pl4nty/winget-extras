@@ -2,12 +2,12 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: BegoniaHoldings.HopToDesk
-PackageVersion: 1.46.94
+PackageVersion: 1.46.96
 Installers:
 - Architecture: x86
   InstallerType: portable
-  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.94/HopToDesk.exe
-  InstallerSha256: 700D2DC986F95494070CC7F70C302F115B410CADC01FC4C43D5CEE041B7C5681
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.96/HopToDesk.exe
+  InstallerSha256: E550DA03F7CD311CCB71313EC1912A7E38B3722E819692F65C09F76D33D552D1
   Commands:
   - hoptodesk
 - Platform:
@@ -16,24 +16,24 @@ Installers:
   Architecture: x64
   InstallerType: msix
   InstallerUrl: https://dl.hoptodesk.com/hoptodesk.msix
-  InstallerSha256: 083B1E7CED9F89921BABFE6FDF6037CF87EB099DA3DCF0E902935C462393B47C
-  SignatureSha256: 8E8B97ABB6A08864AF1BFD2D894121F3A96A79EA9157B24F4781F48952AED638
+  InstallerSha256: E70976552F5937BBF846203A2F3F8D6E0BD98B1DEFF348532C0954F986374705
+  SignatureSha256: 8BBE58A175C4EC219C6E5C99DC1CBA4E095D0AF0908915B445A5960E98273B3E
   UpgradeBehavior: install
   PackageFamilyName: HopToDesk.HopToDesk_ezfdsptqdsvtr
   RestrictedCapabilities:
   - runFullTrust
   InstallationMetadata:
-    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\HopToDesk.HopToDesk_1.46.94.0_x64__ezfdsptqdsvtr'
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\HopToDesk.HopToDesk_1.46.96.0_x64__ezfdsptqdsvtr'
 - Architecture: x64
   InstallerType: portable
-  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.94/HopToDesk64.exe
-  InstallerSha256: E5032F9A3F9957DF61F5EA626B2CBAC544FCCE0EDECD70E13A5AACC0E636E8A9
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.96/HopToDesk64.exe
+  InstallerSha256: 8E8E0388712B54B9501BDA5B9A67B91BB2AA222E16AB04B6177EA141D95A558E
   Commands:
   - hoptodesk
 - Architecture: arm64
   InstallerType: portable
   InstallerUrl: https://dl.hoptodesk.com/hoptodesk-arm64.exe
-  InstallerSha256: 03A9784EF622D4774EA8D856E6FCE63183C28B42085D4F1053E20CF554406CB3
+  InstallerSha256: FF67F84ABC96BDE2EFC58D434EF2CF5C576B6653F0D1355F82930C9624192CEF
   Commands:
   - hoptodesk
 ManifestType: installer
