@@ -2,11 +2,11 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: KDE.Merkuro
-PackageVersion: '6937'
+PackageVersion: '6943'
 InstallerType: nullsoft
 Scope: machine
 ProductCode: merkuro
-ReleaseDate: 2026-12-08
+ReleaseDate: 2026-12-10
 AppsAndFeaturesEntries:
 - DisplayVersion: 27.03.70
   ProductCode: merkuro
@@ -14,7 +14,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\merkuro'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://cdn.kde.org/ci-builds/pim/merkuro/master/windows/merkuro-master-6937-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 095961CA026741EF977529724D5DDCA2F3BC21C40670C98A25B3771D50783E94
+  InstallerUrl: https://cdn.kde.org/ci-builds/pim/merkuro/master/windows/merkuro-master-6943-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: D985112FB5A6B33356C1E70949DDFF4AFB6C740DB57F63A825FD5ECDE4133F5C
 ManifestType: installer
 ManifestVersion: 1.28.0
