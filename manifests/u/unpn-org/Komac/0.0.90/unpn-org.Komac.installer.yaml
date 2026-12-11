@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: unpn-org.Komac
+PackageVersion: 0.0.90
+InstallerType: portable
+Commands:
+- ath
+ReleaseDate: 2026-12-07
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/unpn-org/Komac/releases/download/v0.0.90/komac-0.0.90-x86_64-pc-windows-msvc.exe
+  InstallerSha256: 00F8548AB2D2C6513ACCD78C3B2C5E3B9148343916E30B9541D75C2FF12CEB29
+  UnsupportedOSArchitectures:
+  - arm64
+- Architecture: arm64
+  InstallerUrl: https://github.com/unpn-org/Komac/releases/download/v0.0.90/komac-0.0.90-aarch64-pc-windows-msvc.exe
+  InstallerSha256: BB16AF0739A70FF4F0F28244A01D3ABD7723C15B300644BF2EE77B438279A0E7
+ManifestType: installer
+ManifestVersion: 1.28.0

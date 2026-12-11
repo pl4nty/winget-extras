@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.WindowsAppRuntime.2
+PackageVersion: 2.7.2
+InstallerType: exe
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: --quiet
+  SilentWithProgress: --quiet
+UpgradeBehavior: install
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.microsoft.com/download/bd74e118-2584-4bad-b079-550a73f7acbd/WindowsAppRuntimeInstall-x86.exe
+  InstallerSha256: 066963672130BCF6C2BA43B4291B39EFE7631E414AB9A79B5E59A8FE5E70C805
+- Architecture: x64
+  InstallerUrl: https://download.microsoft.com/download/5ac018bb-e41f-46bc-a070-1d2b1672caf6/WindowsAppRuntimeInstall-x64.exe
+  InstallerSha256: 868F590FB7C3D714F00DE4131B2C2B7108147FE3F52E4C6CB00A343918305F4F
+- Architecture: arm64
+  InstallerUrl: https://download.microsoft.com/download/1202109d-65d2-4f55-82f3-d69ef20a8388/WindowsAppRuntimeInstall-arm64.exe
+  InstallerSha256: 84BC06B877B72FF94CD3C8AB9B6864258CFC7D30A27989D47DF712A27CD3D7D5
+ManifestType: installer
+ManifestVersion: 1.28.0

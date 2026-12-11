@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 46.0.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  ⚠️ Breaking / behavior changes
+  - Copilot commands in global mode: rulesync generate --global with the copilot target and the commands feature now writes each command as ~/.copilot/skills/<name>/SKILL.md. Before, it wrote nothing. A hand-written personal skill of the same name is never overwritten; the command is skipped with a warning instead. By @dyoshikawa in #4178
+  - kiro-cli global output follows KIRO_HOME: when KIRO_HOME is set to a valid absolute path, global kiro-cli output and imports use $KIRO_HOME/... instead of ~/.kiro/.... Invalid values fall back to ~/.kiro, as Kiro documents. A global run fails if KIRO_HOME overlaps a rulesync input root. kiro-ide and kiro are unchanged. By @dyoshikawa in #4176
+  - Takt ignore: .rulesync/.aiignore patterns are now written as Read(...) denies in .takt/config.yaml (provider_options.claude.permissions.deny) for the Claude providers. By @dyoshikawa in #4175
+  - Qoder rule globs: nested-rule import no longer resolves ../ globs. A bare subproject-directory glob, or a match-everything glob next to specific ones, is written as always_on. A negation keeps the full list. By @dyoshikawa in #4168
+  - Parser error messages: YAML, TOML and JSON parse errors now show only the reason and line/column, without snippets of the file, so credentials are not echoed to terminals or CI logs. This includes the CLI top level and --json output. By @dyoshikawa in #4181
+
+  Features
+  - models: new global-only goose and hermesagent targets. By @dyoshikawa in #4169
+  - hooks: the canonical preCompact maps to Codewhale's pre_compact event. By @dyoshikawa in #4171
+  - Claude Code: a rule can be written to loop.md or as an output style with claudecode.channel. By @dyoshikawa in #4172
+
+  Fixes
+  - Subagents: non-mapping tool sections are ignored safely in every adapter. By @521Peter in #4163 and @dyoshikawa in #4167
+  - DeepCode: rules keep folding into the shared all-tools key. The gitlabduo warning wording is fixed. By @dyoshikawa in #4168
+
+  Docs
+  - Add a privacy policy for CLI and MCP data handling. By @BabisK in #4146
+  - Keep PRIVACY.md in sync and clarify its scope. By @dyoshikawa in #4166
+
+  Contributors
+  - @BabisK made their first contribution in #4146
+  - @521Peter
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v46.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

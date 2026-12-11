@@ -1,0 +1,134 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Purslane.RustDesk
+PackageVersion: 1.5.4
+PackageLocale: en-US
+Publisher: Purslane Tech Pte. Ltd.
+PublisherUrl: https://rustdesk.com/
+PublisherSupportUrl: https://rustdesk.com/support/
+PrivacyUrl: https://rustdesk.com/privacy/
+Author: Purslane Tech Pte. Ltd.
+PackageName: RustDesk
+PackageUrl: https://rustdesk.com/
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/rustdesk/rustdesk/blob/HEAD/LICENCE
+Copyright: © 2026 Purslane Ltd. All rights reserved.
+ShortDescription: The fast and open-source remote access and support software.
+Description: RustDesk is a full-featured open source remote control alternative for self-hosting and security with minimal configuration.
+Moniker: rustdesk
+Tags:
+- anydesk
+- p2p
+- rdp
+- remote-control
+- remote-desktop
+- self-hosting
+- teamviewer
+- vnc
+Agreements:
+- Agreement: |-
+    The following is the official warning stated by the RustDesk developers on all their download pages:
+
+    « WARNING: YOU MAY BE BEING SCAMMED! If you are on the phone with someone you DON'T know AND TRUST who has asked you to install RustDesk, do not install and hang up immediately. They are likely a scammer trying to steal your money or other private information. »
+
+    If you are not in this situation, you can agree to this prompt.
+ReleaseNotes: |-
+  ───────────────┬──────────────────┬─────────────┬─────────────┬──────────────┬─────────────┬──────────────┬───────
+  Architecture   │Windows           │Ubuntu       │Mac          │Android       │Flatpak      │iOS           │Web
+  ───────────────┼──────────────────┼─────────────┼─────────────┼──────────────┼─────────────┼──────────────┼───────
+  x86-64 (64-bit)│EXE   MSI         │Download     │Download     │Universal     │Download     │              │Go
+  ───────────────┼──────────────────┼─────────────┼─────────────┼──────────────┼─────────────┼──────────────┼───────
+  AArch64 (ARM64)│EXE   MSI         │Download     │Download     │Download      │Download     │App Store     │
+  ───────────────┼──────────────────┼─────────────┼─────────────┼──────────────┼─────────────┼──────────────┼───────
+  ARMv7 (32-bit) │                  │Download     │             │Download      │             │              │
+  ───────────────┼──────────────────┼─────────────┼─────────────┼──────────────┼─────────────┼──────────────┼───────
+  RISC-V (64-bit)│                  │Download     │             │              │             │              │
+  ───────────────┼──────────────────┼─────────────┼─────────────┼──────────────┼─────────────┼──────────────┼───────
+  x86-32 (32-bit)│EXE (Legacy)      │             │             │              │             │              │
+  ───────────────┴──────────────────┴─────────────┴─────────────┴──────────────┴─────────────┴──────────────┴───────
+  For more downloads (Fedora / Arch Linux / Suse / AppImage): check below please
+
+  For the latest features: check out the nightly build
+
+  Changelog
+  Changelog
+
+  Added
+  - feat: support custom Quit button text in incoming-only clients #16968
+  - feat: allow custom clients to hide username and password login #17092
+  - Feat: Windows, and an option to skip firewall rules #17107
+  - macOS: implement View Camera (remote camera viewing) #17135
+  - feat(linux): ship DRM capture in every Linux package behind allow-drm-capture #17089
+  - Make the idle API heartbeat interval configurable #17256
+  - Add keyboard mode to Display settings #17236
+  - feat: add custom client options to hide session toolbar actions and menus #17318
+  - ci: add linux riscv64 build #16374
+  - Feature: Address book & accessible devices side panels resizable #17153
+
+  Changes
+  - refact: Remove outdated selinux helper card #17197
+  - Update rustls to 0.23.46 #17371
+
+  Fixes
+  - fix(macos): use a patched default-net 0.22 to fix a launch panic #16954
+  - fix(flutter): show Windows drives when sorting by size or type #16973
+  - clipboard: declare file sizes in the Windows file list #16240
+  - fix(linux): preserve maximized layout after minimize and restore #16988
+  - fix(android): move the log toggle native into ffi.FFI #16993
+  - fix(linux): forward horizontal wheel events through uinput #16986
+  - fix(lang): pick the Norwegian translation for no and nn locales #17010
+  - fix(fs): recognise compressed file extensions in any letter case #17017
+  - fix: subscribe clipboard services from permission switches only after authorization #17065
+  - fix: ignore keyboard and clipboard switches on non-remote connections #17062
+  - fix(android): sync input service state to enable-keyboard without the UI #17064
+  - fix(android): enforce keyboard permission for remote input #17061
+  - fix(terminal): background opacity, 1.0 #17075
+  - fix: win, reg update, check #17040
+  - fix(linux): keep the cursor visible over blank X11 cursors #17078
+  - fix(linux/uinput): round relative mouse moves symmetrically #17087
+  - Initialize libsodium before anything uses it #16974
+  - fix(wayland): preserve unmatched streams and validate display offset cache #17073
+  - fix(mobile): align the virtual mouse handle with the peer cursor #17108
+  - Fix/privacy mode2 initialization #17090
+  - Fix/windows clipboard response leak #17113
+  - fix: omit preset address book password from sysinfo uploads #17130
+  - fix(windows): show an installation tip for a missing service #16948
+  - fix(ci): keep the caret in dialog text fields on Flutter 3.44 desktop builds #17146
+  - Fix/macos update dmg eject #16921
+  - Fix/cm chat remote input #17119
+  - fix(windows): send navigation keys with the extended flag #17174
+  - Fix/tcp websocket error propagation #16946
+  - fix(linux): capture Wayland portals that offer only DMA-BUF (niri) #17175
+  - fix(fs): compare modified time in whole seconds in write confirmation #17290
+  - fix(terminal): call ConPTY as stdcall so the 32-bit Windows terminal helper no longer crashes #17302
+  - fix(android): list interfaces without RTM_GETLINK #17303
+  - Drmtap packet min #17286
+  - fix(linux): reap xrandr child process in change_resolution_directly #17213
+  - fix(wayland): no "select the screen" hint when the restore token skips the picker #17319
+  - fix(wayland): send portal wheel scrolls as discrete steps #17295
+  - Fix/unix ipc auth #17235
+  - fix(windows): forward Unicode Auto-Type input #16481
+  - fix(linux): keep the window background transparent with Flutter >= 3.27 #17347
+  - fix(appimage): look up host libraries in /usr/lib on aarch64 #17358
+  - fix(clipboard): avoid triggering lazy macOS file URL providers #17328
+  - fix(flutter): leave no orphan "waiting for image" dialog on reconnect #17357
+  - Fix/privacy mode display crash recovery #17333
+  - fix: keep the Telegram bot token out of logs and off TLS fallback #17375
+  - fix(macos): stop ScreenCaptureKit audio capture when the stream is dropped #17378
+  - fix(linux): wake the tray event loop at its WaitUntil deadline #17403
+  - fix(mobile): keep file manager bottom sheet above system navigation bar #17393
+  - fix(appimage): verify bundled apt packages and keep the CWD off search paths #17404
+  - fix(windows): ship app icons with a frame for every shell size #17412
+  - fix(mobile): move the key bar out of the canvas gesture region #17379
+  - fix: improve close reason delivery during session shutdown #17279
+  - fix(linux): restrict root terminals to the active root desktop #17395
+  - fix(linux): do not start --server while the system is entering sleep #17373
+  - Fix remote ID text being selected when peer suggestions refresh on Flutter 3.44 desktop #17419
+ReleaseNotesUrl: https://github.com/rustdesk/rustdesk/releases/tag/1.5.4
+Icons:
+- IconUrl: https://raw.githubusercontent.com/rustdesk/rustdesk/14a4b197adc8b80fc954ad11fde50d443305a176/res/128x128%402x.png
+  IconFileType: png
+  IconSha256: D1F9E63BE757F345CFA3B3A0592AB02897935074E3876419F70FB554CEF5872F
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

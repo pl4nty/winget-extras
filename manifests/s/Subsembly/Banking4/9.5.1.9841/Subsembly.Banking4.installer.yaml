@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Subsembly.Banking4
+PackageVersion: 9.5.1.9841
+InstallerType: exe
+InstallModes:
+- interactive
+ReleaseDate: 2026-12-11
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://subsembly.com/download/TopBanking4Setup.exe
+  InstallerSha256: 5518178FA79E971ADAAC86A13077F1F8D144EC9BF1EDA36D7153BB32B0D555AC
+ManifestType: installer
+ManifestVersion: 1.28.0

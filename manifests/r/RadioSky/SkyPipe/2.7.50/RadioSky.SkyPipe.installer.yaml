@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RadioSky.SkyPipe
+PackageVersion: 2.7.50
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+ProductCode: Radio-SkyPipe_is1
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- DisplayName: Radio-SkyPipe version 2.7.50
+  ProductCode: Radio-SkyPipe_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Radio-SkyPipe II'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://winget.tplant.com.au/download/r/RadioSky/SkyPipe/2.7.50/RSPII_Install_2_7_50.exe
+  InstallerSha256: 1A810DB3EB9E7E0C4397C2E7A70A71CEF767A7B5DCFFA2A011AEFD4734C1E183
+ManifestType: installer
+ManifestVersion: 1.28.0

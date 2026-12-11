@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Maxon.Cinebench
+PackageVersion: 2026.1.5
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Cinebench.exe
+  PortableCommandAlias: cinebench
+ReleaseDate: 2026-12-09
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://mx-app-blob-prod.maxon.net/mx-package-production/website/windows/maxon/cinebench/Cinebench2026_win_x86_64.zip
+  InstallerSha256: 199B2F5EEB663CF94455DDA02041F1A4426E80423D45B4BEEDA6A1A6184A6BB6
+- Architecture: arm64
+  InstallerUrl: https://mx-app-blob-prod.maxon.net/mx-package-production/website/windows/maxon/cinebench/Cinebench2026_win_arm64.zip
+  InstallerSha256: 58BF445BC1FD2857C2285A521CC5EC9476AA49039B59A6428A4A1AA6D4B08599
+ManifestType: installer
+ManifestVersion: 1.28.0
