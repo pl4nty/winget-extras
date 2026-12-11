@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.FluentUISystemIcons.Resizable
+PackageVersion: 1.1.348
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/microsoft/fluentui-system-icons/raw/refs/tags/1.1.348/fonts/FluentSystemIcons-Resizable.ttf
+  InstallerSha256: 3D2BF2D894DE1DC5A04165FB937B0EEDE5105547424109E0BFAC3EB719E4AFFC
+ManifestType: installer
+ManifestVersion: 1.28.0
