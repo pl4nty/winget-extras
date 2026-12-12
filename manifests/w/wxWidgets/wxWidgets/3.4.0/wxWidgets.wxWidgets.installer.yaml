@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: wxWidgets.wxWidgets
+PackageVersion: 3.4.0
+InstallerType: inno
+ProductCode: wxWidgets_is1
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: wxWidgets_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxMSW-3.4.0-Setup.exe
+  InstallerSha256: 749CCB29FD6FBC1DFCB687B6D96854754DCC3F5634143A8194CDCFF76ABE3079
+ManifestType: installer
+ManifestVersion: 1.28.0
