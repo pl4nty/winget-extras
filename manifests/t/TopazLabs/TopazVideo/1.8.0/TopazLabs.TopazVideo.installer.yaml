@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TopazLabs.TopazVideo
+PackageVersion: 1.8.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{E86F96A6-D594-4C08-8051-BE41F19FEC49}'
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- ProductCode: '{E86F96A6-D594-4C08-8051-BE41F19FEC49}'
+  UpgradeCode: '{CECEE880-8531-44D3-9B50-D96742B093A7}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Topaz Labs LLC\Topaz Video'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.topazlabs.com/deploy/TopazVideoStudio/1.8.0/TopazVideo-1.8.0.msi
+  InstallerSha256: 9FFDA35FAB0F7755300CD642462040EE51FAEE66EAC602785D2EAE28339D067E
+ManifestType: installer
+ManifestVersion: 1.28.0
