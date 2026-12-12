@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ActiveState.StateTool
+PackageVersion: 0.48.2
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: state-install\state-installer.exe
+Scope: user
+InstallerSwitches:
+  Silent: -f -c exit
+  SilentWithProgress: -f -c exit
+ReleaseDate: 2026-12-11
+Installers:
+- Architecture: x64
+  InstallerUrl: https://state-tool.s3.amazonaws.com/update/state/release/0.48.2/windows-amd64/state-windows-amd64-0.48.2-SHAf9e2137.zip
+  InstallerSha256: 8F9DECFA3241EAAE95B17B45F6132DFAB262D8BA7EAE1893A37102AF0503D6B9
+ManifestType: installer
+ManifestVersion: 1.28.0

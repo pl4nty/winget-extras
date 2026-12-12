@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.2
+# Created by Anthelion using komac v0.0.91
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: reaConverter.reaConverterLite
-PackageVersion: 8.0.265
+PackageVersion: 8.0.266
 InstallerType: inno
 Scope: machine
 FileExtensions:
@@ -16,7 +16,7 @@ FileExtensions:
 - tif
 - webp
 ProductCode: '{60ACEAD5-3E8B-4353-BEF1-B0C065CA0951}_is1'
-ReleaseDate: 2026-12-04
+ReleaseDate: 2026-12-11
 AppsAndFeaturesEntries:
 - DisplayName: reaConverter 8 Lite
   ProductCode: '{60ACEAD5-3E8B-4353-BEF1-B0C065CA0951}_is1'
@@ -26,6 +26,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.reaconverter.com/download/reaConverterLite-Setup.exe
-  InstallerSha256: FA88AD79EC3EB8CCE4698A80BF063866F547CC5001CDE5C739836994C7A85731
+  InstallerSha256: 86025DD6DF3339BB73895E2E1E68C18C089E1112031055970D1A8D4265A99777
 ManifestType: installer
 ManifestVersion: 1.28.0
