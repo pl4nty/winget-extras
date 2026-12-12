@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.2
+# Created by Anthelion using komac v0.0.91
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: GrindingGearGames.PathOfExile2
-PackageVersion: 0.5.5.1526
+PackageVersion: 1.0.0.6022
 PackageLocale: en-US
 Publisher: Grinding Gear Games
 PublisherUrl: https://www.grindinggear.com/
