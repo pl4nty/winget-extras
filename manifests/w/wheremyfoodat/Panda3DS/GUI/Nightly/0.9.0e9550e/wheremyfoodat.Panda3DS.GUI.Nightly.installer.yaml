@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: wheremyfoodat.Panda3DS.GUI.Nightly
+PackageVersion: 0.9.0e9550e
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Alber.exe
+ReleaseDate: 2026-12-11
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://nightly.link/wheremyfoodat/Panda3DS/workflows/Qt_Build/master/Windows%20executable.zip
+  InstallerSha256: 44913E565FAFA344DF122B224503BBD0749A356BA91CF6F47AB719E27DF6BF98
+ManifestType: installer
+ManifestVersion: 1.28.0

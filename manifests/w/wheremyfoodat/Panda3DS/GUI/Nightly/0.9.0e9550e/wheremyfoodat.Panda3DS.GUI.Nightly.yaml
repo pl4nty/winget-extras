@@ -1,0 +1,8 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
+
+PackageIdentifier: wheremyfoodat.Panda3DS.GUI.Nightly
+PackageVersion: 0.9.0e9550e
+DefaultLocale: en-US
+ManifestType: version
+ManifestVersion: 1.28.0
