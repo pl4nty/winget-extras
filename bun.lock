@@ -4,7 +4,7 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "@ai-sdk/groq": "4.0.92",
+        "@ai-sdk/groq": "4.0.93",
         "anthelion": "github:UnownPlain/anthelion-external#5d54c946878a65c7fa1e196947789bcfcc347568",
         "fflate": "0.8.4",
         "unicode-case-folding": "2.1.0",
@@ -21,11 +21,11 @@
   "packages": {
     "@ai-sdk/gateway": ["@ai-sdk/gateway@4.0.161", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.87", "@vercel/oidc": "3.2.0" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-x3UcBMfBemlzrMG7oVca3fKcwlYBNMz8SCdMl8pAkMlj4uXSNn02w+untMNX9F46Cll/Z2mBhRX85Ut5RWbKVw=="],
 
-    "@ai-sdk/groq": ["@ai-sdk/groq@4.0.92", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.89" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-ujXPl0ibGiQ+KOTyOLaK+4WLGrl251ZwJHHo0+40qCQEdSxeU4cKFc2hful9FeuDNzM+izVKmb8rvVZ4aIr/wg=="],
+    "@ai-sdk/groq": ["@ai-sdk/groq@4.0.93", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.90" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-Ex4Rk2jZwer3b0zI437CPH5D3ZWm80BOikokSeIMr7MbJuTS9dR/6l5yox5BB5a029yFCGn6SIoAdFYRlduikg=="],
 
     "@ai-sdk/provider": ["@ai-sdk/provider@4.0.40", "", { "dependencies": { "json-schema": "^0.4.0" } }, "sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA=="],
 
-    "@ai-sdk/provider-utils": ["@ai-sdk/provider-utils@5.0.89", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@standard-schema/spec": "^1.1.0", "@workflow/serde": "4.1.0", "eventsource-parser": "^3.1.1" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-yFnWd+eHQzdVjytY1GoPTqzQ/ZWbCTioG9ksAJQdvW5PWffUnN8xcjKWqpD+idzgwmXfOiqhFsFwA3zP6jOTXA=="],
+    "@ai-sdk/provider-utils": ["@ai-sdk/provider-utils@5.0.90", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@standard-schema/spec": "^1.1.0", "@workflow/serde": "4.1.0", "eventsource-parser": "^3.1.1" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-09F//dlAwT+ButDMb4zRastvb1UOsTpZJqF8vlN4OSif12/nib624vhfGFrVqvsVeCBKAXkLYtYckEHXI/TqYQ=="],
 
     "@octokit/app": ["@octokit/app@16.1.5", "", { "dependencies": { "@octokit/auth-app": "^8.3.1", "@octokit/auth-unauthenticated": "^7.0.5", "@octokit/core": "^7.0.8", "@octokit/oauth-app": "^8.0.4", "@octokit/plugin-paginate-rest": "^16.0.0", "@octokit/types": "^18.0.0", "@octokit/webhooks": "^14.3.0" } }, "sha512-eM/zIfRTkYg/CJpEzxA8B18Oooqr3+NtGztkfwPaPzORVll/l4aFfOVyYuGURqAHTFVcStrvXQm6wsE0eblh8g=="],
 
