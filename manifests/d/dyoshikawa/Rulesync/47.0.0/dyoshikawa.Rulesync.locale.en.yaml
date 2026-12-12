@@ -1,0 +1,92 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 47.0.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  ⚠️ Breaking / behavior changes
+  - Copilot (VS Code) project MCP moves to .mcp.json: rulesync generate with the copilot target now writes project MCP servers to the workspace-root .mcp.json, which the Copilot harness reads directly. .vscode/mcp.json is no longer written or deleted. Generate warns about servers still declared there and names the ones that would run twice, so remove them by hand. **/.vscode/mcp.json stays gitignored. In project mode, copilot now joins the shared .mcp.json group with claudecode, codebuddy, commandcode, qoder and bb, so copilot-scoped servers reach those targets too, and theirs reach Copilot. By @dyoshikawa in #4251
+  - Amp permissions are enforced through a plugin: Amp removed amp.permissions on 2026-12-04, so rules from .rulesync/permissions.* are now written as a rulesync-owned plugin, .amp/plugins/rulesync-permissions.ts. A stale amp.permissions key is removed with a warning. amp.guardedFiles.allowlist and amp.dangerouslyAllowAll are no longer written. Import still reads the old keys so existing setups can migrate. By @dyoshikawa in #4247
+  - Claude Code Interrupt: the canonical stopCancelled hook event now maps to Claude Code's Interrupt event (v2.1.335+) for claudecode and claudecode-plugin. Shared stopCancelled hooks now reach Claude Code too. Older Claude Code versions show an "Unknown hook event" dialog. In Claude Code, the matcher tests the interrupt source. By @dyoshikawa in #4261
+  - Claude Code settings:
+    - customHeadersHelper is refused, like apiKeyHelper.
+    - sandbox.credentials.preset is written only under --global, and "none" gets a warning.
+    - The managed-only allowedAdminConsoleOrgUUIDs and disableWindowsBashCommandSplit are dropped.
+    By @dyoshikawa in #4261
+  - Qoder subproject rules are written under the root .qoder/rules/, the only place Qoder CLI 1.1.106+ loads them. Legacy <dir>/.qoder/rules/ files are still imported, with a warning. By @dyoshikawa in #4228
+  - Crush MCP permission entries are written as mcp__<server>__<tool>, Crush's current name. Legacy mcp_<server>_<tool> entries for managed categories are replaced. By @dyoshikawa in #4240
+  - Copilot CLI MCP OAuth is written as the flat oauthClientId / oauthScopes / oauthPublicClient / oauthGrantType fields instead of the legacy nested oauth object. By @dyoshikawa in #4243
+  - Kiro compaction hooks: the matcher on PreCompact / PostCompact is now kept, because Kiro CLI 3.9.0+ matches it against the compaction reason. kiro-ide warns, because the IDE does not document it. By @dyoshikawa in #4263
+  - Dependencies: the major-dependencies group bump includes packages that dropped Node.js 20. rulesync already requires Node.js 22.22.0 or later. By @dependabot in #4190, and the globby 17 migration by @dyoshikawa in #4248
+
+  New targets
+  - aiderdesk: AiderDesk rules, MCP, commands, subagents, skills and hooks. By @dyoshikawa in #4242
+  - fx: the fx coding agent. By @dyoshikawa in #4244
+  - commandcode-plugin and codexcli-plugin: Agent Plugins 1.0 bundles for Command Code and Codex. By @dyoshikawa in #4246 and #4253
+
+  Features
+  - checks:
+    - Codex review: checks are written to the ## Code Review Rules section of AGENTS.md, in a marked block that rulesync keeps separate from the rules. By @dyoshikawa in #4254
+    - Takt: a check can be written as a Takt 0.80.0 machine check (takt.machine_check: true), and workflow_machine_checks.custom_scripts can now be set in permissions. By @dyoshikawa in #4262
+  - models: new junie and qwencode targets. By @dyoshikawa in #4226 and #4258
+  - workflows: new zcode target. By @dyoshikawa in #4220
+  - hooks:
+    - DeepCode global hooks. By @dyoshikawa in #4222
+    - Qwen Code: failClosed is written as onFailure, and if is passed through. By @dyoshikawa in #4230
+    - Hermes Agent: on_tool_start is supported. By @dyoshikawa in #4236
+    - Factory Droid: Claude Code tool names in regex matchers are translated. By @dyoshikawa in #4238
+    - Codex CLI: additionalContextLimit is forwarded on mcp_tool hooks. By @dyoshikawa in #4245
+    - Devin: the new canonical sessionTitle event maps to SessionTitle. By @dyoshikawa in #4257
+  - mcp:
+    - Kimi Code 2.9.0: partial overrides, startup_wait_ms and default_deferred. By @dyoshikawa in #4234
+    - bb: project MCP via .mcp.json. By @dyoshikawa in #4237
+    - deepagents: networkTimeout maps to startupTimeout. By @dyoshikawa in #4239
+  - permissions:
+    - DeepCode: web_search and notebook_edit are mapped, and import warns when a wildcard key is folded into the shared *. By @dyoshikawa in #4221 and #4255
+    - Vibe: its native web tools are mapped. By @dyoshikawa in #4229
+  - GitLab Duo: the local sandbox policy is synced. By @dyoshikawa in #4235
+  - Claude Code:
+    - CLAUDE_CONFIG_DIR is followed for global output, which also covers Xcode's Claude Agent. By @dyoshikawa in #4241
+    - A warning when the frontmatter of a project or plugin skill, command or agent exceeds 64 KB. By @dyoshikawa in #4261
+  - Codewhale: Markdown agent profiles (.codewhale/agents/*.md) are imported, and generate warns when a profile id clashes. By @dyoshikawa in #4260
+
+  Fixes
+  - AugmentCode: array MCP commands are split, with a warning about Auggie 1.3.0's direct stdio launch. By @dyoshikawa in #4227
+  - Grok Build: the trailing slash is kept on exact deny entries for directories only. By @dyoshikawa in #4232
+  - Zoo Code: the workspace command-list gate is documented and warned about. By @dyoshikawa in #4233
+  - Kiro CLI: the KIRO_HOME overlap check now compares resolved paths and also covers config-file targets. Silent fallbacks are warned about, and doctor reports resolve errors. By @dyoshikawa in #4252
+  - Security: more follow-ups to parser error redaction. By @dyoshikawa in #4250
+
+  Docs
+  - Rovo Dev: the deprecation note points to the Rovo CLI migration guide. By @dyoshikawa in #4231
+  - Bob Shell: the SessionEnd docs cite its changelog. By @dyoshikawa in #4249
+  - Letta Code: the subagent sandbox field is documented. By @dyoshikawa in #4256
+
+  Dependencies
+  - Bump the all-dependencies and major-dependencies groups, and jdx/mise-action. By @dependabot in #4188, #4189 and #4190
+
+  Contributors
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v47.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
