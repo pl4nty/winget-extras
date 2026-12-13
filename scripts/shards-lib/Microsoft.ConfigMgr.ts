@@ -50,38 +50,42 @@ async function toolsVersion(dir: string) {
 }
 
 /** Mirrors the file `globs` match as is, or zips them flat when `fileName` is a zip. */
-export async function configMgrTool(packageIdentifier: string, fileName: string, globs: string[]) {
-	const { name, payload } = await latestRelease();
-	const display = { source: 'display' } as const;
-	if (await isStateMatching({ packageIdentifier, state: name })) {
-		return { version: display, urls: () => [], state: name };
-	}
+export function configMgrTool(packageIdentifier: string, fileName: string, globs: string[]) {
+	return defineShard({
+		strategy: async () => {
+			const { name, payload } = await latestRelease();
+			const display = { source: 'display' } as const;
+			if (await isStateMatching({ packageIdentifier, state: name })) {
+				return { version: display, data: { name, version: name, files: [] } };
+			}
 
-	const dir = join(await (tools ??= extract(payload, 'SMSSETUP/TOOLS')), 'SMSSETUP', 'TOOLS');
-	// MSIs carry their own version, so they're stored under the release
-	const msi = fileName.endsWith('.msi');
-	const version = msi ? name : await toolsVersion(dir);
-	const files = (
-		await Promise.all(globs.map((glob) => Array.fromAsync(new Bun.Glob(glob).scan(dir))))
-	)
-		.flat()
-		.map((path) => Bun.file(join(dir, path)));
+			const dir = join(await (tools ??= extract(payload, 'SMSSETUP/TOOLS')), 'SMSSETUP', 'TOOLS');
+			// MSIs carry their own version, so they're stored under the release
+			const msi = fileName.endsWith('.msi');
+			const version = msi ? name : await toolsVersion(dir);
+			const files = (
+				await Promise.all(globs.map((glob) => Array.fromAsync(new Bun.Glob(glob).scan(dir))))
+			)
+				.flat()
+				.map((path) => Bun.file(join(dir, path)));
 
-	return {
-		version: msi ? display : version,
-		urls: async () => [
-			await mirrorFile(packageIdentifier, version, fileName, async () =>
+			return { version: msi ? display : version, data: { name, version, files } };
+		},
+		urls: async ({ data }) => [
+			await mirrorFile(packageIdentifier, data.version, fileName, async () =>
 				!fileName.endsWith('.zip')
-					? files[0]!
+					? data.files[0]!
 					: zipSync(
 							Object.fromEntries(
 								await Promise.all(
-									files.map(async (file) => [basename(file.name!), await file.bytes()] as const),
+									data.files.map(
+										async (file) => [basename(file.name!), await file.bytes()] as const,
+									),
 								),
 							),
 						),
 			),
 		],
-		state: name,
-	};
+		state: ({ data }) => data.name,
+	});
 }

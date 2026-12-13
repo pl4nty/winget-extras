@@ -12,11 +12,7 @@ const headers = {
 };
 
 /** Latest Windows installers from the official download page, mirrored because their URLs are signed. */
-export async function fileZilla(
-	packageIdentifier: string,
-	type: 'client' | 'server',
-	platforms: string[],
-) {
+async function installers(type: 'client' | 'server', platforms: string[]) {
 	let page = await ky(`https://filezilla-project.org/download.php?type=${type}&show_all=1`, {
 		headers,
 	}).text();
@@ -58,13 +54,21 @@ export async function fileZilla(
 		throw new Error(`Official FileZilla ${type} installers have different versions`);
 	}
 
-	return {
-		version,
-		urls: async () =>
+	return { version, data: installers };
+}
+
+export function fileZilla(
+	packageIdentifier: string,
+	type: 'client' | 'server',
+	platforms: string[],
+) {
+	return defineShard({
+		strategy: () => installers(type, platforms),
+		urls: ({ version, data }) =>
 			Promise.all(
-				installers.map(({ file, url }) =>
+				data.map(({ file, url }) =>
 					mirrorFile(packageIdentifier, version, file, () => ky(url, { headers })),
 				),
 			),
-	};
+	});
 }

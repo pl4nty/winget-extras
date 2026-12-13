@@ -1,4 +1,5 @@
-import { readFile } from 'node:fs/promises';
+import 'anthelion/globals';
+import { resolve } from 'node:path';
 
 import { defineRule } from '@/scripts/manifest-linter/rules/helpers';
 
@@ -13,15 +14,14 @@ const URL_STRATEGIES = new Set([
 ]);
 
 type Shard = {
-	strategy?: string;
+	strategy?: unknown;
 	github?: { method?: string };
-	urls?: (string | { url: string })[];
+	urls?: unknown;
 };
 
-function resolvesUrls(shard: Shard): boolean {
-	if (shard.strategy === 'github-release')
-		return (shard.github?.method ?? 'redirect') !== 'redirect';
-	return URL_STRATEGIES.has(shard.strategy ?? '');
+function resolvesUrls(strategy: string, shard: Shard): boolean {
+	if (strategy === 'github-release') return (shard.github?.method ?? 'redirect') !== 'redirect';
+	return URL_STRATEGIES.has(strategy);
 }
 
 // A URL without placeholders is fetched as-is, so new versions keep the old installer.
@@ -30,17 +30,19 @@ export const shardUrlsRule = defineRule({
 	async check({ shards, report }) {
 		await Promise.all(
 			shards
-				.filter((shard) => shard.endsWith('.json'))
+				.filter((shard) => shard.endsWith('.ts'))
 				.map(async (file) => {
-					const shard: Shard = JSON.parse(await readFile(file, 'utf8'));
-					if (!resolvesUrls(shard)) return;
-					const literal = (shard.urls ?? [])
+					const { default: shard }: { default: Shard } = await import(resolve(file));
+					const { strategy, urls } = shard;
+					if (typeof strategy !== 'string' || !Array.isArray(urls)) return;
+					if (!resolvesUrls(strategy, shard)) return;
+					const literal = (urls as (string | { url: string })[])
 						.map((entry) => (typeof entry === 'string' ? entry : entry.url))
 						.filter((url) => /^https?:\/\//.test(url) && !url.includes('{'));
 					if (literal.length === 0) return;
 					report({
 						file,
-						message: `shard replaces the ${shard.strategy} strategy URLs with literal URLs`,
+						message: `shard replaces the ${strategy} strategy URLs with literal URLs`,
 						hints: [
 							'remove urls and filter files with the strategy options, or template them from strategy data',
 						],

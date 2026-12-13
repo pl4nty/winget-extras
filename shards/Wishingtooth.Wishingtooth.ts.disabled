@@ -1,0 +1,17 @@
+export default defineShard({
+	strategy: 'static',
+	version: { source: 'product' },
+	urls: [
+		{
+			url: 'https://wishingtooth.ie/assets/wishingtooth-download/iBook.zip',
+			nestedInstallerMatches: ['iBook.exe'],
+		},
+	],
+	state: {
+		source: 'response-header',
+		url: 'https://wishingtooth.ie/assets/wishingtooth-download/iBook.zip',
+		header: 'last-modified',
+		method: 'get',
+	},
+	replace: true,
+});

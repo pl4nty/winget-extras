@@ -25,7 +25,7 @@ export const shardCoverageRule = defineRule({
 				file: directory,
 				level: 'warning',
 				message: 'package has no shard for automated updates',
-				hints: [`add shards/json/${shard}.json or shards/script/${shard}.ts`],
+				hints: [`add shards/${shard}.ts`],
 			});
 		}
 	},

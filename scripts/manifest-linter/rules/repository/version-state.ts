@@ -3,14 +3,12 @@ import { basename, dirname, join } from 'node:path';
 
 import { defineRule } from '@/scripts/manifest-linter/rules/helpers';
 
-// A script shard returns state as a `state: value` property or `state` shorthand
-// at the end of a line or object. Passing a `state` variable as an argument does not.
-const SCRIPT_STATE = /\bstate\s*(?::|,\s*$|})/m;
+// A shard sets state as a `state: value` property or `state` shorthand at the end of
+// a line or object. Passing a `state` variable as an argument does not.
+const SHARD_STATE = /\bstate\s*(?::|,\s*$|})/m;
 
 async function returnsState(shard: string): Promise<boolean> {
-	const contents = await readFile(shard, 'utf8');
-	if (shard.endsWith('.json')) return 'state' in JSON.parse(contents);
-	return SCRIPT_STATE.test(contents);
+	return SHARD_STATE.test(await readFile(shard, 'utf8'));
 }
 
 // Anthelion reads version-state/<PackageIdentifier>, without the `.Font` suffix of font
@@ -20,12 +18,12 @@ export const versionStateRule = defineRule({
 	async check({ shards, report }) {
 		await Promise.all(
 			shards
-				.filter((shard) => /\.(json|ts)$/.test(shard))
+				.filter((shard) => shard.endsWith('.ts'))
 				.map(async (shard) => {
 					const identifier = basename(shard)
 						.replace(/\.[^.]+$/, '')
 						.replace(/\.Font$/, '');
-					const seed = join(dirname(dirname(dirname(shard))), 'version-state', identifier);
+					const seed = join(dirname(dirname(shard)), 'version-state', identifier);
 					if (!(await returnsState(shard))) return;
 					if (await Bun.file(seed).exists()) return;
 					report({

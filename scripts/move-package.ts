@@ -21,11 +21,7 @@ const newPath = packagePath(root, to);
 
 const shardIdentifier = root === 'fonts' ? `${from}.Font` : from;
 const newShardIdentifier = root === 'fonts' ? `${to}.Font` : to;
-const shard = (
-	await Array.fromAsync(
-		glob(`shards/{json,script}/${shardIdentifier}.{json,json.disabled,ts,ts.disabled,.disabled}`),
-	)
-)[0];
+const shard = (await Array.fromAsync(glob(`shards/${shardIdentifier}.{ts,ts.disabled}`)))[0];
 
 for (const relativeFile of await Array.fromAsync(
 	glob('**/*.yaml', { cwd: oldPath, withFileTypes: false }),
