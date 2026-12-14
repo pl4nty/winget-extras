@@ -13,7 +13,7 @@
 	},
 	"dependencies": {
 		"@ai-sdk/groq": "4.0.94",
-		"anthelion": "github:UnownPlain/anthelion-external#929316fa5480bda7d4f78c79fd89cfd558e4c931",
+		"anthelion": "github:UnownPlain/anthelion-external#8def03cd4abda9853a64be6b51c42ddfd5662b47",
 		"fflate": "0.8.4",
 		"unicode-case-folding": "2.1.0"
 	},
@@ -22,6 +22,6 @@
 		"@types/bun": "1.4.5",
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
-		"oxlint-tsgolint": "7.0.2009"
+		"tsrs": "7.1.0-rc.3"
 	}
 }

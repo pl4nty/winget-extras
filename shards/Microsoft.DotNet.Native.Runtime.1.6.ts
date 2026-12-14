@@ -14,15 +14,15 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://globalcdn.nuget.org/packages/microsoft.net.native.compiler.{data}.nupkg',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 		{
 			url: 'https://globalcdn.nuget.org/packages/microsoft.net.native.compiler.{data}.nupkg',
-			architecture: 'x86',
+			overrides: { Architecture: 'x86' },
 		},
 		{
 			url: 'https://globalcdn.nuget.org/packages/microsoft.net.native.compiler.{data}.nupkg',
-			architecture: 'arm',
+			overrides: { Architecture: 'arm' },
 		},
 	],
 });

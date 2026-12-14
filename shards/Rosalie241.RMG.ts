@@ -5,7 +5,7 @@ export default defineShard({
 		'https://github.com/Rosalie241/RMG/releases/download/v{version}/RMG-Setup-Windows64-v{version}.exe',
 		{
 			url: 'https://github.com/Rosalie241/RMG/releases/download/v{version}/RMG-Portable-Windows64-v{version}.zip',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

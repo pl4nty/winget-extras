@@ -1,5 +1,3 @@
-import ky from 'ky';
-
 // HP's support site lists the UPD packages per OS through this endpoint. The WHQL build
 // covers Windows 10 x86/x64 and Windows 11 ARM64 with one version number.
 const OS = {
@@ -23,7 +21,7 @@ type DriverDetails = {
 };
 
 async function getDriver({ id, name, arch }: (typeof OS)[keyof typeof OS]) {
-	const { data } = await ky
+	const { data } = await Anthelion.ky
 		.post('https://support.hp.com/wcc-services/swd-v2/driverDetails', {
 			headers: { Referer: 'https://support.hp.com/' },
 			json: {

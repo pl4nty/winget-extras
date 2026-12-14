@@ -1,6 +1,3 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 import { mirror } from '@/scripts/shards-lib/mirror';
 
 const builds = 'https://www.jawset.com/builds/postshot/windows';
@@ -10,10 +7,10 @@ const builds = 'https://www.jawset.com/builds/postshot/windows';
 export default defineShard({
 	strategy: async () => {
 		const disposition =
-			(await ky.head(`${builds}/latest`)).headers.get('content-disposition') ?? '';
+			(await Anthelion.ky.head(`${builds}/latest`)).headers.get('content-disposition') ?? '';
 		const {
 			groups: [version],
-		} = match(disposition, /Postshot-(\d+(?:\.\d+)+)\.exe/);
+		} = Anthelion.match(disposition, /Postshot-(\d+(?:\.\d+)+)\.exe/);
 		return { version: version! };
 	},
 	urls: async ({ version }) => [

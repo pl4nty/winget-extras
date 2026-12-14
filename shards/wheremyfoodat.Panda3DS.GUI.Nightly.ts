@@ -1,6 +1,3 @@
-import { compareVersions, match } from 'anthelion/helpers';
-import ky from 'ky';
-
 const installerUrl =
 	'https://nightly.link/wheremyfoodat/Panda3DS/workflows/Qt_Build/master/Windows%20executable.zip';
 
@@ -12,18 +9,18 @@ const installerUrl =
 // than on the commit, otherwise a new version would be cut for the previous zip.
 export default defineShard({
 	strategy: async () => {
-		const artifact = await ky(installerUrl, { headers: { Range: 'bytes=0-0' } });
+		const artifact = await Anthelion.ky(installerUrl, { headers: { Range: 'bytes=0-0' } });
 		const state = artifact.headers.get('etag') ?? artifact.headers.get('last-modified');
 		if (!state) {
 			throw new Error('No ETag or Last-Modified header found');
 		}
 
-		const refs = await ky(
+		const refs = await Anthelion.ky(
 			'https://github.com/wheremyfoodat/Panda3DS/info/refs?service=git-upload-pack',
 		).text();
 		const {
 			groups: [commit],
-		} = match(refs, /([\da-f]{40}) refs\/heads\/master\n/);
+		} = Anthelion.match(refs, /([\da-f]{40}) refs\/heads\/master\n/);
 
 		// Annotated tags advertise the tag object first and the commit it points at as
 		// `<tag>^{}`, so the later entry wins and every tag maps to its commit.
@@ -32,7 +29,7 @@ export default defineShard({
 				([, sha, tag]): [string, string] => [tag!, sha!],
 			),
 		);
-		const [tag, tagCommit] = [...tags].sort(([a], [b]) => compareVersions(b, a))[0]!;
+		const [tag, tagCommit] = [...tags].sort(([a], [b]) => Anthelion.compareVersions(b, a))[0]!;
 
 		// git describe drops the revision when it lands exactly on a tag, as does CMake.
 		return { version: tagCommit === commit ? tag : `${tag}.${commit!.slice(0, 7)}`, data: state };

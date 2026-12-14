@@ -1,5 +1,7 @@
 import { basename, dirname } from 'node:path';
 
+import { loadGroup } from 'anthelion/packages';
+
 import { defineRule } from '@/scripts/manifest-linter/rules/helpers';
 
 function shardName(path: string): string {
@@ -10,8 +12,13 @@ function shardName(path: string): string {
 
 export const shardCoverageRule = defineRule({
 	id: 'repository/shard-coverage',
-	check({ records, shards, report }) {
-		const covered = new Set(shards.map(shardName));
+	async check({ records, shards, report }) {
+		const covered = new Set<string>();
+		for (const file of shards) {
+			if (file.endsWith('.Group.ts')) {
+				for (const id of Object.keys(await loadGroup(file))) covered.add(id.toLowerCase());
+			} else covered.add(shardName(file));
+		}
 		const packages = new Map<string, string>();
 		for (const { root, directory, manifest } of records) {
 			const shard =

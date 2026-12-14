@@ -1,6 +1,3 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 interface DownloadResponse {
 	data: {
 		FPlatform: string;
@@ -14,7 +11,7 @@ interface DownloadResponse {
 // so the four-part build comes from the installer filename instead.
 export default defineShard({
 	strategy: async () => {
-		const { data } = await ky(
+		const { data } = await Anthelion.ky(
 			'https://qidian.qq.com/store/qd_interface/Download.php?FType=0',
 		).json<DownloadResponse>();
 
@@ -23,7 +20,7 @@ export default defineShard({
 		const windows = data.find((entry) => entry.FPlatform === '1')!;
 		const {
 			groups: [version],
-		} = match(windows.FUrl, /\/QiDian(\d+(?:\.\d+)+)\.exe$/);
+		} = Anthelion.match(windows.FUrl, /\/QiDian(\d+(?:\.\d+)+)\.exe$/);
 
 		return { version: version!, data: windows.FUrl };
 	},

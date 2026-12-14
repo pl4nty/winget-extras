@@ -7,11 +7,11 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://downloads.goldensoftware.com/programs/surfer{captures.major}/Surfer_{captures.major}_Installer.msi',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 		{
 			url: 'https://downloads.goldensoftware.com/programs/surfer{captures.major}/Surfer_{captures.major}_Installer.exe',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

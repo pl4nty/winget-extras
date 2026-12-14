@@ -4,7 +4,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://github.com/modmii/modmii.github.io/releases/download/{version}/ModMii.zip',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

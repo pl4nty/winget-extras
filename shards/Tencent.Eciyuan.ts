@@ -1,6 +1,3 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 const encoder = new TextEncoder();
 
 const field = (tag: number, bytes: number[]) => [(tag << 3) | 2, bytes.length, ...bytes];
@@ -22,7 +19,7 @@ export default defineShard({
 			...entry('client_source', '1'),
 		];
 
-		const reply = await ky
+		const reply = await Anthelion.ky
 			.post('https://eciyuan.qq.com/client', {
 				body: new Uint8Array(request),
 				headers: { 'Content-Type': 'application/x-protobuf' },
@@ -31,7 +28,7 @@ export default defineShard({
 
 		const {
 			groups: [url, version],
-		} = match(reply, /(https:\/\/[\w./-]+\/eciyuan-installer-(\d+(?:\.\d+)+)_\d+\.exe)/);
+		} = Anthelion.match(reply, /(https:\/\/[\w./-]+\/eciyuan-installer-(\d+(?:\.\d+)+)_\d+\.exe)/);
 
 		return { version: version!, data: url! };
 	},

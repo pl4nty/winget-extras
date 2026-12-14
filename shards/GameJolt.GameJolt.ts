@@ -1,5 +1,3 @@
-import ky from 'ky';
-
 import { mirror } from '@/scripts/shards-lib/mirror';
 
 const api = 'https://gamejolt.com/site-api/web/discover/games';
@@ -12,7 +10,7 @@ type Package = {
 // download.gamejolt.net URLs expire after 24 hours
 export default defineShard({
 	strategy: async () => {
-		const { payload } = await ky(`${api}/packages/362412`).json<{ payload: Package }>();
+		const { payload } = await Anthelion.ky(`${api}/packages/362412`).json<{ payload: Package }>();
 		const build = payload.builds.find(
 			(b) => b.os_windows && b.primary_file.filename === 'gamejoltclientsetup.exe',
 		);
@@ -22,7 +20,7 @@ export default defineShard({
 		return { version: payload.releases[0]!.version_number, data: build.id };
 	},
 	urls: async ({ version, data }) => {
-		const { payload } = await ky
+		const { payload } = await Anthelion.ky
 			.post(`${api}/builds/get-download-url/${data}`, { json: {} })
 			.json<{ payload: { url: string } }>();
 		return [await mirror('GameJolt.GameJolt', version, payload.url)];

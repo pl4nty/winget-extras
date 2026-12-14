@@ -9,7 +9,7 @@ export default defineShard({
 		'https://www.asix.com.tw/en/support/download/file/{captures.x64}',
 		{
 			url: 'https://www.asix.com.tw/en/support/download/file/{captures.arm64}',
-			architecture: 'arm64',
+			overrides: { Architecture: 'arm64' },
 		},
 	],
 });

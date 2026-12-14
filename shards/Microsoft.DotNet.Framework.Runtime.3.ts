@@ -1,6 +1,3 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 // The .NET 3.5 bundle carries no usable version of its own: productVersion and
 // displayVersion both report burn's, not the runtime's. The Update Catalog
 // lists each servicing release by KB, and its download dialog resolves to a
@@ -14,7 +11,7 @@ export default defineShard({
 		// The catalog regularly exceeds ky's default ten-second timeout in CI.
 		const request = { timeout: 60_000, retry: 3 };
 
-		const response = await ky(catalog, request).text();
+		const response = await Anthelion.ky(catalog, request).text();
 		const rows = Array.from(
 			response.matchAll(/<tr[^>]*id="[^"]*_R\d+"[\s\S]*?<\/tr>/gi),
 			([row]) => row,
@@ -24,10 +21,14 @@ export default defineShard({
 			.map((row) => {
 				const {
 					groups: [kb],
-				} = match(row, title, 'No KB number in the catalog entry');
+				} = Anthelion.match(row, title, 'No KB number in the catalog entry');
 				const {
 					groups: [id],
-				} = match(row, /id="([0-9a-f-]{36})"/i, 'No update identifier in the catalog entry');
+				} = Anthelion.match(
+					row,
+					/id="([0-9a-f-]{36})"/i,
+					'No update identifier in the catalog entry',
+				);
 				return { kb, id };
 			})
 			.sort((a, b) => Number(b.kb) - Number(a.kb));
@@ -36,7 +37,7 @@ export default defineShard({
 			throw new Error('No .NET Framework 3.5 servicing release in the catalog');
 		}
 
-		const dialog = await ky
+		const dialog = await Anthelion.ky
 			.post(dialogUrl, {
 				...request,
 				body: new URLSearchParams({
@@ -48,7 +49,11 @@ export default defineShard({
 			.text();
 		const {
 			groups: [url],
-		} = match(dialog, /'(https:\/\/[^']+\.exe)'/i, 'No download URL in the catalog dialog');
+		} = Anthelion.match(
+			dialog,
+			/'(https:\/\/[^']+\.exe)'/i,
+			'No download URL in the catalog dialog',
+		);
 
 		return { version: `3.5.${latest.kb}`, data: url! };
 	},

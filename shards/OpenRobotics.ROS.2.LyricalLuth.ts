@@ -1,5 +1,3 @@
-import { match } from 'anthelion/helpers';
-
 // Upstream tags use dates, while package versions use the patch-release number.
 export default defineShard({
 	strategy: 'github-release',
@@ -7,7 +5,7 @@ export default defineShard({
 	version: ({ github }) => {
 		const {
 			groups: [patch],
-		} = match(github.title ?? '', /Lyrical Luth - Patch Release (\d+)/i);
+		} = Anthelion.match(github.title ?? '', /Lyrical Luth - Patch Release (\d+)/i);
 		return `1.${patch}`;
 	},
 	urls: ({ github }) => github.urls().filter((url) => /-windows-AMD64\.zip(?:\.zip)?$/.test(url)),

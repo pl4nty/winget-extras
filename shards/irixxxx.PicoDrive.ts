@@ -1,11 +1,9 @@
-import { getLatestRelease } from 'anthelion/github';
-
 // Each build's filename embeds a short commit hash that changes unpredictably
 // between releases (e.g. PicoDrive-win32-2.05-7cbcd41.zip), so filter
 // release.urls() for the win32 zip instead of templating the URL.
 export default defineShard({
 	strategy: async () => {
-		const release = await getLatestRelease({ owner: 'irixxxx', repo: 'picodrive' });
+		const release = await Anthelion.getLatestRelease({ owner: 'irixxxx', repo: 'picodrive' });
 		const urls = release
 			.urls()
 			.filter((url) => /\/PicoDrive-win32-[\d.]+-[0-9a-f]{7}\.zip$/.test(url));

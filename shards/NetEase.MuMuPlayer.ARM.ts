@@ -5,5 +5,7 @@ export default defineShard({
 		regex:
 			/https:\/\/a11\.gdl\.netease\.com\/(?<file>MuMuARM_(?<version>\d+(?:\.\d+)+)[^"?]*\.exe)/i,
 	},
-	urls: [{ architecture: 'arm64', url: 'https://a11.gdl.netease.com/{captures.file}' }],
+	urls: [
+		{ overrides: { Architecture: 'arm64' }, url: 'https://a11.gdl.netease.com/{captures.file}' },
+	],
 });

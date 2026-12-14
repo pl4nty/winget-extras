@@ -1,14 +1,11 @@
-import { compareVersions } from 'anthelion/helpers';
-import ky from 'ky';
-
 const nuget = 'https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.buildtools';
 
 export default defineShard({
 	strategy: async () => {
-		const { versions } = await ky(`${nuget}/index.json`).json<{ versions: string[] }>();
+		const { versions } = await Anthelion.ky(`${nuget}/index.json`).json<{ versions: string[] }>();
 		const version = versions
 			.filter((v) => !v.includes('-'))
-			.sort(compareVersions)
+			.sort(Anthelion.compareVersions)
 			.at(-1);
 		if (!version) {
 			throw new Error('No stable Microsoft.Windows.SDK.BuildTools version found');
@@ -21,7 +18,7 @@ export default defineShard({
 	urls: ({ data }) =>
 		(['x86', 'x64', 'arm64'] as const).map((architecture) => ({
 			url: data.url,
-			architecture,
+			overrides: { Architecture: architecture },
 			nestedInstallerMatches: [`bin/${data.platform}/${architecture}/`],
 		})),
 });

@@ -9,7 +9,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack{captures.pack}.zip',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 			nestedInstallerMatches: ['VBCABLE_Setup_x64.exe'],
 		},
 	],

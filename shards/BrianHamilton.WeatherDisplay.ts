@@ -7,6 +7,9 @@ export default defineShard({
 	version: '{version| Build |.}',
 	urls: [
 		'https://www.weather-display.com/downloadfiles/wdisplay32.exe',
-		{ url: 'https://www.weather-display.com/downloadfiles/wdisplay64.exe', architecture: 'x64' },
+		{
+			url: 'https://www.weather-display.com/downloadfiles/wdisplay64.exe',
+			overrides: { Architecture: 'x64' },
+		},
 	],
 });

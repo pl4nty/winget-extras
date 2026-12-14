@@ -1,9 +1,6 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 export default defineShard({
 	strategy: async () => {
-		const { latest } = await ky
+		const { latest } = await Anthelion.ky
 			.post('https://downloaders.azurewebsites.net/downloaders/mft_downloader/helper.php', {
 				body: new URLSearchParams({ action: 'get_versions' }),
 			})
@@ -14,7 +11,7 @@ export default defineShard({
 		// unexpected shape is an upstream change worth failing on.
 		const {
 			groups: [release, build],
-		} = match(latest, /^(\d+\.\d+\.\d+)-(\d+)$/);
+		} = Anthelion.match(latest, /^(\d+\.\d+\.\d+)-(\d+)$/);
 
 		return { version: `${release}.${build}`, data: release! };
 	},

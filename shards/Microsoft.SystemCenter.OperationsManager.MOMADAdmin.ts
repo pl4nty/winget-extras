@@ -4,7 +4,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://download.microsoft.com/download/6314b969-ddb8-42f2-aec0-5c96e8c4630a/SCOM_2025.zip',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 			nestedInstallerMatches: ['SupportTools/amd64/MomADAdmin.exe'],
 		},
 	],

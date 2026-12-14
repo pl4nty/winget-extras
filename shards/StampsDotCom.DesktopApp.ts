@@ -5,7 +5,7 @@ export default defineShard({
 		'https://resources.stamps.com/site/resources/thinclient/InstallStamps.exe',
 		{
 			url: 'https://resources.stamps.com/site/resources/thinclient/InstallStamps64.exe',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 	state: {

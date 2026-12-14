@@ -7,12 +7,12 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://www.mitec.cz/wp/files/MSIX.zip',
-			architecture: 'x86',
+			overrides: { Architecture: 'x86' },
 			nestedInstallerMatches: ['MSIX.exe'],
 		},
 		{
 			url: 'https://www.mitec.cz/wp/files/MSIX.zip',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 			nestedInstallerMatches: ['MSIX64.exe'],
 		},
 	],

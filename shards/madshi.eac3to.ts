@@ -1,11 +1,9 @@
-import { match } from 'anthelion/helpers';
 import { strFromU8, unzipSync } from 'fflate';
-import ky from 'ky';
 
 // madshi.net publishes eac3to only as an unversioned zip; its changelog opens with the version.
 export default defineShard({
 	strategy: async () => {
-		const response = await ky('https://madshi.net/eac3to.zip');
+		const response = await Anthelion.ky('https://madshi.net/eac3to.zip');
 		const state = response.headers.get('etag') ?? response.headers.get('last-modified');
 		if (!state) {
 			throw new Error('No ETag or Last-Modified header found');
@@ -19,7 +17,10 @@ export default defineShard({
 			throw new Error('eac3to/changelog.txt is missing from the archive');
 		}
 
-		return { version: match(strFromU8(changelog), /^\s*v(\d+(?:\.\d+)+)/).groups[0], data: state };
+		return {
+			version: Anthelion.match(strFromU8(changelog), /^\s*v(\d+(?:\.\d+)+)/).groups[0],
+			data: state,
+		};
 	},
 	urls: ['https://madshi.net/eac3to.zip'],
 	state: ({ data }) => data,

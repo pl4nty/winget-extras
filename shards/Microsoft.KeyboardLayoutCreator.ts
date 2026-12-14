@@ -2,9 +2,7 @@ import { mkdtemp } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-import { match } from 'anthelion/helpers';
 import { $ } from 'bun';
-import ky from 'ky';
 
 import { mirrorFile } from '@/scripts/shards-lib/mirror';
 
@@ -15,8 +13,13 @@ type Details = {
 // MSKLC.exe is a plain 7-Zip SFX that only extracts MSKLC.msi, so mirror the MSI
 export default defineShard({
 	strategy: async () => {
-		const page = await ky('https://www.microsoft.com/en-us/download/details.aspx?id=102134').text();
-		const { groups } = match(page, /<script>window\.__DLCDetails__=(\{.+?\})<\/script>/is);
+		const page = await Anthelion.ky(
+			'https://www.microsoft.com/en-us/download/details.aspx?id=102134',
+		).text();
+		const { groups } = Anthelion.match(
+			page,
+			/<script>window\.__DLCDetails__=(\{.+?\})<\/script>/is,
+		);
 		const file = (JSON.parse(groups[0]) as Details).dlcDetailsView.downloadFile.find(
 			({ name }) => name === 'MSKLC.exe',
 		);
@@ -27,7 +30,7 @@ export default defineShard({
 		await mirrorFile('Microsoft.KeyboardLayoutCreator', version, 'MSKLC.msi', async () => {
 			const dir = await mkdtemp(join(tmpdir(), 'msklc-'));
 			const exe = join(dir, 'MSKLC.exe');
-			await Bun.write(exe, await ky(data, { timeout: 300_000, retry: 3 }));
+			await Bun.write(exe, await Anthelion.ky(data, { timeout: 300_000, retry: 3 }));
 			return new Uint8Array(await $`7z e -so ${exe} MSKLC/MSKLC.msi`.arrayBuffer());
 		}),
 	],

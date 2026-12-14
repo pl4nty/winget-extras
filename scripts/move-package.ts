@@ -23,6 +23,29 @@ const shardIdentifier = root === 'fonts' ? `${from}.Font` : from;
 const newShardIdentifier = root === 'fonts' ? `${to}.Font` : to;
 const shard = (await Array.fromAsync(glob(`shards/${shardIdentifier}.{ts,ts.disabled}`)))[0];
 
+async function groupEdit(fromId: string, toId: string) {
+	for await (const file of glob('shards/*.Group.ts')) {
+		const prefix = basename(file, '.Group.ts');
+		if (fromId !== prefix && !fromId.startsWith(prefix + '.')) continue;
+		const { loadGroup } = await import('anthelion/packages');
+		const members = await loadGroup(file);
+		if (!Object.hasOwn(members, fromId)) continue;
+		if (toId !== prefix && !toId.startsWith(prefix + '.')) {
+			throw new Error(`Move ${fromId} out of ${file} before changing its prefix`);
+		}
+		if (Object.hasOwn(members, toId)) throw new Error(`${toId} already exists in ${file}`);
+		const source = await readFile(file, 'utf8');
+		const key = new RegExp(`^([ \\t]*)(['"])${RegExp.escape(fromId)}\\2(?=\\s*:)`, 'm');
+		if (!key.test(source)) throw new Error(`Cannot locate the key for ${fromId} in ${file}`);
+		return {
+			file,
+			contents: source.replace(key, (_, indent, quote) => indent + quote + toId + quote),
+		};
+	}
+}
+
+const edit = shard ? undefined : await groupEdit(shardIdentifier, newShardIdentifier);
+
 for (const relativeFile of await Array.fromAsync(
 	glob('**/*.yaml', { cwd: oldPath, withFileTypes: false }),
 )) {
@@ -42,6 +65,7 @@ for (const relativeFile of await Array.fromAsync(
 await mkdir(dirname(newPath), { recursive: true });
 await rename(oldPath, newPath);
 
+if (edit) await writeFile(edit.file, edit.contents);
 if (shard) {
 	await rename(shard, shard.replace(shardIdentifier, newShardIdentifier));
 }

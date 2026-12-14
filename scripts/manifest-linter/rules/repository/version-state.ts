@@ -1,6 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import { basename, dirname, join } from 'node:path';
 
+import { loadGroup } from 'anthelion/packages';
+
 import { defineRule } from '@/scripts/manifest-linter/rules/helpers';
 
 // A shard sets state as a `state: value` property or `state` shorthand at the end of
@@ -20,17 +22,25 @@ export const versionStateRule = defineRule({
 			shards
 				.filter((shard) => shard.endsWith('.ts'))
 				.map(async (shard) => {
-					const identifier = basename(shard)
-						.replace(/\.[^.]+$/, '')
-						.replace(/\.Font$/, '');
-					const seed = join(dirname(dirname(shard)), 'version-state', identifier);
-					if (!(await returnsState(shard))) return;
-					if (await Bun.file(seed).exists()) return;
-					report({
-						file: shard,
-						message: 'shard returns state but has no version-state seed',
-						hints: [`add version-state/${identifier} with the state of the merged manifest`],
-					});
+					if (!shard.endsWith('.Group.ts') && !(await returnsState(shard))) return;
+					const ids = shard.endsWith('.Group.ts')
+						? Object.entries(await loadGroup(shard))
+								.filter(
+									([, member]) =>
+										member.state !== undefined || SHARD_STATE.test(String(member.strategy)),
+								)
+								.map(([id]) => id)
+						: [basename(shard, '.ts')];
+					for (const id of ids) {
+						const identifier = id.replace(/\.Font$/, '');
+						const seed = join(dirname(dirname(shard)), 'version-state', identifier);
+						if (await Bun.file(seed).exists()) continue;
+						report({
+							file: shard,
+							message: 'shard returns state but has no version-state seed',
+							hints: [`add version-state/${identifier} with the state of the merged manifest`],
+						});
+					}
 				}),
 		);
 	},

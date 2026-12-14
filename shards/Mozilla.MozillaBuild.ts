@@ -7,7 +7,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-{version}.exe',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

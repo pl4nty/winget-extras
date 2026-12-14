@@ -8,7 +8,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://cdn.dialux.com/evo/DIALux_evo_{captures.minor}_{captures.patch}.exe',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

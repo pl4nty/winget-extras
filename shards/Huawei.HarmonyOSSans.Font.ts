@@ -1,6 +1,3 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 // Huawei does not provide ETag or Last-Modified headers for this rolling URL.
 // Read the ZIP central directory and use its stored font CRCs as a cheap state
 // token instead of downloading and hashing the 52 MB archive on every run.
@@ -8,14 +5,14 @@ const url = 'https://developer.huawei.com/images/download/general/HarmonyOS-Sans
 
 export default defineShard({
 	strategy: async () => {
-		const response = await ky(url, {
+		const response = await Anthelion.ky(url, {
 			headers: { range: 'bytes=-65557' },
 		});
 		const bytes = new Uint8Array(await response.arrayBuffer());
 		const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
 		const {
 			groups: [rangeStartValue],
-		} = match(response.headers.get('content-range'), /^bytes (\d+)-\d+\/\d+$/i);
+		} = Anthelion.match(response.headers.get('content-range'), /^bytes (\d+)-\d+\/\d+$/i);
 		const rangeStart = Number(rangeStartValue);
 
 		let endOfCentralDirectory = -1;

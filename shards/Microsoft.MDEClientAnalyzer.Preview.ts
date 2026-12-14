@@ -1,10 +1,8 @@
-import { match } from 'anthelion/helpers';
 import { strFromU8, unzipSync } from 'fflate';
-import ky from 'ky';
 
 export default defineShard({
 	strategy: async () => {
-		const response = await ky('https://aka.ms/MDEClientAnalyzerPreview');
+		const response = await Anthelion.ky('https://aka.ms/MDEClientAnalyzerPreview');
 		const state = response.headers.get('etag') ?? response.headers.get('last-modified');
 		if (!state) {
 			throw new Error('No ETag or Last-Modified header found');
@@ -18,7 +16,7 @@ export default defineShard({
 
 		const {
 			groups: [day, monthName, year],
-		} = match(strFromU8(script), /\$ScriptVer\s*=\s*"(\d{1,2})([a-z]{3})(\d{4})"/i);
+		} = Anthelion.match(strFromU8(script), /\$ScriptVer\s*=\s*"(\d{1,2})([a-z]{3})(\d{4})"/i);
 		const months = [
 			'jan',
 			'feb',
@@ -40,6 +38,6 @@ export default defineShard({
 
 		return { version: `${year}.${month}.${Number(day)}`, data: { url: response.url, state } };
 	},
-	urls: ({ data }) => [{ url: data.url, architecture: 'x64' }],
+	urls: ({ data }) => [{ url: data.url, overrides: { Architecture: 'x64' } }],
 	state: ({ data }) => data.state,
 });

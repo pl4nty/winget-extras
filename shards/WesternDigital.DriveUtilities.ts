@@ -1,14 +1,12 @@
 import { inflateRawSync } from 'node:zlib';
 
-import ky from 'ky';
-
 const url = 'https://downloads.wdc.com/wdapp/WDDriveUtilities_WIN.zip';
 
 // WD publishes the installer at a fixed URL. The zip's first entry is a UTF-16 manifest.json carrying the
 // version, so a short range request is enough to read it without downloading the installer
 export default defineShard({
 	strategy: async () => {
-		const response = await ky(url, { headers: { range: 'bytes=0-1023' } });
+		const response = await Anthelion.ky(url, { headers: { range: 'bytes=0-1023' } });
 		const state = response.headers.get('etag') ?? response.headers.get('last-modified');
 		if (!state) {
 			throw new Error('No ETag or Last-Modified header found');

@@ -1,5 +1,3 @@
-import ky from 'ky';
-
 // HP's support site lists the UPD packages per OS through this endpoint. HP publishes the
 // PostScript driver for Windows 10 x86/x64 only (no ARM64 build).
 const OS = {
@@ -18,7 +16,7 @@ type DriverDetails = {
 };
 
 async function getDriver({ id, name, arch }: (typeof OS)[keyof typeof OS]) {
-	const { data } = await ky
+	const { data } = await Anthelion.ky
 		.post('https://support.hp.com/wcc-services/swd-v2/driverDetails', {
 			headers: { Referer: 'https://support.hp.com/' },
 			json: {

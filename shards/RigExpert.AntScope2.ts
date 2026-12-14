@@ -7,7 +7,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://rigexpert.com/files/software/Antscope/antscope2forwindows/SetupREAntScope2-{version}.exe',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

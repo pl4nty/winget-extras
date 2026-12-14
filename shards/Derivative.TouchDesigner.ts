@@ -5,6 +5,9 @@ export default defineShard({
 		regex: /https:\/\/download\.derivative\.ca\/TouchDesigner\.(\d+\.\d+)\.exe/i,
 	},
 	urls: [
-		{ url: 'https://download.derivative.ca/TouchDesigner.{version}.exe', architecture: 'x64' },
+		{
+			url: 'https://download.derivative.ca/TouchDesigner.{version}.exe',
+			overrides: { Architecture: 'x64' },
+		},
 	],
 });

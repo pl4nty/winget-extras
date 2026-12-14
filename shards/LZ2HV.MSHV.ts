@@ -4,11 +4,11 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://sourceforge.net/projects/mshv/files/MSHV_{version|.|}_Installer_32_and_64bit.exe/download',
-			architecture: 'x86',
+			overrides: { Architecture: 'x86' },
 		},
 		{
 			url: 'https://sourceforge.net/projects/mshv/files/MSHV_{version|.|}_Installer_32_and_64bit.exe/download',
-			architecture: 'x64',
+			overrides: { Architecture: 'x64' },
 		},
 	],
 });

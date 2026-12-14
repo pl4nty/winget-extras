@@ -1,13 +1,12 @@
-import { match } from 'anthelion/helpers';
-import ky from 'ky';
-
 export default defineShard({
 	strategy: async () => {
-		const response = await ky.head('https://download.sysinternals.com/files/SysinternalsSuite.zip');
+		const response = await Anthelion.ky.head(
+			'https://download.sysinternals.com/files/SysinternalsSuite.zip',
+		);
 		const state = response.headers.get('last-modified') || '';
 		const {
 			groups: [day, monthStr, year],
-		} = match(state, /^[A-Za-z]{3},\s+(\d{2})\s+([A-Za-z]{3})\s+(\d{4})/);
+		} = Anthelion.match(state, /^[A-Za-z]{3},\s+(\d{2})\s+([A-Za-z]{3})\s+(\d{4})/);
 
 		const months: Record<string, string> = {
 			Jan: '01',
