@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nvidia.NVIDIAApp
+PackageVersion: 11.0.9.603
+InstallerType: exe
+Scope: machine
+InstallerSwitches:
+  Silent: -s
+  SilentWithProgress: -s
+  Log: -log:"<LOGPATH>"
+ExpectedReturnCodes:
+- InstallerReturnCode: 3858759680
+  ReturnResponse: systemNotSupported
+ProductCode: '{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}_Display.NvApp'
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: '{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}_Display.NvApp'
+ElevationRequirement: elevationRequired
+Installers:
+- Architecture: x64
+  InstallerUrl: https://us.download.nvidia.com/nvapp/client/11.0.9.603/x64/NVIDIA_app_v11.0.9.603_x64.exe
+  InstallerSha256: AE929F36C07A3D3EBF73CDF6DE275326300A255F32AC07CE23259D8981443E31
+- Architecture: arm64
+  InstallerUrl: https://us.download.nvidia.com/nvapp/client/11.0.9.603/arm64/NVIDIA_app_v11.0.9.603_arm64.exe
+  InstallerSha256: A51E4F74FD5053C4184F8596B06550DA2202C9B03C3A93BC6BAF614F6B300265
+ManifestType: installer
+ManifestVersion: 1.28.0
