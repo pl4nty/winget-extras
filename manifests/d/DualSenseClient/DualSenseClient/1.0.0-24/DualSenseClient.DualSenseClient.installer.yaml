@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DualSenseClient.DualSenseClient
+PackageVersion: 1.0.0-24
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: DualSenseClient.exe
+  PortableCommandAlias: dualsenseclient
+Commands:
+- dualsenseclient
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.Runtime.10
+ReleaseDate: 2026-12-13
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/DualSenseClient/DualSenseClient/releases/download/v1.0.0-24.161662c/DualSenseClient.zip
+  InstallerSha256: A06CE8A43F9C003D146A8864E99B283F3EB06E587A162F31297F6912E1095BC4
+ManifestType: installer
+ManifestVersion: 1.28.0
