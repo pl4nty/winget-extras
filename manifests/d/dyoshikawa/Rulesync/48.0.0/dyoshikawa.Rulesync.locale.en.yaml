@@ -1,0 +1,73 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 48.0.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  What's Changed
+
+  ⚠️ Breaking / behavior changes
+  - generate --check fails on refused writes: when rulesync declines to write a file, it now reports the file instead of treating it as up to date. This happens, for example, when the Codex review section markers in AGENTS.md are malformed, or when a root rule file under preserveUnmanagedRuleContent has lost its end marker. The file is left as it is, --check fails, --dry-run and the real run print "Refused to write N file(s), which stay out of date", and the JSON output carries a new refused list (data.refused, error.details.refused). GenerateResult.refusedPathsByFeature is new in the programmatic API. By @dyoshikawa in #4287
+  - Root rule files with a lost end marker are refused: under preserveUnmanagedRuleContent, a root rule file whose managed block has a start marker but no end marker is no longer rewritten as a whole. It is left untouched, so hand-written text is kept. Restore the end marker, or delete the start marker to let rulesync rewrite the file. By @dyoshikawa in #4287
+  - Codex review section parsing: marker lines inside a closed code block in AGENTS.md no longer count as section markers. A rule can now quote them, with or without checks. An unquoted marker line in a root rule is still refused, including on the first write before AGENTS.md exists. A section whose heading was edited by hand now reads as malformed and is left alone, instead of being rewritten. By @dyoshikawa in #4287
+  - Junie profile names: a model whose key equals its provider ID is now always written as <p>.json, whatever the provider's model count. Previously a multi-model provider used <p>--<p>.json. The config.json default moves from custom:<p>--<p> to custom:<p>. The old file is kept, with a warning that names it. By @dyoshikawa in #4284
+  - Copilot CLI MCP OAuth fields: on import, oauthPublicClient and oauthGrantType of a remote server become copilotcliOauthPublicClient and copilotcliOauthGrantType in .rulesync/mcp.jsonc, so they no longer leak into other targets. Generate writes them back under their Copilot CLI names. By @dyoshikawa in #4285
+  - Vibe permissions: a web_fetch or web_search deny that Vibe cannot express no longer leaves an auto-approving permission = "always" in place. The tool is written as "ask", with a warning. By @dyoshikawa in #4286
+  - Cursor globs: a flow list followed by a comment (globs: ["*.ts"] # note) is read as the list ["*.ts"], as Trae reads it. Character-class globs such as [a-z]/**/[0-9] now import as globs instead of failing. By @dyoshikawa in #4282
+  - Cursor import: block-list globs: and brace globs are kept, raw frontmatter is preserved, nested repositories are skipped, and .gitignore collection no longer follows symbolic links. By @callmeteus in #3954
+
+  New targets
+  - commands: new crush target, writing .crush/commands/<path>.md (project) and ~/.config/crush/commands/<path>.md (global). By @dyoshikawa in #4283
+
+  Fixes
+  - Rules:
+    - A bracketed Cursor description such as [WIP] is read as plain text. By @sarankumar1325 in #4269
+    - An unreadable .gitignore under suppressErrors is now warned about, instead of being skipped silently. By @dyoshikawa in #4282
+    - The additional-conventions preamble and the simulated convention sections are wrapped at 80 columns. By @codekoriko in #4259 and @dyoshikawa in #4279
+  - Skills:
+    - Warp: SKILL.md frontmatter is optional on import, and Warp's description truncation and value handling are followed. By @pingshengyanyuren-a11y in #4223 and #4271
+    - Warp: the skip warning states the real reason. By @dyoshikawa in #4281
+  - Commands: Copilot global command and skill collisions give clearer, file-specific advice, and an unreadable skills folder is warned about. By @521Peter in #4185 and #4273, and @dyoshikawa in #4280
+  - Hooks:
+    - Gajae-Code: sessionStart hooks also subscribe to session_context_clear. By @pingshengyanyuren-a11y in #4224
+    - Factory Droid: canonical MCP names are no longer double-prefixed on import. By @sarankumar1325 in #4270, with tests by @dyoshikawa in #4278
+    - Qwen Code: import warns about an if that Qwen Code ignores. By @dyoshikawa in #4284
+    - fx: an unchanged ~/.fx/hooks.json gets its file mode tightened. By @dyoshikawa in #4284
+  - MCP:
+    - AugmentCode: the whitespace warning on command is precise. By @dyoshikawa in #4285
+    - Codex plugin: the stale hooks/hooks.json warning is accurate, and headers that Codex would refuse are dropped with a warning. By @dyoshikawa in #4285
+  - Permissions:
+    - DeepCode: the warnings about carried notebook_edit and apply_patch rules are clearer. By @dyoshikawa in #4286
+    - Amp plugin: deny and ask rules check more command forms, and over-long commands get a clear message. By @dyoshikawa in #4286
+  - Subagents (Codewhale): flow lists are parsed as YAML, unclosed frontmatter is warned about at generate time, and --delete warns about a file whose name differs only in case. By @dyoshikawa in #4287
+  - AiderDesk: import warns about backtick shell lines that generate would escape. By @dyoshikawa in #4284
+  - Security: warnings redact credentials, queries and fragments in MCP server URLs and http hook URLs, and no longer print header values, raw server names or raw event names. By @dyoshikawa in #4288
+
+  Contributors
+  - @dyoshikawa
+  - @callmeteus
+  - @codekoriko
+  - @pingshengyanyuren-a11y
+  - @521Peter
+  - @sarankumar1325
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v48.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
