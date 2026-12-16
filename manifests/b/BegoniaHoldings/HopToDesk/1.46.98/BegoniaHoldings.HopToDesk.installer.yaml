@@ -1,13 +1,13 @@
-# Created by Anthelion using komac v2.17.2
+# Created by Anthelion using komac v0.0.91
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: BegoniaHoldings.HopToDesk
-PackageVersion: 1.46.96
+PackageVersion: 1.46.98
 Installers:
 - Architecture: x86
   InstallerType: portable
-  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.96/HopToDesk.exe
-  InstallerSha256: E550DA03F7CD311CCB71313EC1912A7E38B3722E819692F65C09F76D33D552D1
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.98/HopToDesk.exe
+  InstallerSha256: 9FB0D40CA18B50472A8ADE21D0BFD8583571573E56844FC26290267CEFA6EC95
   Commands:
   - hoptodesk
 - Platform:
@@ -16,24 +16,24 @@ Installers:
   Architecture: x64
   InstallerType: msix
   InstallerUrl: https://dl.hoptodesk.com/hoptodesk.msix
-  InstallerSha256: E70976552F5937BBF846203A2F3F8D6E0BD98B1DEFF348532C0954F986374705
-  SignatureSha256: 8BBE58A175C4EC219C6E5C99DC1CBA4E095D0AF0908915B445A5960E98273B3E
+  InstallerSha256: 550AC188B575455A1CE1145A53562963041C644E90098D526186CF5443F0B948
+  SignatureSha256: 5440C48DC5AE8BA330EBC2AC8A021C7FFC52B372AE4E9D8DB20D8CB63C5269B1
   UpgradeBehavior: install
   PackageFamilyName: HopToDesk.HopToDesk_ezfdsptqdsvtr
   RestrictedCapabilities:
   - runFullTrust
   InstallationMetadata:
-    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\HopToDesk.HopToDesk_1.46.96.0_x64__ezfdsptqdsvtr'
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\HopToDesk.HopToDesk_1.46.98.0_x64__ezfdsptqdsvtr'
 - Architecture: x64
   InstallerType: portable
-  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.96/HopToDesk64.exe
-  InstallerSha256: 8E8E0388712B54B9501BDA5B9A67B91BB2AA222E16AB04B6177EA141D95A558E
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.46.98/HopToDesk64.exe
+  InstallerSha256: 3543185BE60DC995BEE30460CFD38D616845D2C27B422579EF9BD7A6F626145F
   Commands:
   - hoptodesk
 - Architecture: arm64
   InstallerType: portable
   InstallerUrl: https://dl.hoptodesk.com/hoptodesk-arm64.exe
-  InstallerSha256: FF67F84ABC96BDE2EFC58D434EF2CF5C576B6653F0D1355F82930C9624192CEF
+  InstallerSha256: F93B97F0A1BFCC4B139AA41862FAA0471181BD4A9B319C163DDA5DED57411765
   Commands:
   - hoptodesk
 ManifestType: installer
