@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.Firefox
+PackageVersion: 162.0.1
+Protocols:
+- http
+- https
+- mailto
+ReleaseDate: 2026-12-15
+Installers:
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x86
+  InstallerType: msix
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win32/multi/Firefox%20Setup%20162.0.1.msix
+  InstallerSha256: 805C840C697290F181D88DD5640E14BDC71F3915D2EB96D3371031A44F2486F3
+  SignatureSha256: B27D4E40ECA5570D7EDBF082070755BF7F66EA2639E0ED332E5DE9D33FAAAB6D
+  UpgradeBehavior: install
+  FileExtensions:
+  - avif
+  - htm
+  - html
+  - pdf
+  - shtml
+  - svg
+  - webp
+  - xht
+  - xhtml
+  PackageFamilyName: Mozilla.MozillaFirefox_jag0gd4e3s9p2
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Mozilla.MozillaFirefox_162.0.1.0_x86__jag0gd4e3s9p2'
+- Architecture: x86
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win32/en-US/Firefox%20Setup%20162.0.1.exe
+  InstallerSha256: 93C91C32A4597E9386DEC03D918C31CBD92536F14F16320D63C751A348E7A2A3
+  InstallerSwitches:
+    Silent: /S /PreventRebootRequired=true /MaintenanceService=false
+    SilentWithProgress: /S /PreventRebootRequired=true /MaintenanceService=false
+    InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: Mozilla Firefox
+  AppsAndFeaturesEntries:
+  - ProductCode: Mozilla Firefox
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Mozilla Firefox'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: VFS\ProgramFiles\MozillaFirefox%20Package%20Root\firefox.exe
+    PortableCommandAlias: firefox
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win32/multi/Firefox%20Setup%20162.0.1.msix
+  InstallerSha256: 805C840C697290F181D88DD5640E14BDC71F3915D2EB96D3371031A44F2486F3
+  FileExtensions:
+  - avif
+  - htm
+  - html
+  - pdf
+  - shtml
+  - svg
+  - webp
+  - xht
+  - xhtml
+  ArchiveBinariesDependOnPath: true
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/multi/Firefox%20Setup%20162.0.1.msix
+  InstallerSha256: 72DA943D10931F1DC0317B5CC054BDBB8972CC885DA752B9409FFACED8DEBA57
+  SignatureSha256: 7416579912739FDA504C5CA521FBA2FB3AE64D3151CF904FDD931353C4072BCC
+  UpgradeBehavior: install
+  FileExtensions:
+  - avif
+  - htm
+  - html
+  - pdf
+  - shtml
+  - svg
+  - webp
+  - xht
+  - xhtml
+  PackageFamilyName: Mozilla.MozillaFirefox_jag0gd4e3s9p2
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Mozilla.MozillaFirefox_162.0.1.0_x64__jag0gd4e3s9p2'
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/en-US/Firefox%20Setup%20162.0.1.exe
+  InstallerSha256: BDDEB1A597F3019CB8229393C81B87E9E912F1A9B1DDD2989468BA7ED46BB4A9
+  InstallerSwitches:
+    Silent: /S /PreventRebootRequired=true /MaintenanceService=false
+    SilentWithProgress: /S /PreventRebootRequired=true /MaintenanceService=false
+    InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: Mozilla Firefox
+  AppsAndFeaturesEntries:
+  - ProductCode: Mozilla Firefox
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Mozilla Firefox'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: VFS\ProgramFiles\MozillaFirefox%20Package%20Root\firefox.exe
+    PortableCommandAlias: firefox
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/multi/Firefox%20Setup%20162.0.1.msix
+  InstallerSha256: 72DA943D10931F1DC0317B5CC054BDBB8972CC885DA752B9409FFACED8DEBA57
+  FileExtensions:
+  - avif
+  - htm
+  - html
+  - pdf
+  - shtml
+  - svg
+  - webp
+  - xht
+  - xhtml
+  ArchiveBinariesDependOnPath: true
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: arm64
+  InstallerType: msix
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64-aarch64/multi/Firefox%20Setup%20162.0.1.msix
+  InstallerSha256: C44EBAFA53398790B688DE189B961D8911B50B50909FEB73A5E52AF2FA334EA6
+  SignatureSha256: 9F188451A523CF9C222B8E55E40C50E853F734ACB9AEF53DD41AE5B7583F42B1
+  UpgradeBehavior: install
+  FileExtensions:
+  - avif
+  - htm
+  - html
+  - pdf
+  - shtml
+  - svg
+  - webp
+  - xht
+  - xhtml
+  PackageFamilyName: Mozilla.MozillaFirefox_jag0gd4e3s9p2
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Mozilla.MozillaFirefox_162.0.1.0_arm64__jag0gd4e3s9p2'
+- Architecture: arm64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64-aarch64/en-US/Firefox%20Setup%20162.0.1.exe
+  InstallerSha256: 55F6094FA5CC7A6CB8B565ED26860ABFB405C4E8A1A8E62D399450D2EB6AFCBA
+  InstallerSwitches:
+    Silent: /S /PreventRebootRequired=true /MaintenanceService=false
+    SilentWithProgress: /S /PreventRebootRequired=true /MaintenanceService=false
+    InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: Mozilla Firefox
+  AppsAndFeaturesEntries:
+  - ProductCode: Mozilla Firefox
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Mozilla Firefox'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: VFS\ProgramFiles\MozillaFirefox%20Package%20Root\firefox.exe
+    PortableCommandAlias: firefox
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64-aarch64/multi/Firefox%20Setup%20162.0.1.msix
+  InstallerSha256: C44EBAFA53398790B688DE189B961D8911B50B50909FEB73A5E52AF2FA334EA6
+  FileExtensions:
+  - avif
+  - htm
+  - html
+  - pdf
+  - shtml
+  - svg
+  - webp
+  - xht
+  - xhtml
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0
