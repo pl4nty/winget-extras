@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.2
+# Created by Anthelion using komac v0.0.91
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: BegoniaHoldings.HopToDesk
-PackageVersion: 1.46.96
+PackageVersion: 1.46.98
 PackageLocale: en-US
 Publisher: Begonia Holdings
 PackageName: HopToDesk
@@ -26,7 +26,7 @@ Tags:
 - screenshare
 - screensharing
 - socks5
-ReleaseNotes: Smoother video, lower memory use, keyboard input fixes, translation updates.
+ReleaseNotes: Update logic fixes, clipboard fixes, improved shutdown notification, translation updates.
 ReleaseNotesUrl: https://www.hoptodesk.com/changelog.txt
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
