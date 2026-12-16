@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Dell.WatchdogTimerDriver
+PackageVersion: 1.4.1.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /s
+  SilentWithProgress: /s
+  Log: /l="<LOGPATH>"
+ExpectedReturnCodes:
+- InstallerReturnCode: 2
+  ReturnResponse: rebootRequiredToFinish
+- InstallerReturnCode: 4
+  ReturnResponse: missingDependency
+- InstallerReturnCode: 5
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 6
+  ReturnResponse: rebootInitiated
+- InstallerReturnCode: 8
+  ReturnResponse: downgrade
+- InstallerReturnCode: 9
+  ReturnResponse: rebootRequiredForInstall
+UpgradeBehavior: install
+ProductCode: '{2F3E37A4-8F48-465A-813B-1F2964DBEB6A}'
+ReleaseDate: 2026-03-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.dell.com/FOLDER12532695M/2/Dell-Watchdog-Timer-Application_7P00P_WIN64_1.4.1.0_A00_01.EXE
+  InstallerSha256: C4C8411A1F48D5C3D966E8288CE13015BF2E262B9DD84EB37716CCC492C06551
+ManifestType: installer
+ManifestVersion: 1.28.0
