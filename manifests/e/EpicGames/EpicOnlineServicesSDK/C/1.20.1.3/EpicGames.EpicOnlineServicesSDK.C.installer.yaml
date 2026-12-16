@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EpicGames.EpicOnlineServicesSDK.C
+PackageVersion: 1.20.1.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: SDK\Tools\EOSBootstrapperTool.exe
+- RelativeFilePath: SDK\Tools\EOS_FileDecryptionTool.exe
+ReleaseDate: 2026-12-15
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://onlineservices.epicgames.com/api/cosmos/sdk/download?archive_id=969&archive_type=sdk
+  InstallerSha256: 5F9A3CA3614EA574DEBF7FA6F150EC38B48A899D91450D6C757C7B51137F2F5B
+ManifestType: installer
+ManifestVersion: 1.28.0
