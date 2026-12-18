@@ -17,7 +17,7 @@ AppsAndFeaturesEntries:
   ProductCode: '{3B9B2DDC-07B8-4F28-82D9-4092C4LE5B67}_is1'
 Installers:
 - Architecture: x86
-  InstallerUrl: https://download.asrock.com/Utility/Others/APPShop%28v2.0.0.4%29.zip
+  InstallerUrl: https://download.asrock.com/Utility/Others/APPShop(v2.0.0.4).zip
   InstallerSha256: 34600B2CC3695EE9CDEF45E3DF1F0A2F37FA51E088B8EBFD4AE77C658A8DC1F8
 ManifestType: installer
 ManifestVersion: 1.28.0
