@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Dell.CommandMonitor
+PackageVersion: 10.13.3.106
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /s
+  SilentWithProgress: /s
+  Log: /l="<LOGPATH>"
+ExpectedReturnCodes:
+- InstallerReturnCode: 1
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 2
+  ReturnResponse: rebootRequiredToFinish
+- InstallerReturnCode: 3
+  ReturnResponse: alreadyInstalled
+- InstallerReturnCode: 4
+  ReturnResponse: missingDependency
+- InstallerReturnCode: 5
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 6
+  ReturnResponse: rebootInitiated
+- InstallerReturnCode: 8
+  ReturnResponse: downgrade
+- InstallerReturnCode: 9
+  ReturnResponse: rebootRequiredForInstall
+UpgradeBehavior: install
+ReleaseDate: 2026-12-10
+ElevationRequirement: elevationRequired
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.dell.com/FOLDER15330103M/1/Dell-Command-Monitor_NJ4H5_WIN64_10.13.3.106_A00.EXE
+  InstallerSha256: BEF2CF02F7A922F662F57D0643DAB42A6B0A0B312188D4D39E20FB9CDAD18045
+  ProductCode: '{91E79414-DB41-4030-9A13-E133EE30F1D5}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{91E79414-DB41-4030-9A13-E133EE30F1D5}'
+    UpgradeCode: '{8328B75B-B7BF-42AA-93E7-293158535969}'
+    InstallerType: msi
+- Architecture: arm64
+  InstallerUrl: https://dl.dell.com/FOLDER15330047M/1/Dell-Command-Monitor_GWWRJ_WINARM64_10.13.3.106_A00.EXE
+  InstallerSha256: F032DBBB782A46180C6EC7AA5ABF0ABC012AFA42B7082B27083DA0A593BB3E90
+  ProductCode: '{79B1D86F-AA4E-45C4-A438-15CBE5A8F892}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{79B1D86F-AA4E-45C4-A438-15CBE5A8F892}'
+    UpgradeCode: '{A51FFD48-513C-4CA9-92C1-FF655BD477C8}'
+    InstallerType: msi
+ManifestType: installer
+ManifestVersion: 1.28.0
