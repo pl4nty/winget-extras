@@ -2,22 +2,22 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: EnkleSystemer.ENKRegnskap
-PackageVersion: 3.15.1
+PackageVersion: 3.16.0
 InstallerType: wix
 Scope: machine
 InstallerSwitches:
   InstallLocation: INSTALLDIR="<INSTALLPATH>"
-ProductCode: '{0F060D53-0F33-4661-A8D4-5F53605CAE6B}'
+ProductCode: '{6DBA459B-4C93-4E41-A4E9-427EDB6AF040}'
 ReleaseDate: 2026-12-18
 AppsAndFeaturesEntries:
 - Publisher: Enkle Systemer AS
-  ProductCode: '{0F060D53-0F33-4661-A8D4-5F53605CAE6B}'
+  ProductCode: '{6DBA459B-4C93-4E41-A4E9-427EDB6AF040}'
   UpgradeCode: '{70F6D435-BEC1-5123-A68E-129FDE21506D}'
 InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\ENK-elt regnskap'
 Installers:
 - Architecture: x64
   InstallerUrl: https://enkregnskap.no/last-ned/ENK-elt-regnskap-windows.msi
-  InstallerSha256: 9F98C55AB3A8B2752027A08F2FB45E7BBF0CF09948A1294FC7A04854D34F5D85
+  InstallerSha256: D4AB7D5F4090CADC5377801B2C8EDB3BB6160547CBB2118FA3D8A8010C984895
 ManifestType: installer
 ManifestVersion: 1.28.0
