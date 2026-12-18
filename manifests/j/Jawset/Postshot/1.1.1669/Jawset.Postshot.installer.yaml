@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Jawset.Postshot
+PackageVersion: 1.1.1669
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Custom: -accept-eula
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- DisplayName: Jawset Postshot
+  Publisher: Jawset Visual Computing
+  ProductCode: '{D50D7CC3-A0E0-4083-9A19-8FF6EAE000CA}'
+  UpgradeCode: '{AB95FFEE-92A1-491D-B9D7-74BF01A99221}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://winget.tplant.com.au/download/j/Jawset/Postshot/1.1.1669/Postshot-1.1.1669.exe
+  InstallerSha256: DE489260DD8C59779D38D84D0571A2B36B8EFEE3F3C04E71E0E954EAB67B1D45
+ManifestType: installer
+ManifestVersion: 1.28.0

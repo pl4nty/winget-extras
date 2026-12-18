@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Samsung.LEDSignageManager2
+PackageVersion: 2.003.06
+InstallerType: msi
+ProductCode: '{A201F4CC-4A1E-4A04-BA58-BD6786727190}'
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: '{A201F4CC-4A1E-4A04-BA58-BD6786727190}'
+  UpgradeCode: '{A49D0D49-8624-48A6-B197-850A6BC6A202}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloadcenter.samsung.com/content/SW/202612/20261217100556938/A-LEDMGDSP-2003.06-20261204.msi
+  InstallerSha256: 9EEF6D9B3E15225A4A4FC8F7F1DCB764D876810A17F6EB7CD87C5924276583C1
+ManifestType: installer
+ManifestVersion: 1.28.0

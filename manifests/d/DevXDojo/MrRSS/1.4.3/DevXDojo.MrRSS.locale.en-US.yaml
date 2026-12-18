@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevXDojo.MrRSS
+PackageVersion: 1.4.3
+PackageLocale: en-US
+Publisher: DevXDojo
+PublisherUrl: https://github.com/DevXDojo
+PublisherSupportUrl: https://github.com/DevXDojo/MrRSS/issues
+PackageName: MrRSS
+PackageUrl: https://github.com/DevXDojo/MrRSS
+License: GPL-3.0-only
+LicenseUrl: https://github.com/DevXDojo/MrRSS/blob/main/LICENSE
+Copyright: © Ch3nyang.
+ShortDescription: Desktop RSS feed reader.
+Moniker: mrrss
+Tags:
+- ai
+- atom
+- feed-reader
+- feeds
+- rss
+- rss-reader
+ReleaseNotes: |-
+  English
+
+  Added
+  - Turn off Show related articles in Reading settings to hide recommendations and skip the local search at the end of each article. The option is on by default. (#1333)
+  - Read the article body aloud with a local voice on supported devices. The current sentence is highlighted. Click another sentence to jump to it, or use the reading controls to pause, resume, stop, and adjust the voice or speed. (#1334)
+
+  Changed
+  - Show articles as read immediately when marking a feed, folder, or the entire library as read. If saving fails, the affected rows return to their previous state. (#1335) (@lfscqk67)
+
+  Fixed
+  - Keep existing subscriptions and their articles when FreshRSS changes stream IDs. Sync read status using the reading list and retry timed-out downloads with smaller pages. (#1336) (@arch3rPro)
+  - Correct endpoint paths in the server Swagger documentation and the assistant API reference, including article summaries, translation, chat, and statistics. (#1341, #1342) (@kkkpc)
+
+  Security
+  - Update the website build toolchain’s minimatch dependency to address GHSA-3924-r96c-gp9w.
+  - Update css-what in the Cypress test toolchain to fix selector serialization and stack overflows when parsing or serializing deeply nested selectors.
+
+  中文
+
+  新增
+  - 可在「阅读」设置中关闭「显示相关文章」，隐藏文末推荐并跳过本地查找。默认开启。 (#1333)
+  - 使用设备上的本地音色朗读正文，当前句子会高亮显示。点击正文中的任一句可跳转到该句，也可暂停、继续、停止朗读或调整音色和语速。 (#1334)
+
+  变更
+  - 将订阅源、文件夹或全部文章标为已读时，列表立即显示已读状态。保存失败时，受影响的条目会恢复原状态。 (#1335) (@lfscqk67)
+
+  修复
+  - FreshRSS 更换订阅流 ID 后，保留原有订阅和文章并继续同步。通过阅读列表同步已读状态，下载超时时自动减小每页条数重试。 (#1336) (@arch3rPro)
+  - 修正服务端 Swagger 文档和助手 API 参考中的接口路径，涉及文章摘要、翻译、聊天和统计等功能。 (#1341, #1342) (@kkkpc)
+
+  安全
+  - 更新网站构建工具链中的 minimatch 依赖，修复 GHSA-3924-r96c-gp9w。
+  - 更新 Cypress 测试工具链中的 css-what，修复选择器序列化问题，以及深层嵌套选择器在解析或序列化时的栈溢出问题。
+ReleaseNotesUrl: https://github.com/DevXDojo/MrRSS/releases/tag/v1.4.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

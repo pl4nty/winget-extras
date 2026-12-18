@@ -128,9 +128,9 @@ runs:
 
     - name: Install tools
       if: (inputs.storage-backend == 's3' || inputs.storage-backend == 'cloudflare-r2') || (inputs.signing-backend == 'azuresigntool' && inputs.dry-run != 'true')
-      uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
       with:
-        version: 2026.12.6
+        version: 2026.12.9
         working_directory: ${{ github.action_path }}
         install_args: >-
           ${{ (inputs.storage-backend == 's3' || inputs.storage-backend == 'cloudflare-r2') && 'rclone' || '' }}

@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MulticoreWare.x265
+PackageVersion: '4.4'
+PackageLocale: en
+Publisher: MulticoreWare, Inc.
+PublisherUrl: https://www.x265.org/
+PublisherSupportUrl: https://github.com/Multicorewareinc/x265/issues
+PackageName: x265
+PackageUrl: https://github.com/Multicorewareinc/x265
+License: GPL-2.0-or-later
+ShortDescription: An open source H.265 / HEVC video encoder.
+Moniker: x265
+Tags:
+- h.265
+- h265
+- hevc
+- requirescmd
+- video-encoder
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

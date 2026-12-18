@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FreeFileSync.FreeFileSync
+PackageVersion: '14.14'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+ProductCode: FreeFileSync_is1
+AppsAndFeaturesEntries:
+- ProductCode: FreeFileSync_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://freefilesync.org/download/FreeFileSync_14.14_Windows_Setup.exe
+  InstallerSha256: DE2B5A8DEB37322D5771F133F7C8683C0442752EA00EBB004C6484BFE8A07BDE
+ManifestType: installer
+ManifestVersion: 1.28.0
