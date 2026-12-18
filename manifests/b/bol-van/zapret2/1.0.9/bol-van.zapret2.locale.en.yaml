@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: bol-van.zapret2
+PackageVersion: 1.0.9
+PackageLocale: en
+Publisher: bol-van
+PublisherUrl: https://github.com/bol-van
+PublisherSupportUrl: https://github.com/bol-van/zapret2/issues
+PackageName: zapret2
+PackageUrl: https://github.com/bol-van/zapret2
+License: Proprietary
+ShortDescription: A standalone DPI countermeasure that does not require connection to any third-party servers. It can help bypass blocks or throttling of HTTP(S) websites, can do signature analysis of TCP/UDP, and can be used for partial transparent protocol obfuscation.
+Moniker: zapret2bolvan
+Tags:
+- anti-censorship
+- anticensorship
+- deep-packet-inspection-bypassing
+- deeppacketinspectionbypassing
+- dpi-bypassing
+- unblocker
+- zapret-2
+- zapret-gui
+- zapretgui
+ReleaseNotes: |-
+  zapret2 v1.0.9
+  - nfqws2: режим lua интерпретатора --interpreter
+  - nfqws2, zapret-lib: подстановка отрицательной длины переменной -# prefix
+  - winws2: профильный фильтр по процессам - applist
+  - zapret-antidpi: вариант wssize с лечением скорости скачивания wssize_fixer
+  - zapret-auto: в standard_success_detector http ответы не-редирект и не-DPI редирект являются критерием удачи
+  - builder_linux: параллельная сборка deps
+  - builder_linux: DYNAMIC=1 - сборка под динамический musl
+  - builder_linux: LUAEXPORT=1 - сборка с экспортом lua API при DYNAMIC=1
+  - builder_linux: несколько примеров сборки lua модулей
+  - множество AI фиксов
+ReleaseNotesUrl: https://github.com/bol-van/zapret2/releases/tag/v1.0.9
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

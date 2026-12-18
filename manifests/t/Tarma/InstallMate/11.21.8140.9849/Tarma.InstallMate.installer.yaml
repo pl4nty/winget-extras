@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tarma.InstallMate
+PackageVersion: 11.21.8140.9849
+InstallerType: exe
+InstallerSwitches:
+  Silent: /q2
+  SilentWithProgress: /q
+ProductCode: '{B31100B0-B81E-427A-84E9-9C0FBC9B215E}'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: '{B31100B0-B81E-427A-84E9-9C0FBC9B215E}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://tarma.com/download/tin11.21.exe
+  InstallerSha256: 2EC18797E471981E9B82749A7124843D574DE8293DD2DF2CBA8B5BA166EC3B8B
+ManifestType: installer
+ManifestVersion: 1.28.0

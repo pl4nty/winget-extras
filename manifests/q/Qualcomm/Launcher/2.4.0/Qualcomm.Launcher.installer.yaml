@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Qualcomm.Launcher
+PackageVersion: 2.4.0
+InstallerType: exe
+InstallerSwitches:
+  Silent: -Silent
+  SilentWithProgress: -Passive
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://softwarecenter.qualcomm.com/api/download/software/tools/Qualcomm_Launcher/Windows/2.4.0/Qualcomm_Launcher.2.4.0.Windows-AnyCPU.exe
+  InstallerSha256: 76B6BFA1E49C84ABADD469F057D7D5B30E5303FF82E6FDC9DF8E571FFBB89FBE
+ManifestType: installer
+ManifestVersion: 1.28.0

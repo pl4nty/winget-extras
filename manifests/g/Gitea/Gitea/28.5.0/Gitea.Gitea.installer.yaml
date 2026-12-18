@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gitea.Gitea
+PackageVersion: 28.5.0
+InstallerType: portable
+Commands:
+- gitea
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.gitea.com/gitea/28.5.0/gitea-28.5.0-windows-amd64.exe
+  InstallerSha256: E7234D9AACAA93C1802D898EAAD750CC28384B71199B4884637DF882A170D10F
+- Architecture: arm64
+  InstallerUrl: https://dl.gitea.com/gitea/28.5.0/gitea-28.5.0-windows-arm64.exe
+  InstallerSha256: E31A6C767FA2E837BC11BA4EAC54AF7673A61340F725AA45856F9CEBE1ECF13B
+ManifestType: installer
+ManifestVersion: 1.28.0

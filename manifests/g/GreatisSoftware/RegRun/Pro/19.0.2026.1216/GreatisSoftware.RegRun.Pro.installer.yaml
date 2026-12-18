@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GreatisSoftware.RegRun.Pro
+PackageVersion: 19.0.2026.1216
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: regrunp.exe
+Scope: machine
+ProductCode: RegRun Security Suite Pro_is1
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- DisplayVersion: 19.0 release
+  ProductCode: RegRun Security Suite Pro_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Greatis\RegRunSuite'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.greatissoftware.com/regrunp.zip
+  InstallerSha256: 90C5FF0A363E40A30104C5D7023D546EB127D0647ED41FCF4953A1A665C701A0
+ManifestType: installer
+ManifestVersion: 1.28.0

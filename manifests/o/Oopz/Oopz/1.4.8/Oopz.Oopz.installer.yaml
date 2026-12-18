@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Oopz.Oopz
+PackageVersion: 1.4.8
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+ProductCode: oopz
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- Publisher: 绍兴未来山海科技有限公司
+  ProductCode: oopz
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\oopz'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloadcdn.oopz.cn/release/148/oopz_setup_v1.4.8.exe
+  InstallerSha256: 47A21A22897566B596623395C45449BBC60CF531837954FDDA09B4B8F62FD8B3
+ManifestType: installer
+ManifestVersion: 1.28.0
