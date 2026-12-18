@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.2
+# Created by Anthelion using komac v0.0.91
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Tarma.InstallMate
-PackageVersion: 11.20.8136.9831
+PackageVersion: 11.21.8140.9849
 PackageLocale: en-US
 Publisher: Tarma Software Research Ltd
 PackageName: InstallMate
