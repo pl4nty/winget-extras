@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.IISExpress
+PackageVersion: 10.0.2002
+InstallerType: wix
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-12-14
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.microsoft.com/download/c/e/8/ce8d18f5-d4c0-45b5-b531-adecd637a1aa/iisexpress_x86_en-US.msi
+  InstallerSha256: E610B74A92C5055D9A4B12C95CB2EA70C02164168C81A2AE2A7416123984587B
+  ProductCode: '{2535D596-EC4A-4728-819F-4E90059C1294}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{2535D596-EC4A-4728-819F-4E90059C1294}'
+    UpgradeCode: '{92594EBF-0B05-4BBF-84D0-6186FCFC7591}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\IIS Express'
+- Architecture: x64
+  InstallerUrl: https://download.microsoft.com/download/c/e/8/ce8d18f5-d4c0-45b5-b531-adecd637a1aa/iisexpress_amd64_en-US.msi
+  InstallerSha256: DAF58B98C7B4A8B6973D0625F4C25E13A1D9F22C90F644BD27E74AFC1D732435
+  ProductCode: '{18077569-A226-4837-BC46-1AC7D5F09BB3}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{18077569-A226-4837-BC46-1AC7D5F09BB3}'
+    UpgradeCode: '{92594EBF-0B05-4BBF-84D0-6186FCFC7591}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\IIS Express'
+ManifestType: installer
+ManifestVersion: 1.28.0
