@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: loganmc10.Gopher64
+PackageVersion: 1.2.6
+InstallerType: portable
+Commands:
+- gopher64
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-windows-x86_64.exe
+  InstallerSha256: CE3CD47C52AAB8DA86188B31928E185780665482300092B3BF09F61E19700709
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-windows-aarch64.exe
+  InstallerSha256: CE44C07F0DCD045EEC9B00A0E1C836CD30A293CA30663A7BAE5918C9013B8669
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
