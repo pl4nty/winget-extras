@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: 3u.3uTools
+PackageVersion: 9.15.018
+InstallerType: exe
+InstallModes:
+- interactive
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.3u.com/update/v900/dl/3uTools_v9.15.018_Setup_x86.exe
+  InstallerSha256: E45BB8E82FD415942CFCC3A7558D5B76F183BCF2162A05CD1EB7209724B2DDEC
+- Architecture: x64
+  InstallerUrl: https://dl.3u.com/update/v900/dl/3uTools_v9.15.018_Setup_x64.exe
+  InstallerSha256: 74ADF3D4068F716295ABFC1362223E836DDDD2B436AA8A29C19F7EB4E0BB949E
+ManifestType: installer
+ManifestVersion: 1.28.0
