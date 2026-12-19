@@ -1,8 +1,8 @@
 # Created by Anthelion using komac v0.0.91
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
 
-PackageIdentifier: EnkleSystemer.ENKRegnskap
-PackageVersion: 3.15.1
-DefaultLocale: nb-NO
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 51.0.0
+DefaultLocale: en
 ManifestType: version
 ManifestVersion: 1.28.0
