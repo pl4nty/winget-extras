@@ -63,7 +63,9 @@ komac update Publisher.Package --version 1.2.3 --urls https://example.com/setup-
 
 ### Automated updates
 
-Add a shard at `shards/json/<PackageIdentifier>.json` describing how to detect new versions, and they'll be added automatically. Font shards append `.Font` to the identifier, like `shards/json/<PackageIdentifier>.Font.json`. See Anthelion's [CONTRIBUTING.md](https://github.com/UnownPlain/anthelion/blob/main/CONTRIBUTING.md) for the shard format, strategies for common sources, and how to test a shard locally with `bun test:shard <PackageIdentifier> --dry-run`.
+Add a shard at `shards/<PackageIdentifier>.ts` describing how to detect new versions, and they'll be added automatically. Font shards append `.Font` to the identifier, like `shards/<PackageIdentifier>.Font.ts`. See Anthelion's [CONTRIBUTING.md](https://github.com/UnownPlain/anthelion/blob/main/CONTRIBUTING.md) for the shard format, strategies for common sources, and how to test a shard locally with `bun test:shard <PackageIdentifier> --dry-run`.
+
+For related packages, export a map of package IDs to `defineShard` definitions from `shards/<Prefix>.Group.ts`. Keep the `.Font` suffix on font keys. Use Anthelion globals such as `Anthelion.ky` and `Anthelion.match` in callbacks. Run `bun test:shard IBM.Plex.Group --dry-run` for a whole group or `bun test:shard IBM.Plex.Mono --dry-run` for one member.
 
 ### Validation
 

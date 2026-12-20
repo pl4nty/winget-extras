@@ -9,9 +9,7 @@ import { checkRule, messages } from '@/scripts/manifest-linter/rules/test-utils'
 async function checkShards(shards: Record<string, string>, seeds: string[] = []) {
 	const root = await mkdtemp(join(tmpdir(), 'version-state-'));
 	await Promise.all(
-		['json', 'script', '../version-state'].map((dir) =>
-			mkdir(join(root, 'shards', dir), { recursive: true }),
-		),
+		['shards', 'version-state'].map((dir) => mkdir(join(root, dir), { recursive: true })),
 	);
 	await Promise.all([
 		...Object.entries(shards).map(([path, contents]) =>
@@ -25,12 +23,12 @@ async function checkShards(shards: Record<string, string>, seeds: string[] = [])
 }
 
 describe('version state rule', () => {
-	test('reports JSON and script shards that return state without a seed', async () => {
+	test('reports shards that set state without a seed', async () => {
 		const issues = await checkShards({
-			'json/Acme.App.json': JSON.stringify({ strategy: 'static', state: { source: 'value' } }),
-			'script/Acme.Shorthand.ts': 'return {\n\tversion,\n\tstate,\n};',
-			'script/Acme.Property.Font.ts': 'return { version, state: id };',
-			'script/Acme.Inline.ts': 'return { version, urls: () => [url], state };',
+			'Acme.App.ts': "defineShard({ strategy: 'static', state: { source: 'value' } });",
+			'Acme.Shorthand.ts': 'return {\n\tversion,\n\tstate,\n};',
+			'Acme.Property.Font.ts': 'return { version, state: id };',
+			'Acme.Inline.ts': 'return { version, urls: () => [url], state };',
 		});
 		expect(messages(issues)).toEqual(
 			Array(4).fill('shard returns state but has no version-state seed'),
@@ -47,11 +45,11 @@ describe('version state rule', () => {
 	test('accepts seeded, stateless, and disabled shards', async () => {
 		const issues = await checkShards(
 			{
-				'json/Acme.App.json': JSON.stringify({ state: { source: 'value' } }),
-				'script/Acme.Font.Font.ts': 'return { version, state };',
-				'json/Acme.Stateless.json': JSON.stringify({ strategy: 'static' }),
-				'script/Acme.Argument.ts': 'const { groups } = match(state, /x/);\nreturn { version };',
-				'json/Acme.Disabled.json.disabled': JSON.stringify({ state: { source: 'value' } }),
+				'Acme.App.ts': "defineShard({ state: { source: 'value' } });",
+				'Acme.Font.Font.ts': 'return { version, state };',
+				'Acme.Stateless.ts': "defineShard({ strategy: 'static' });",
+				'Acme.Argument.ts': 'const { groups } = match(state, /x/);\nreturn { version };',
+				'Acme.Disabled.ts.disabled': "defineShard({ state: { source: 'value' } });",
 			},
 			['Acme.App', 'Acme.Font'],
 		);
