@@ -1,0 +1,69 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dyoshikawa.Rulesync
+PackageVersion: 52.0.0
+PackageLocale: en
+Publisher: dyoshikawa
+PublisherUrl: https://github.com/dyoshikawa
+PublisherSupportUrl: https://github.com/dyoshikawa/rulesync/issues
+PackageName: Rulesync
+PackageUrl: https://rulesync.dyoshikawa.com/
+License: MIT
+LicenseUrl: https://github.com/dyoshikawa/rulesync/blob/HEAD/LICENSE
+ShortDescription: Unified AI rules management CLI tool that generates configuration files for various AI development tools.
+Moniker: rulesync
+Tags:
+- ai
+- ai-agents
+- ai-coding
+- llm
+- mcp
+- rules
+- skills
+ReleaseNotes: |-
+  Breaking Changes
+  - Antigravity CLI project rules are flattened. A non-root rule in a subfolder of .rulesync/rules/ is now written to .agents/rules/ under a kebab-case name, as the IDE target already did (frontend/react.md → frontend-react.md), because Antigravity does not load rules in subfolders. Non-kebab names are renamed too (API_Reference.md → api-reference.md). Run generate --delete to remove the old nested files, and update any hand-written .agents/rules.json paths or manual rule mentions. (#4376)
+  - Amp no longer duplicates rules Claude Code writes. When amp and claudecode generate in the same run at the project root, non-root rules that claudecode writes to .claude/rules/ are left out of Amp's .agents/memories/ and AGENTS.md list, since Amp reads .claude/rules/ itself. (#4379)
+  - OpenCode keeps provider keys Rulesync does not write. Regenerating opencode.json(c) now keeps hand-written provider and model keys such as headers, identity and variants instead of replacing each provider whole, and warns before removing providers not in the source. (#4377)
+  - --retire-targets with preserveUnownedSkills: true matches source skill names exactly (case and Unicode normalization included). A copy whose name differs only in case is now kept. (#4380)
+
+  What's Changed
+
+  New targets
+  - feat(warpfactory): add Warp Factories target by @dyoshikawa in #4366
+  - feat(freehand): add Freehand target by @dyoshikawa in #4368
+
+  Features
+  - feat(grokbuild): write Grok Build 2.0.25 prompt hooks by @dyoshikawa in #4361
+  - feat(fx): generate and import global permissions in ~/.fx/settings.json by @dyoshikawa in #4365
+  - feat(qwencode): round-trip per-hook enabled and the hooks.disabled list by @dyoshikawa in #4369
+  - feat(kimi-code): support [mcp] max_stdio_message_bytes and [[skills.config]] by @dyoshikawa in #4371
+  - feat(qoder): support the QueryEnd hook event and group sequential/async by @dyoshikawa in #4372
+  - feat(opencode): support custom provider model discovery and keep unmodeled provider keys by @dyoshikawa in #4377
+
+  Fixes
+  - fix(vibe): follow Vibe v3.2.4-v3.2.7 agent thinking, agent keys and config.d by @dyoshikawa in #4362
+  - fix(hooks): treat Hermes pre_background_review as Python-plugin-only and validate against v1.0.7 by @dyoshikawa in #4363
+  - fix(goose): keep declared models authoritative with dynamic_models by @dyoshikawa in #4364
+  - fix(deepcode): carry bash restrictions to code and path rules to apply_patch by @dyoshikawa in #4367
+  - fix(junie): derive a missing command description from the body on import by @dyoshikawa in #4370
+  - fix(crush): write failClosed as on_error deny on PreToolUse hooks by @dyoshikawa in #4374
+  - fix(antigravity-cli): flatten nested project rules so agy loads them by @dyoshikawa in #4376
+  - fix(antigravity-plugin): name the Agent Plugins 1.1.0 portable hooks route when skipping beforeSubmitPrompt by @dyoshikawa in #4378
+  - fix(amp): leave non-root rules claudecode writes to .claude/rules/ out of Amp's output by @dyoshikawa in #4379
+  - fix: resolve the low follow-ups of the 2026-12-19 issue run by @dyoshikawa in #4380
+
+  Documentation
+  - docs(cline): document workspace trust and the Cline joining Replit status by @dyoshikawa in #4373
+  - docs(kilo): note what the Kilo v2 preview does not read by @dyoshikawa in #4375
+  - docs(skills): record the 2026-12-19 new-target watchlist re-check by @dyoshikawa in #4360
+
+  Chores
+  - chore: update Homebrew formula to v51.0.0 by @dyoshikawa in #4340
+
+  Contributors
+  - @dyoshikawa
+ReleaseNotesUrl: https://github.com/dyoshikawa/rulesync/releases/tag/v52.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
