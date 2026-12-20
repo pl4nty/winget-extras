@@ -104,6 +104,15 @@ $wingetSettings | ConvertTo-Json -Depth 100 | Set-Content -Path "$env:LOCALAPPDA
 winget settings --enable LocalManifestFiles
 winget settings --enable LocalArchiveMalwareScanOverride
 
+# The runner image can preinstall a newer build of the same MSI family (IIS Express ships with Visual Studio)
+$msi = New-Object -ComObject WindowsInstaller.Installer
+@($selectedInstaller.AppsAndFeaturesEntries ?? $manifest.AppsAndFeaturesEntries).UpgradeCode | Where-Object { $_ } | Sort-Object -Unique | ForEach-Object {
+    foreach ($productCode in $msi.RelatedProducts($_)) {
+        Write-Host "Uninstalling preinstalled $productCode (UpgradeCode $_)"
+        Start-Process msiexec -ArgumentList '/x', $productCode, '/qn', '/norestart' -Wait
+    }
+}
+
 $programFilesBefore = Get-ChildItem $env:ProgramFiles -Directory | Select-Object -ExpandProperty FullName
 $programFilesx86Before = Get-ChildItem ${env:ProgramFiles(x86)} -Directory | Select-Object -ExpandProperty FullName
 $analyzerArgs = @(
