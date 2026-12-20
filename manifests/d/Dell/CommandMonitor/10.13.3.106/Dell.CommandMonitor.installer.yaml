@@ -19,7 +19,7 @@ ExpectedReturnCodes:
 - InstallerReturnCode: 2
   ReturnResponse: rebootRequiredToFinish
 - InstallerReturnCode: 3
-  ReturnResponse: alreadyInstalled
+  ReturnResponse: systemNotSupported
 - InstallerReturnCode: 4
   ReturnResponse: missingDependency
 - InstallerReturnCode: 5
@@ -37,17 +37,17 @@ Installers:
 - Architecture: x64
   InstallerUrl: https://dl.dell.com/FOLDER15330103M/1/Dell-Command-Monitor_NJ4H5_WIN64_10.13.3.106_A00.EXE
   InstallerSha256: BEF2CF02F7A922F662F57D0643DAB42A6B0A0B312188D4D39E20FB9CDAD18045
-  ProductCode: '{91E79414-DB41-4030-9A13-E133EE30F1D5}'
+  ProductCode: '{15B0EE65-BAD1-5805-B3AF-C6BB8B1A15D4}'
   AppsAndFeaturesEntries:
-  - ProductCode: '{91E79414-DB41-4030-9A13-E133EE30F1D5}'
+  - ProductCode: '{15B0EE65-BAD1-5805-B3AF-C6BB8B1A15D4}'
     UpgradeCode: '{8328B75B-B7BF-42AA-93E7-293158535969}'
     InstallerType: msi
 - Architecture: arm64
   InstallerUrl: https://dl.dell.com/FOLDER15330047M/1/Dell-Command-Monitor_GWWRJ_WINARM64_10.13.3.106_A00.EXE
   InstallerSha256: F032DBBB782A46180C6EC7AA5ABF0ABC012AFA42B7082B27083DA0A593BB3E90
-  ProductCode: '{79B1D86F-AA4E-45C4-A438-15CBE5A8F892}'
+  ProductCode: '{18438563-558C-5ADF-B3E9-F4D0C7500CAA}'
   AppsAndFeaturesEntries:
-  - ProductCode: '{79B1D86F-AA4E-45C4-A438-15CBE5A8F892}'
+  - ProductCode: '{18438563-558C-5ADF-B3E9-F4D0C7500CAA}'
     UpgradeCode: '{A51FFD48-513C-4CA9-92C1-FF655BD477C8}'
     InstallerType: msi
 ManifestType: installer
