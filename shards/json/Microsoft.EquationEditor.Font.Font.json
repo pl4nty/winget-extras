@@ -1,6 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "ms-download-center",
-	"msDownloadCenter": { "id": 56828 },
-	"replace": true
-}

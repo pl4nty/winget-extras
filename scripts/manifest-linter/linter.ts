@@ -47,10 +47,8 @@ async function scanRepository(
 }
 
 async function scanShards(): Promise<string[]> {
-	const entries = await readdir(SHARD_ROOT, { recursive: true, withFileTypes: true });
-	return entries
-		.filter((entry) => entry.isFile() && entry.parentPath !== SHARD_ROOT)
-		.map((entry) => join(entry.parentPath, entry.name));
+	const entries = await readdir(SHARD_ROOT, { withFileTypes: true });
+	return entries.filter((entry) => entry.isFile()).map((entry) => join(SHARD_ROOT, entry.name));
 }
 
 async function loadSources(entries: RepositoryEntry[]): Promise<ManifestSource[]> {
