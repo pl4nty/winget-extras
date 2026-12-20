@@ -1,9 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "ms-download-center",
-	"msDownloadCenter": {
-		"id": 106087,
-		"regex": "^Microsoft Aptos Fonts\\.zip$"
-	},
-	"replace": true
-}
