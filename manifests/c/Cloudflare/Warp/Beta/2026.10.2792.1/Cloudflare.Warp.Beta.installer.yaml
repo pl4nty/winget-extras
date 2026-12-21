@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cloudflare.Warp.Beta
+PackageVersion: 2026.10.2792.1
+InstallerType: wix
+Scope: machine
+ProductCode: '{3E99BDD5-C588-42D5-A0EB-2CC4C8591BA9}'
+AppsAndFeaturesEntries:
+- DisplayVersion: 26.10.2792.1
+  ProductCode: '{3E99BDD5-C588-42D5-A0EB-2CC4C8591BA9}'
+  UpgradeCode: '{1BF42825-7B65-4CA9-AFFF-B7B5E1CE27B4}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.cloudflareclient.com/v1/download/windows/version/2026.10.2792.1
+  InstallerSha256: 2ED57D2798E5D6C7D4E4A99BB4B13B2538B2ECCEFC629DB06DAD63DEDB7ACE3D
+ManifestType: installer
+ManifestVersion: 1.28.0
