@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AIMP.AIMP
+PackageVersion: 5.40.2732
+InstallerType: portable
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x86
+  InstallerUrl: https://aimp.ru/files/desktop/builds/aimp_5.40.2732_w32.exe
+  InstallerSha256: B9AC647E6F479C80A68D69B1E14BA06434C5B6039A0EFA654AB653BA498795D3
+- Architecture: x64
+  InstallerUrl: https://aimp.ru/files/desktop/builds/aimp_5.40.2732_w64.exe
+  InstallerSha256: E9CAF24331C7D85A25A47DA1D97133F587A6B186CBBFE97F84582554697DEFA3
+ManifestType: installer
+ManifestVersion: 1.28.0
