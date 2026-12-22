@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AtlasTechSolutions.cFosSpeed
+PackageVersion: 13.20.1000
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: cfosspeed-v1320-build1000.exe
+InstallModes:
+- interactive
+InstallerSwitches:
+  Silent: -silent
+  SilentWithProgress: -silent
+UnsupportedOSArchitectures:
+- arm64
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://atlas-cfosspeed.com/download/cfosspeed-v13-20-1000/?wpdmdl=8107
+  InstallerSha256: ACC8EE55348478453984E2DED91C2F93DB943932B956BBBCC7234CF5C3107972
+ManifestType: installer
+ManifestVersion: 1.28.0
