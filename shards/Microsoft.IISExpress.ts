@@ -11,7 +11,8 @@ interface VsManifest {
 export default defineShard({
 	strategy: async () => {
 		const channel = await Anthelion.ky('https://aka.ms/vs/18/stable/channel').json<Channel>();
-		const manifestUrl = channel.channelItems.find((item) => item.type === 'Manifest')!.payloads![0]!.url;
+		const manifestUrl = channel.channelItems.find((item) => item.type === 'Manifest')!.payloads![0]!
+			.url;
 		const { packages } = await Anthelion.ky(manifestUrl).json<VsManifest>();
 		const urls = packages
 			.filter((pkg) => pkg.id === 'Microsoft.VisualStudio.IISExpress.Msi')
