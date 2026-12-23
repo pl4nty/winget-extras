@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Samsung.AndroidUSBDriver
+PackageVersion: 1.9.9.0
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: -s -no_chk_inst_ui -quiet -force_inst
+  SilentWithProgress: -s -no_chk_inst_ui -quiet -force_inst
+ProductCode: '{D0795B21-0CDA-4a92-AB9E-6E92D8111E44}'
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: '{D0795B21-0CDA-4a92-AB9E-6E92D8111E44}'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://developer.samsung.com/SDP/file/0b673b1e-0592-41ff-8ac2-db4cd5a468b2
+  InstallerSha256: 19FAACA58D4E5FF44730C968FCA2217EEA96779C1C52BA5D4C1AF4307A80B9C1
+ManifestType: installer
+ManifestVersion: 1.28.0
