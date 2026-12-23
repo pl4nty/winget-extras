@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.IISExpress
+PackageVersion: 10.0.12210
+InstallerType: wix
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-12-11
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/9a23d093fd20c1ce2258c9beff87cad51d0932c1c2e76c7eeea3f481b7c6af78/iisexpress_x86_en-US.msi
+  InstallerSha256: 9A23D093FD20C1CE2258C9BEFF87CAD51D0932C1C2E76C7EEEA3F481B7C6AF78
+  ProductCode: '{1C48B414-A788-420F-B7E8-78F583A3F243}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{1C48B414-A788-420F-B7E8-78F583A3F243}'
+    UpgradeCode: '{92594EBF-0B05-4BBF-84D0-6186FCFC7591}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\IIS Express'
+- Architecture: x64
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/6e02d1279ecf85b30f04d91c40eba2c7c3d481e90ef79b8470112c20bec94335/iisexpress_amd64_en-US.msi
+  InstallerSha256: 6E02D1279ECF85B30F04D91C40EBA2C7C3D481E90EF79B8470112C20BEC94335
+  ProductCode: '{34AE8744-AE0D-4882-9FE4-F757D0AF17DC}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{34AE8744-AE0D-4882-9FE4-F757D0AF17DC}'
+    UpgradeCode: '{92594EBF-0B05-4BBF-84D0-6186FCFC7591}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\IIS Express'
+- Architecture: arm64
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/de74b263-d0cb-4b5f-a2d9-5dd359f70ac4/004fce7291d141ec418c151fa99ddc1b5f0c57a86999d54838ec3e404f24301d/iisexpress_arm64_en-us.msi
+  InstallerSha256: 004FCE7291D141EC418C151FA99DDC1B5F0C57A86999D54838EC3E404F24301D
+  ProductCode: '{CAAD34BD-61D5-4568-B0C8-0309F79A5C45}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{CAAD34BD-61D5-4568-B0C8-0309F79A5C45}'
+    UpgradeCode: '{92594EBF-0B05-4BBF-84D0-6186FCFC7591}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\IIS Express'
+ManifestType: installer
+ManifestVersion: 1.28.0
