@@ -1,2 +1,1 @@
-shards/script/*.disabled linguist-language=TypeScript
-shards/json/*.disabled linguist-language=JSON
+shards/*.disabled linguist-language=TypeScript

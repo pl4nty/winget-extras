@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.FluentUISystemIcons.Filled
+PackageVersion: 1.1.348
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/microsoft/fluentui-system-icons/raw/refs/tags/1.1.348/fonts/FluentSystemIcons-Filled.ttf
+  InstallerSha256: 0A3025D4FFE3FD403935DDC82528BA016BD0EDCB7ACF5288A9C8D49E752B9A8F
+ManifestType: installer
+ManifestVersion: 1.28.0

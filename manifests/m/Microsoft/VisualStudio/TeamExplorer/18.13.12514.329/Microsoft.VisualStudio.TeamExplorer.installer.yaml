@@ -1,0 +1,91 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.VisualStudio.TeamExplorer
+PackageVersion: 18.13.12514.329
+InstallerType: exe
+InstallerSwitches:
+  Silent: --quiet
+  SilentWithProgress: --passive
+  Upgrade: update
+  Custom: --wait --campaign "winget"
+ExpectedReturnCodes:
+- InstallerReturnCode: -2146233083
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: -1073720687
+  ReturnResponse: noNetwork
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 740
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 1001
+  ReturnResponse: installInProgress
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 1003
+  ReturnResponse: fileInUse
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 1618
+  ReturnResponse: installInProgress
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 1641
+  ReturnResponse: rebootInitiated
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5001
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5002
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5003
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5004
+  ReturnResponse: cancelledByUser
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5005
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5007
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 5008
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8001
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8002
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8003
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8004
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8005
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8006
+  ReturnResponse: custom
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8007
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8008
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+- InstallerReturnCode: 8009
+  ReturnResponse: blockedByPolicy
+  ReturnResponseUrl: https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/fe84971f5ff03c7e9639f9c99ab217e0f314b4a0d98edd858bbc1e171e000142/vs_TeamExplorer.exe
+  InstallerSha256: FE84971F5FF03C7E9639F9C99AB217E0F314B4A0D98EDD858BBC1E171E000142
+ManifestType: installer
+ManifestVersion: 1.28.0

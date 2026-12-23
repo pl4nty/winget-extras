@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DevXDojo.MrRSS
+PackageVersion: 1.4.5
+InstallerType: nullsoft
+Scope: machine
+ProductCode: MrRSS
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- Publisher: Ch3nyang
+  ProductCode: MrRSS
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MrRSS'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/DevXDojo/MrRSS/releases/download/v1.4.5/MrRSS-1.4.5-windows-amd64-installer.exe
+  InstallerSha256: E1C9CD0DC4731AC9AC5BC7896B2A359A3E2FDE81790B8D2CAE9F515B013DB810
+- Architecture: arm64
+  InstallerUrl: https://github.com/DevXDojo/MrRSS/releases/download/v1.4.5/MrRSS-1.4.5-windows-arm64-installer.exe
+  InstallerSha256: 6B5FA6CCD75FCDC20CA38115FC04112BFE528C7BCFFBE42D346958AD91F7EB73
+  InstallModes:
+  - interactive
+ManifestType: installer
+ManifestVersion: 1.28.0

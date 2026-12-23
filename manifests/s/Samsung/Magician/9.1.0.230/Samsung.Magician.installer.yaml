@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Samsung.Magician
+PackageVersion: 9.1.0.230
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+ProductCode: '{29AE3F9F-7158-4ca7-B1ED-28A73ECDB215}_is1'
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- ProductCode: '{29AE3F9F-7158-4ca7-B1ED-28A73ECDB215}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Samsung\Samsung Magician'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloadcenter.samsung.com/content/SW/202612/20261210160815011/Samsung_Magician_installer_Official_9.1.0.230.exe
+  InstallerSha256: 4178C5553FA9B455AEBB251C9ABB13A9E467F39CBDB446B45B4E6633A1D89738
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Vercel.Geist.Sans
+PackageVersion: 1.10.0
+PackageLocale: en-US
+Publisher: Vercel Inc.
+PublisherUrl: https://vercel.com/home
+PublisherSupportUrl: https://github.com/vercel/geist-font/issues
+Author: Vercel Inc.
+PackageName: Geist Sans
+PackageUrl: https://vercel.com/font
+License: OFL-1.1
+LicenseUrl: https://github.com/vercel/geist-font/blob/HEAD/LICENSE.txt
+Copyright: © 2023 Vercel, in collaboration with basement.studio.
+CopyrightUrl: https://github.com/vercel/geist-font/blob/HEAD/LICENSE.txt
+ShortDescription: Geist is a new font family for Vercel, created by Vercel in collaboration with Basement Studio.
+Description: |-
+  Geist is a new font family for Vercel, created by Vercel in collaboration with Basement Studio.
+
+  Geist Sans is a sans-serif typeface designed for legibility and simplicity. It is a modern, geometric typeface that is based on the principles of classic Swiss typography. It is designed to be used in headlines, logos, posters, and other large display sizes.
+Moniker: geist-sans
+Tags:
+- font
+- variable-fonts
+ReleaseNotes: |-
+  Minor Changes
+  - 56a4091: Make next an optional peer dependency and add framework-agnostic entry points: plain CSS (geist/css/sans.css, geist/css/mono.css, geist/css/pixel.css, geist/css/serif.css) and raw font files (geist/fonts/*), so the package can be used without Next.js.
+
+  Patch Changes
+  - 87b99ec: Use SPDX identifier 'OFL-1.1' for the 'license' field
+ReleaseNotesUrl: https://github.com/vercel/geist-font/releases/tag/v1.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
