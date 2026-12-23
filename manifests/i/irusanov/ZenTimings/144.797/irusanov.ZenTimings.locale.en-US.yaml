@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: irusanov.ZenTimings
+PackageVersion: '144.797'
+PackageLocale: en-US
+Publisher: Ivan Rusanov
+PublisherUrl: https://github.com/irusanov
+PublisherSupportUrl: https://github.com/irusanov/ZenTimings/issues
+PackageName: ZenTimings
+PackageUrl: https://github.com/irusanov/ZenTimings
+License: GPL-3.0-only
+LicenseUrl: https://github.com/irusanov/ZenTimings/blob/master/LICENSE
+ShortDescription: Reads AMD Ryzen memory timings and power tables.
+Moniker: zentimings
+Tags:
+- amd
+- amd-cpu
+- ddr4
+- overclock
+- ryzen
+- timings
+ReleaseNotes: |-
+  - Fix BSOD on unsupported pre-Ryzen APUs, possibly on others
+  - Ryzen 7000: VDDG CCD and VDDG IOD voltages are now shown
+  - New Sent debug reports window lists the debug reports you have sent (ID and date), opens them and deletes their local copies
+  - SuperIO: more motherboards added to the supported list
+ReleaseNotesUrl: https://github.com/irusanov/ZenTimings/releases/tag/v144.797
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
