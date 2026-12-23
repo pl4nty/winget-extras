@@ -11,6 +11,9 @@ Installers:
 - Architecture: x86
   InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/9a23d093fd20c1ce2258c9beff87cad51d0932c1c2e76c7eeea3f481b7c6af78/iisexpress_x86_en-US.msi
   InstallerSha256: 9A23D093FD20C1CE2258C9BEFF87CAD51D0932C1C2E76C7EEEA3F481B7C6AF78
+  UnsupportedOSArchitectures:
+  - x64
+  - arm64
   ProductCode: '{1C48B414-A788-420F-B7E8-78F583A3F243}'
   AppsAndFeaturesEntries:
   - ProductCode: '{1C48B414-A788-420F-B7E8-78F583A3F243}'
