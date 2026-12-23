@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ireasoning.mibbrowser
+PackageVersion: '16.6005'
+InstallerType: nullsoft
+ProductCode: ireasoning
+ReleaseDate: 2026-12-12
+AppsAndFeaturesEntries:
+- DisplayName: iReasoning MIB Browser (remove only)
+  ProductCode: ireasoning
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ireasoning\mibbrowser'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.ireasoning.com/download/mibfree/setup.exe
+  InstallerSha256: 10958F83E599658C335DE0091D51AC1B8B353DE41B0B17DAB596D96CEA4991ED
+ManifestType: installer
+ManifestVersion: 1.28.0
