@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LDPlayer.LDPlayer.9
+PackageVersion: 9.5.51.0
+InstallerType: exe
+InstallModes:
+- interactive
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x86
+  InstallerUrl: https://setup.ldrescdn.com/download/package/LDPlayer_9.5.51.0.exe
+  InstallerSha256: 433E6871DD395F483565B717632CE37D29E64113EA9F870B050704C08780973A
+ManifestType: installer
+ManifestVersion: 1.28.0
