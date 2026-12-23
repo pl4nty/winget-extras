@@ -1,0 +1,21 @@
+import { nugetAppxVersion } from '@/scripts/shards-lib/appx';
+
+export default defineShard({
+	strategy: async () => {
+		const { version, nugetVersion } = await nugetAppxVersion({
+			index:
+				'https://api.nuget.org/v3-flatcontainer/runtime.win10-x64.microsoft.net.native.sharedlibrary/index.json',
+			line: /^2\.1\.\d+$/,
+			manifests: 'manifests/m/Microsoft/DotNet/Native/Framework/2/1',
+			nupkg: (v) =>
+				`https://globalcdn.nuget.org/packages/runtime.win10-x64.microsoft.net.native.sharedlibrary.${v}.nupkg`,
+			appx: /Microsoft\.NET\.Native\.Framework\.2\.1\.appx$/i,
+		});
+		return { version, data: nugetVersion };
+	},
+	urls: [
+		'https://globalcdn.nuget.org/packages/runtime.win10-x64.microsoft.net.native.sharedlibrary.{data}.nupkg',
+		'https://globalcdn.nuget.org/packages/runtime.win10-x86.microsoft.net.native.sharedlibrary.{data}.nupkg',
+		'https://globalcdn.nuget.org/packages/runtime.win10-arm.microsoft.net.native.sharedlibrary.{data}.nupkg',
+	],
+});

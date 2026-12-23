@@ -10,7 +10,7 @@ async function checkShards(shards: Record<string, object>) {
 	const root = await mkdtemp(join(tmpdir(), 'shard-urls-'));
 	await Promise.all(
 		Object.entries(shards).map(([name, shard]) =>
-			writeFile(join(root, name), JSON.stringify(shard)),
+			writeFile(join(root, name), `export default defineShard(${JSON.stringify(shard)});`),
 		),
 	);
 	return checkRule(shardUrlsRule, {
@@ -23,13 +23,13 @@ const url = 'https://download.microsoft.com/download/1234/App_1-0.exe';
 describe('shard urls rule', () => {
 	test('reports literal URLs that replace strategy URLs', async () => {
 		const issues = await checkShards({
-			'Acme.Download.json': {
+			'Acme.Download.ts': {
 				strategy: 'ms-download-center',
 				msDownloadCenter: { id: 1 },
 				urls: [url],
 			},
-			'Acme.Redirect.json': { strategy: 'redirect-match', urls: [{ url, architecture: 'x64' }] },
-			'Acme.Api.json': {
+			'Acme.Redirect.ts': { strategy: 'redirect-match', urls: [{ url, architecture: 'x64' }] },
+			'Acme.Api.ts': {
 				strategy: 'github-release',
 				github: { method: 'api-latest' },
 				urls: [url],
@@ -44,17 +44,17 @@ describe('shard urls rule', () => {
 
 	test('accepts strategy, templated, and data path URLs', async () => {
 		const issues = await checkShards({
-			'Acme.Download.json': { strategy: 'ms-download-center', msDownloadCenter: { id: 1 } },
-			'Acme.Template.json': {
+			'Acme.Download.ts': { strategy: 'ms-download-center', msDownloadCenter: { id: 1 } },
+			'Acme.Template.ts': {
 				strategy: 'ms-download-center',
 				urls: ['https://example.com/App_{version}.exe'],
 			},
-			'Acme.Data.json': {
+			'Acme.Data.ts': {
 				strategy: 'tauri',
 				urls: ['platforms.windows-x86_64.url'],
 			},
-			'Acme.Redirect.json': { strategy: 'github-release', github: {}, urls: [url] },
-			'Acme.Page.json': { strategy: 'page-match', urls: [url] },
+			'Acme.Redirect.ts': { strategy: 'github-release', github: {}, urls: [url] },
+			'Acme.Page.ts': { strategy: 'page-match', urls: [url] },
 		});
 		expect(issues).toHaveLength(0);
 	});

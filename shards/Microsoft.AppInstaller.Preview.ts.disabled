@@ -1,0 +1,10 @@
+// Disabled since komac will automatically re-add PackageFamilyName
+
+export default defineShard({
+	strategy: 'github-release',
+	github: { owner: 'microsoft', repo: 'winget-cli', method: 'api-list', kind: 'prerelease' },
+	urls: [
+		'https://github.com/microsoft/winget-cli/releases/download/v{version}-preview/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle',
+	],
+	versionRemove: '-preview',
+});

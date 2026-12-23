@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Noto.Sans.Mono
+PackageVersion: '2.015'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Black.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Bold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Condensed.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedBlack.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedExtraBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedExtraLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedMedium.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedSemiBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-CondensedThin.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensed.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedBlack.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedExtraBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedExtraLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedMedium.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedSemiBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraCondensedThin.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-ExtraLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Light.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Medium.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Regular.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensed.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedBlack.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedExtraBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedExtraLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedLight.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedMedium.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedSemiBold.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-SemiCondensedThin.ttf
+- RelativeFilePath: NotoSansMono\unhinted\ttf\NotoSansMono-Thin.ttf
+- RelativeFilePath: NotoSansMono\unhinted\variable-ttf\NotoSansMono[wdth,wght].ttf
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSansMono-v2.015/NotoSansMono-v2.015.zip
+  InstallerSha256: 0AE8A469E7A4BCD2BE9C340C3327C8CAEB8455BC28D708A70EC3A7A824B8D455
+ManifestType: installer
+ManifestVersion: 1.28.0

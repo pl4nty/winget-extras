@@ -12,16 +12,16 @@
 		"manifests:move": "bun scripts/move-package.ts"
 	},
 	"dependencies": {
-		"@ai-sdk/groq": "4.0.94",
-		"anthelion": "github:UnownPlain/anthelion-external#bf3139b77fea8f7b623e7ec3da98e4b98f375cf9",
+		"@ai-sdk/groq": "4.0.97",
+		"anthelion": "github:UnownPlain/anthelion-external#630fa611cb88b78e4bf67a2bf38053805c8eb09b",
 		"fflate": "0.8.4",
 		"unicode-case-folding": "2.1.0"
 	},
 	"devDependencies": {
 		"@parcel/codeframe": "2.16.4",
 		"@types/bun": "1.4.5",
-		"oxfmt": "0.82.0",
-		"oxlint": "1.97.0",
-		"oxlint-tsgolint": "7.0.2009"
+		"oxfmt": "0.83.0",
+		"oxlint": "1.98.0",
+		"tsrs": "7.1.0-rc.5"
 	}
 }
