@@ -2,7 +2,6 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 import { strFromU8, unzipSync } from 'fflate';
-import ky from 'ky';
 
 // komac has no version source for MSIX/APPX installers: `display` and `product`
 // only read exe/msi metadata. The manifests of these packages use the appx
@@ -33,7 +32,7 @@ function compareNugetVersions(a: string, b: string) {
 
 /** Greatest version in a NuGet flat container index that matches `line`. */
 export async function latestNugetVersion(index: string, line: RegExp) {
-	const { versions } = await ky(index, request).json<{ versions: string[] }>();
+	const { versions } = await Anthelion.ky(index, request).json<{ versions: string[] }>();
 	const latest = versions
 		.filter((version) => line.test(version))
 		.sort(compareNugetVersions)
@@ -102,11 +101,13 @@ export async function nugetAppxVersion(options: {
 	if (known) {
 		return { version: known, nugetVersion };
 	}
-	const nupkg = new Uint8Array(await ky(options.nupkg(nugetVersion), request).arrayBuffer());
+	const nupkg = new Uint8Array(
+		await Anthelion.ky(options.nupkg(nugetVersion), request).arrayBuffer(),
+	);
 	return { version: appxVersionInNupkg(nupkg, options.appx), nugetVersion };
 }
 
 /** Appx version of a directly downloadable appx. */
 export async function appxVersionAt(url: string) {
-	return appxIdentityVersion(new Uint8Array(await ky(url, request).arrayBuffer()));
+	return appxIdentityVersion(new Uint8Array(await Anthelion.ky(url, request).arrayBuffer()));
 }

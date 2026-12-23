@@ -46,7 +46,7 @@ jobs:
       - name: Update Packages
         run: bun start
         env:
-          KOMAC_FORK_OWNER: ${{ github.repository_owner }}
+          KOMAC_FORK_REPOSITORY: ${{ github.repository }}
           KOMAC_REPOSITORY: ${{ github.repository }}
           KOMAC_GITHUB_REF: main
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
