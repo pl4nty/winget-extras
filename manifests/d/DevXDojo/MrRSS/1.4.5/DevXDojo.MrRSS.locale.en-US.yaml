@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevXDojo.MrRSS
+PackageVersion: 1.4.5
+PackageLocale: en-US
+Publisher: DevXDojo
+PublisherUrl: https://github.com/DevXDojo
+PublisherSupportUrl: https://github.com/DevXDojo/MrRSS/issues
+PackageName: MrRSS
+PackageUrl: https://github.com/DevXDojo/MrRSS
+License: GPL-3.0-only
+LicenseUrl: https://github.com/DevXDojo/MrRSS/blob/main/LICENSE
+Copyright: © Ch3nyang.
+ShortDescription: Desktop RSS feed reader.
+Moniker: mrrss
+Tags:
+- ai
+- atom
+- feed-reader
+- feeds
+- rss
+- rss-reader
+ReleaseNotes: |-
+  English
+
+  Added
+  - Back up the desktop database to a folder, including a synced drive or mounted WebDAV share. The snapshot includes subscriptions, articles and settings. You may need to re-enter credentials on another device. (#1344)
+  - Choose Windows SAPI voices or online voices offered by the browser when reading aloud. Automatic selection stays local, and MrRSS asks before using an additional engine. (#1347)
+
+  Fixed
+  - Prevent repeated refreshes of CNKI journal feeds from adding the same paper when its abstract link changes. Existing copies are kept. (#1337)
+  - Keep Miniflux entries with the same URL independent, including their content, read status and stars. Sync only sends explicit local changes back to Miniflux. (#1345)
+  - Keep the voice picker and reading position available when a voice fails. (#1346)
+  - Select and copy text from original and translated article titles in the reading pane. (#1349)
+  - Request administrator approval for Windows installer updates and wait for the running app to exit before replacing it, including when close-to-tray is enabled.
+
+  Security
+  - Update go-openapi/swag/yamlutils to address excessive resource use when expanding YAML aliases. (GHSA-hwp8-w8pv-xq8f)
+  - Update semver in the frontend development tools to fix a denial of service when parsing version ranges. (GHSA-rfgr-cjwv-66j6)
+
+  中文
+
+  新增
+  - 桌面版可将订阅、文章和设置备份为单个数据库文件，保存到本地文件夹、同步盘或已挂载的 WebDAV。换机后可能需要重新填写密码和密钥。 (#1344)
+  - 朗读正文时可选用 Windows SAPI 音色或浏览器提供的在线音色。自动选择仍只使用本地音色，切换到其他引擎前会请求确认。 (#1347)
+
+  修复
+  - 知网期刊刷新时，摘要链接变化不再导致同一篇论文反复入库。已有的重复记录会保留。 (#1337)
+  - Miniflux 中网址相同的条目可分别保存正文、已读和收藏状态。同步时只向 Miniflux 推送明确的本地操作。 (#1345)
+  - 音色播放失败后保留朗读位置和音色选择栏，可直接换音色继续。 (#1346)
+  - 阅读区的原文标题和译文标题均可选取和复制。 (#1349)
+  - Windows 安装版更新时会请求管理员权限，等待当前应用退出后再替换文件。开启关闭到托盘时也会正常退出。
+
+  安全
+  - 更新 go-openapi/swag/yamlutils，修复展开 YAML 别名时可能消耗过多资源的问题。(GHSA-hwp8-w8pv-xq8f)
+  - 更新前端开发工具中的 semver，修复解析版本范围时可能导致拒绝服务的问题。(GHSA-rfgr-cjwv-66j6)
+ReleaseNotesUrl: https://github.com/DevXDojo/MrRSS/releases/tag/v1.4.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

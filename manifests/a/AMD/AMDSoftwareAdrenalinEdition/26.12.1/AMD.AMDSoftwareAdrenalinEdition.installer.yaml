@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AMD.AMDSoftwareAdrenalinEdition
+PackageVersion: 26.12.1
+InstallerType: exe
+Scope: machine
+InstallerSwitches:
+  Silent: -INSTALL
+  SilentWithProgress: -INSTALL
+  Log: -LOG <LOGPATH>
+ProductCode: AMD Catalyst Install Manager
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- DisplayName: AMD Software
+  ProductCode: AMD Catalyst Install Manager
+Installers:
+- Architecture: x64
+  InstallerUrl: https://winget.tplant.com.au/download/a/AMD/AMDSoftwareAdrenalinEdition/26.12.1/amd-software-adrenalin-edition-26.12.1-minimalsetup-261214_web.exe
+  InstallerSha256: D4419FF75211D910A65B006F8369ECB5A0D02A3A7DB8F800382CEEFC8583AF11
+ManifestType: installer
+ManifestVersion: 1.28.0

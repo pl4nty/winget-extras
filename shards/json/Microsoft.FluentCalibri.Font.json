@@ -1,9 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "ms-download-center",
-	"msDownloadCenter": {
-		"id": 50721,
-		"regex": "^Microsoft Fluent Fonts for non-Windows OS\\.zip$"
-	},
-	"replace": true
-}

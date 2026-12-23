@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ArtifexSoftware.GhostScript
+PackageVersion: 10.08.1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+UpgradeBehavior: install
+ProductCode: GPL Ghostscript 10.08.1
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: GPL Ghostscript 10.08.1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/gs10081w32.exe
+  InstallerSha256: 98CAB662294B1983B5DFC53BBCEABE96D0EE4058DBBE30F035197AC20FDC1E52
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\gs\gs10.08.1'
+- Architecture: x64
+  InstallerUrl: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/gs10081w64.exe
+  InstallerSha256: E661BFBBBBBD3935A5B6F26DD5E5856E3B1434288178A1132BE1CDD5FC28ADB8
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\gs\gs10.08.1'
+ManifestType: installer
+ManifestVersion: 1.28.0

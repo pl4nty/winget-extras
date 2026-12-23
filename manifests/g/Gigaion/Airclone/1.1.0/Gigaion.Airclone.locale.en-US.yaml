@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.1.0
+
+  What's new
+  - Retry no longer leaves a failed row behind. Retrying a failed or
+    cancelled transfer re-runs it in the same row of the Transfers list, ending
+    as Done (retried) or Failed (N tries). Hover the status to see why the
+    earlier attempt failed.
+  - More ways to clear the Transfers list. The arrow next to
+    Clear finished offers Clear all finished, Clear completed,
+    Clear failed and Clear canceled, each with a count. Transfers that are
+    still running are never cleared.
+  - rclone engine 1.76.1, a security release: fixes for symlinks escaping
+    the folder you picked with --links, config values that could add keys,
+    browser requests to the engine from other sites, and Go runtime CVEs. It
+    also stops archive progress being counted twice.
+  Tested as v1.1.0-rc1 and v1.1.0-rc2.
+
+  Notes
+  - Signing is unchanged: Windows, macOS, Android and iOS builds are signed as
+    in v1.0.0.
+  - Found a problem? Open an issue
+    and attach a problem report (Settings → Diagnostics → Problem report).
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

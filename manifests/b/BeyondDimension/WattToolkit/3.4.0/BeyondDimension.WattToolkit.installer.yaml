@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BeyondDimension.WattToolkit
+PackageVersion: 3.4.0
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2026-12-09
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/BeyondDimension/SteamTools/releases/download/3.4.0/Steam++_v3.4.0_win_x64_jit.exe
+  InstallerSha256: A5DC8C17ECAF8727C5D27CB38EEC98A24EC6E1FAEF93CE3B430110466DC569AC
+ManifestType: installer
+ManifestVersion: 1.28.0

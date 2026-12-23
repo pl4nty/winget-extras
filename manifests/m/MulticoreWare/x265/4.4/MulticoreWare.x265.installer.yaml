@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v0.0.91
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MulticoreWare.x265
+PackageVersion: '4.4'
+InstallerType: portable
+Commands:
+- x265
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Multicorewareinc/x265/releases/download/4.4/x265-static-4.4-win-x86_64.exe
+  InstallerSha256: 342BEDF49512FF346BFCDE7A56C20C133DA25271B628007331504380F8730D84
+ManifestType: installer
+ManifestVersion: 1.28.0
