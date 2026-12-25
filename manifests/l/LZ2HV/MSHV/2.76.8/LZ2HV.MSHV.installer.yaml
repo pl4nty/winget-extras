@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LZ2HV.MSHV
+PackageVersion: 2.76.8
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2026-12-18
+InstallationMetadata:
+  DefaultInstallLocation: D:\MSHV
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/mshv/files/MSHV_2768_Installer_32_and_64bit_QT5.exe/download
+  InstallerSha256: 94565180D4FD7128B58EB2F443F28BEF16E6448689B178776C87F7D2319382E5
+  ProductCode: MSHV 32-bit
+  AppsAndFeaturesEntries:
+  - ProductCode: MSHV 32-bit
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/mshv/files/MSHV_2768_Installer_32_and_64bit_QT5.exe/download
+  InstallerSha256: 94565180D4FD7128B58EB2F443F28BEF16E6448689B178776C87F7D2319382E5
+  ProductCode: MSHV 64-bit
+  AppsAndFeaturesEntries:
+  - ProductCode: MSHV 64-bit
+ManifestType: installer
+ManifestVersion: 1.28.0
