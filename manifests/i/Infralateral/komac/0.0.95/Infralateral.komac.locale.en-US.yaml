@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.95
+PackageLocale: en-US
+Publisher: Infralateral
+PublisherUrl: https://github.com/Infralateral
+PublisherSupportUrl: https://github.com/Infralateral/komac/issues
+PackageName: Anthelion komac
+PackageUrl: https://github.com/Infralateral/komac
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/Infralateral/komac/blob/HEAD/LICENSE.md
+ShortDescription: Anthelion's experimental fork of komac for creating and updating WinGet manifests.
+Description: komac is a command-line tool for creating, updating, and submitting WinGet package manifests. Anthelion's fork extends komac with experimental features, installer detection improvements, and bug fixes ahead of upstream releases.
+Moniker: anthelion-komac
+Tags:
+- anthelion
+- komac
+- winget
+ReleaseNotes: Custom build of komac for use with UnownPlain/anthelion
+ReleaseNotesUrl: https://github.com/Infralateral/komac/releases/tag/v0.0.95
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.95
+PackageLocale: pt-BR
+ShortDescription: Versão experimental do komac mantida pelo Anthelion para criar e atualizar manifestos do WinGet.
+Description: komac é uma ferramenta de linha de comando para criar, atualizar e enviar manifestos de pacotes do WinGet. A versão do Anthelion incorpora recursos experimentais, melhorias na detecção de instaladores e correções de bugs antes do lançamento no projeto original.
+ManifestType: locale
+ManifestVersion: 1.28.0

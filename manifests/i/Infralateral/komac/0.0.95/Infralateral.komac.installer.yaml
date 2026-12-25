@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.95
+InstallerType: portable
+Commands:
+- ath
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Infralateral/komac/releases/download/v0.0.95/komac-0.0.95-x86_64-pc-windows-msvc.exe
+  InstallerSha256: 265841450055797448297BFBD8DEC146F03CD71D506943A7EF68E3B08DC65790
+- Architecture: arm64
+  InstallerUrl: https://github.com/Infralateral/komac/releases/download/v0.0.95/komac-0.0.95-aarch64-pc-windows-msvc.exe
+  InstallerSha256: 64DA93FBA7D8C9580E2EE6149B3E85F651FCA5644AF99F6B8EBCB8DBAED0118C
+ManifestType: installer
+ManifestVersion: 1.28.0
