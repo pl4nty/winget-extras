@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FlashpointArchive.FlashpointInfinity
+PackageVersion: 14.2.0
+InstallerType: exe
+InstallModes:
+- interactive
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.flashpointarchive.org/FlashpointInstaller.exe
+  InstallerSha256: 0FB58740793AEB6EB2B73083C5E37F199DFF088B06E54B9559DB229268B07255
+ManifestType: installer
+ManifestVersion: 1.28.0
