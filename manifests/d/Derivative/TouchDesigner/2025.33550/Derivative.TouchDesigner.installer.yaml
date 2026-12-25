@@ -7,11 +7,6 @@ InstallerType: inno
 Scope: machine
 InstallModes:
 - interactive
-InstallerSwitches:
-  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-
-  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART /SP-
-  InstallLocation: /DIR="<INSTALLPATH>"
-  Log: /LOG="<LOGPATH>"
 ReleaseDate: 2026-12-07
 ElevationRequirement: elevatesSelf
 Installers:
