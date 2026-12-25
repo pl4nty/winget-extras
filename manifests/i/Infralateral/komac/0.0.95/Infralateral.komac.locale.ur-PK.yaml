@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.95
+PackageLocale: ur-PK
+ShortDescription: WinGet مینی فیسٹ بنانے اور اپ ڈیٹ کرنے کے لیے Anthelion کا تجرباتی komac فورک.
+Description: komac ایک کمانڈ لائن ٹول ہے جس سے WinGet پیکیج مینی فیسٹ بنائے، اپ ڈیٹ کیے اور جمع کرائے جا سکتے ہیں. Anthelion کے فورک میں اصل پروجیکٹ کی ریلیز سے پہلے ہی تجرباتی خصوصیات، انسٹالر کی شناخت میں بہتری اور خرابیوں کی اصلاحات شامل ہو جاتی ہیں.
+ManifestType: locale
+ManifestVersion: 1.28.0
