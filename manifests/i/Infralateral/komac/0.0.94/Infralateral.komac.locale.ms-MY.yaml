@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.94
+PackageLocale: ms-MY
+ShortDescription: Cabang eksperimen komac oleh Anthelion untuk mencipta dan mengemas kini manifes WinGet.
+Description: komac ialah alat baris perintah untuk mencipta, mengemas kini dan menyerahkan manifes pakej WinGet. Cabang Anthelion memperkenalkan ciri eksperimen, penambahbaikan pengesanan pemasang dan pembetulan pepijat sebelum dikeluarkan dalam projek asal.
+ManifestType: locale
+ManifestVersion: 1.28.0

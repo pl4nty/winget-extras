@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.94
+PackageLocale: zh-CN
+ShortDescription: Anthelion 开发的 komac 实验分支，用于创建和更新 WinGet 清单。
+Description: komac 是一款用于创建、更新和提交 WinGet 软件包清单的命令行工具。Anthelion 分支在上游项目发布新版本之前，率先引入实验性功能、安装程序检测改进和错误修复。
+ManifestType: locale
+ManifestVersion: 1.28.0
