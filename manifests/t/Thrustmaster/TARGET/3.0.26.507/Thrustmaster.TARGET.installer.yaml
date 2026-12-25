@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Thrustmaster.TARGET
+PackageVersion: 3.0.26.507
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1150
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1201
+  ReturnResponse: diskFull
+- InstallerReturnCode: 1203
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+ProductCode: '{8036A569-CA02-4D33-A7E9-E9BC8A482E91}'
+ReleaseDate: 2026-11-06
+AppsAndFeaturesEntries:
+- Publisher: Thrustmaster
+  ProductCode: '{8036A569-CA02-4D33-A7E9-E9BC8A482E91}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ts.thrustmaster.com/download/accessories/pc/hotas/software/TARGET/TARGET_v3.0.26.507.exe
+  InstallerSha256: DE7D9C629955A9666170FC64EC67B2AB67D36B93A42CB8DB5E0C11920493A24A
+ManifestType: installer
+ManifestVersion: 1.28.0
