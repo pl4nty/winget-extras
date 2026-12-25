@@ -1,0 +1,8 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.DotNet.Framework.Runtime.3
+PackageVersion: 3.5.5138063
+DefaultLocale: en-US
+ManifestType: version
+ManifestVersion: 1.28.0
