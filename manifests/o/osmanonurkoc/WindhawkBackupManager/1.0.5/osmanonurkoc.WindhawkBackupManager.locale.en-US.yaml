@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: osmanonurkoc.WindhawkBackupManager
+PackageVersion: 1.0.5
+PackageLocale: en-US
+Publisher: Osman Onur Koç
+PublisherUrl: https://github.com/osmanonurkoc
+PublisherSupportUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/issues
+PackageName: Windhawk Backup Manager
+PackageUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager
+License: MIT
+LicenseUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/blob/main/LICENSE
+Copyright: www.osmanonurkoc.com
+ShortDescription: A WPF utility to backup, review and restore Windhawk mods, engine binaries and registry configuration.
+Moniker: windhawk-backup-manager
+Tags:
+- backup
+- backup-script
+- backup-tool
+- backup-utility
+- windhawk
+- windhawk-mod
+- windhawk-mods
+ReleaseNotes: |-
+  v1.0.5
+  This release lets you restore mod configurations onto already-installed mods without uninstalling them first, with an option to either merge or cleanly replace existing settings.
+
+  Changes
+  - Merge or Override Toggle: Added an Override existing settings (clean replace) toggle to Restore Mode.
+    - Off (Default - Merge): Imports backup values on top of existing registry entries while keeping any extra local values intact.
+    - On (Override): Clears existing Mods and ModsWritable registry keys for the selected mods before importing so only the backup's settings remain.
+  - Skip File Copies for Installed Mods: If a selected mod already exists in the registry and its compiled DLL is present on disk, restoring skips copying its .wh.cpp and .dll files and updates only its configuration. This makes moving settings between PCs straightforward without manually removing mods first.
+  - Preserve Local Binary Metadata: When updating settings for already-installed mods, local binary properties (LibraryFileName, Version, Architecture, Include, Exclude) are restored after the registry import so Windhawk stays linked to the machine's compiled DLL. SettingsChangeTime is also bumped so Windhawk picks up the changes.
+
+  Downloads
+  - Windhawk_Backup_Manager.exe (Standalone executable)
+  - Windhawk_Backup_Manager.ps1 (Raw PowerShell script)
+ReleaseNotesUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/releases/tag/1.0.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
