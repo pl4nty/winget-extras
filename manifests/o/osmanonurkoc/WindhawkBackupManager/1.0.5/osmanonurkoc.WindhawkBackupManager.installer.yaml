@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: osmanonurkoc.WindhawkBackupManager
+PackageVersion: 1.0.5
+InstallerType: portable
+Commands:
+- Windhawk_Backup_Manager
+ReleaseDate: 2026-12-07
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/releases/download/1.0.5/Windhawk_Backup_Manager_x64.exe
+  InstallerSha256: 3963B875A9BF671B6697D374E4A3A27DBDB9B4E1A903A9915ADE48BBB8A17A9C
+- Architecture: arm64
+  InstallerUrl: https://github.com/osmanonurkoc/Windhawk-Backup-Manager/releases/download/1.0.5/Windhawk_Backup_Manager_ARM64.exe
+  InstallerSha256: 9071CD050DE8889472EE3DBE35EEBE48627E9E1A2923355417076ADDEEE2C92F
+ManifestType: installer
+ManifestVersion: 1.28.0

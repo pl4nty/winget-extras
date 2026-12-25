@@ -22,7 +22,7 @@ export default defineShard({
 		const dir = `${base}release-${series.name}/windows/`;
 		const build = [
 			...(await getText(dir)).matchAll(
-				/href="(cantor-release_\d+\.\d+-(\d+)-windows-cl-msvc2022-x86_64\.exe)"/gi,
+				/href="(cantor-release_\d+\.\d+-(\d+)-windows-cl-msvc\d{4}-x86_64\.exe)"/gi,
 			),
 		]
 			.map(([, file, number]) => ({ file, number: Number(number) }))

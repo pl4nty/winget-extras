@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: irusanov.ZenTimings
+PackageVersion: '144.797'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ZenTimings.exe
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/irusanov/ZenTimings/releases/download/v144.797/ZenTimings_v144.797.zip
+  InstallerSha256: 88EB7C10D3C9D060E2DF3C15955B16DA622418E942BF62364E0DEB0712753F1C
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.94
+PackageLocale: bn-BD
+ShortDescription: WinGet ম্যানিফেস্ট তৈরি ও আপডেটের জন্য Anthelion-এর পরীক্ষামূলক komac ফর্ক.
+Description: komac হলো WinGet প্যাকেজ ম্যানিফেস্ট তৈরি, আপডেট ও জমা দেওয়ার কমান্ড লাইন টুল. মূল প্রকল্পে প্রকাশের আগেই Anthelion-এর ফর্কে পরীক্ষামূলক সুবিধা, ইনস্টলার শনাক্তকরণের উন্নতি ও ত্রুটি সংশোধন যুক্ত হয়.
+ManifestType: locale
+ManifestVersion: 1.28.0

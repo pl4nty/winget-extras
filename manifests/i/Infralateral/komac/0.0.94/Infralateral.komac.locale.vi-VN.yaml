@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.94
+PackageLocale: vi-VN
+ShortDescription: Bản phân nhánh thử nghiệm của komac do Anthelion phát triển để tạo và cập nhật tệp kê khai WinGet.
+Description: komac là công cụ dòng lệnh để tạo, cập nhật và gửi tệp kê khai gói WinGet. Bản phân nhánh của Anthelion bổ sung các tính năng thử nghiệm, cải tiến khả năng nhận diện trình cài đặt và sửa lỗi trước khi dự án gốc phát hành những thay đổi này.
+ManifestType: locale
+ManifestVersion: 1.28.0

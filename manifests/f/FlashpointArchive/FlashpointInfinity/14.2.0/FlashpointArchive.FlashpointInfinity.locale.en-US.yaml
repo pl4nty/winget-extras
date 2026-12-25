@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: FlashpointArchive.FlashpointInfinity
+PackageVersion: 14.2.0
+PackageLocale: en-US
+Publisher: Flashpoint Archive
+PublisherUrl: https://flashpointarchive.org/
+PublisherSupportUrl: https://github.com/FlashpointProject/FlashpointComponentTools/issues
+PackageName: Flashpoint Infinity
+PackageUrl: https://flashpointarchive.org/downloads
+License: Freeware
+LicenseUrl: https://github.com/FlashpointProject/FlashpointComponentTools/blob/HEAD/LICENSE
+ShortDescription: Web game preservation project that plays Flash and other legacy web games on demand.
+Moniker: flashpoint
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

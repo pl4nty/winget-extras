@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LZ2HV.MSHV
+PackageVersion: 2.76.8
+PackageLocale: en-US
+Publisher: Christo, LZ2HV
+PublisherUrl: https://sourceforge.net/u/lz2hvadmin/profile/
+Author: Christo LZ2HV
+PackageName: MSHV
+PackageUrl: https://sourceforge.net/projects/mshv/
+License: GPL-3.0-only
+Copyright: © 2015-2023 by Christo, LZ2HV.
+ShortDescription: MSHV Amateur Radio Software.
+Moniker: mshv
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

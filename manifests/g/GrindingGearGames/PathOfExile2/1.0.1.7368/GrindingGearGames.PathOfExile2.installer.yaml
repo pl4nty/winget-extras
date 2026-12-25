@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GrindingGearGames.PathOfExile2
+PackageVersion: 1.0.1.7368
+InstallerType: burn
+Scope: machine
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- DisplayName: Path of Exile 2 - poe2_production
+  ProductCode: '{0C218E9C-0495-4A99-BD20-8B2E0E450D18}'
+  UpgradeCode: '{B14AD73E-E639-4954-94CD-979FD6271DB4}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Grinding Gear Games\Path of Exile 2 - poe2_production'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://web.poecdn.com/protected/downloads-poe2/PathOfExile2Installer.exe?key=2nWVeFmEjuqgOv8Y8HTLqA
+  InstallerSha256: 987EB2FBFCED19E428E09E50B5B3C434C01C7104E84E1E1F033EDC84EE3772AB
+ManifestType: installer
+ManifestVersion: 1.28.0

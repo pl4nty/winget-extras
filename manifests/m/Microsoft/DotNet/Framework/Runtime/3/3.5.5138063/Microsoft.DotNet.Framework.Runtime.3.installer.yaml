@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.DotNet.Framework.Runtime.3
+PackageVersion: 3.5.5138063
+MinimumOSVersion: 10.0.28000.0
+InstallerType: burn
+Scope: machine
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- DisplayName: Microsoft .NET Framework 3.5 (5138063)
+  DisplayVersion: 1.0.03625.165
+  ProductCode: '{8C1EFA15-0443-4C47-916A-6ED60B7C3516}'
+  UpgradeCode: '{87654321-4321-4321-4321-210987654321}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/949f6a2c-8202-4802-aa9f-d48c114b34e7/public/dotnet35setup_898f7f3a4af771eae8ebd8b24fdbaa28d6ebb20b.exe
+  InstallerSha256: 5DDD304A7D1CEB5F0D5DF3BA0D954EA1A356A546A50D3C3EC7E120D99014765A
+ManifestType: installer
+ManifestVersion: 1.28.0

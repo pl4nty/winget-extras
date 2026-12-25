@@ -14,7 +14,6 @@
 			"fonts/v/VileR/BigBlueTerminal": "discontinued",
 			"manifests/a/Apple/BootCamp/Service": "discontinued and selfhosted on archive.org",
 			"manifests/a/ASRock/AppShop": "asrock.com blocks automated requests, and the download URL is the only place the version appears",
-			"manifests/a/ASRock/PolychromeRGB": "asrock.com blocks automated requests, and the download URL is the only place the version appears",
 			"manifests/a/ASUS/AURALightingEffectAdd-on": "versions past 0.0.8 are only distributed as part of Armoury Crate, for which no ZIPs exist",
 			"manifests/a/AVerMedia/AssistCentral": "discontinued, delisted for Assist Central Pro, the outer installer carries no DisplayVersion and no page lists 1.2.0.13",
 			"manifests/g/GaijinNetwork/WarThunder/CDK": "1.27 GB installer, too slow for komac to download inside the update timeout",
@@ -32,7 +31,6 @@
 			"manifests/n/NRaas/Packer": "discontinued, komac reads no version from the portable exe inside the zip and no page lists 1.0.0.7",
 			"manifests/o/OneLogin/DesktopPro": "downloads require a OneLogin support portal login",
 			"manifests/p/Proton/ProtonMailImportExport": "discontinued and selfhosted on archive.org",
-			"manifests/s/Samsung/i-Launcher": "discontinued, the installer carries no version metadata and no page or feed lists 1.1.0.12",
 			"manifests/s/SawtoothSoftware/RFCExcelPlugin": "downloads require browser rendering"
 		},
 		"repository/upstream-versions": {
