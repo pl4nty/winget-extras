@@ -161,83 +161,83 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x
 checksum = "sha256:3c081c73865e7a3453a9d514cc2ba3d699880621bcf67bb17241ff5194cb1d4b"
 url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline.zip"
 
-[[tools."github:unpn-org/Komac"]]
-version = "0.0.93"
-backend = "github:unpn-org/Komac"
+[[tools."github:Infralateral/komac"]]
+version = "0.0.94"
+backend = "github:Infralateral/komac"
 
-[tools."github:unpn-org/Komac".options]
+[tools."github:Infralateral/komac".options]
 matching_regex = "^komac-"
 
-[tools."github:unpn-org/Komac"."platforms.linux-arm64"]
-checksum = "sha256:54cc0ecf8185d829cfcc98bbc7bb00bc45a2edf0c19416361590d05475f8f6ee"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-aarch64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282400"
+[tools."github:Infralateral/komac"."platforms.linux-arm64"]
+checksum = "sha256:398e64b82221c7e04f9f50fc4c994af0e21fde246de80bdd38bf0f2cce90099a"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-aarch64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204053"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.linux-arm64-musl"]
-checksum = "sha256:54cc0ecf8185d829cfcc98bbc7bb00bc45a2edf0c19416361590d05475f8f6ee"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-aarch64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282400"
+[tools."github:Infralateral/komac"."platforms.linux-arm64-musl"]
+checksum = "sha256:398e64b82221c7e04f9f50fc4c994af0e21fde246de80bdd38bf0f2cce90099a"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-aarch64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204053"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.linux-x64"]
-checksum = "sha256:bdbf92cfbed59c4aedb14563b709f52a62f5dd6c4c3cdffabca13895d8017569"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282417"
+[tools."github:Infralateral/komac"."platforms.linux-x64"]
+checksum = "sha256:9188f12e95186713a4893f82bd7026c10db8672f80304ac526a113f12e851906"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204117"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.linux-x64-baseline"]
-checksum = "sha256:bdbf92cfbed59c4aedb14563b709f52a62f5dd6c4c3cdffabca13895d8017569"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282417"
+[tools."github:Infralateral/komac"."platforms.linux-x64-baseline"]
+checksum = "sha256:9188f12e95186713a4893f82bd7026c10db8672f80304ac526a113f12e851906"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204117"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.linux-x64-musl"]
-checksum = "sha256:bdbf92cfbed59c4aedb14563b709f52a62f5dd6c4c3cdffabca13895d8017569"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282417"
+[tools."github:Infralateral/komac"."platforms.linux-x64-musl"]
+checksum = "sha256:9188f12e95186713a4893f82bd7026c10db8672f80304ac526a113f12e851906"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204117"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:bdbf92cfbed59c4aedb14563b709f52a62f5dd6c4c3cdffabca13895d8017569"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-unknown-linux-musl.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282417"
+[tools."github:Infralateral/komac"."platforms.linux-x64-musl-baseline"]
+checksum = "sha256:9188f12e95186713a4893f82bd7026c10db8672f80304ac526a113f12e851906"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-unknown-linux-musl.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204117"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.macos-arm64"]
-checksum = "sha256:5bb926d0cc32a27c85b09ae14203d61039de7f1ca3f956e9b80665dc9a9253f8"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-aarch64-apple-darwin.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282348"
+[tools."github:Infralateral/komac"."platforms.macos-arm64"]
+checksum = "sha256:44ee92dd1ae551878b7d287f3d749c19daaa427690a5e21ea96359d37544fdd3"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-aarch64-apple-darwin.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937203977"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.macos-x64"]
-checksum = "sha256:7167f15227a700caff5ca4460a59a821664372530e85df8b45bc4d2df2620a4f"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-apple-darwin.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282421"
+[tools."github:Infralateral/komac"."platforms.macos-x64"]
+checksum = "sha256:f7420332c2516e217ed77ebd3b05e517450966c272c46c4ae99b8c61f933df54"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-apple-darwin.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204067"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.macos-x64-baseline"]
-checksum = "sha256:7167f15227a700caff5ca4460a59a821664372530e85df8b45bc4d2df2620a4f"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-apple-darwin.tar.zst"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282421"
+[tools."github:Infralateral/komac"."platforms.macos-x64-baseline"]
+checksum = "sha256:f7420332c2516e217ed77ebd3b05e517450966c272c46c4ae99b8c61f933df54"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-apple-darwin.tar.zst"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204067"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.windows-arm64"]
-checksum = "sha256:1fe4b8afe637c81462cc4e609e2a7f02abba28c7e37baf279180b72525434a6a"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-aarch64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282374"
+[tools."github:Infralateral/komac"."platforms.windows-arm64"]
+checksum = "sha256:dbea5f7b24b83cda1a1ebfb4e09cf95548bc59f446d971c189e598feb0f1094b"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-aarch64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204035"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.windows-x64"]
-checksum = "sha256:973a85acc148b34e64e06107aace9b13aa803050cf50f25548e2500c6ab7b52c"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282412"
+[tools."github:Infralateral/komac"."platforms.windows-x64"]
+checksum = "sha256:268745c31c1c027d3d4282a164210520b827ed794121120534ff52930da4ce0c"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204101"
 provenance = "github-attestations"
 
-[tools."github:unpn-org/Komac"."platforms.windows-x64-baseline"]
-checksum = "sha256:973a85acc148b34e64e06107aace9b13aa803050cf50f25548e2500c6ab7b52c"
-url = "https://github.com/unpn-org/Komac/releases/download/v0.0.93/komac-0.0.93-x86_64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/unpn-org/Komac/releases/assets/873282412"
+[tools."github:Infralateral/komac"."platforms.windows-x64-baseline"]
+checksum = "sha256:268745c31c1c027d3d4282a164210520b827ed794121120534ff52930da4ce0c"
+url = "https://github.com/Infralateral/komac/releases/download/v0.0.94/komac-0.0.94-x86_64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/Infralateral/komac/releases/assets/937204101"
 provenance = "github-attestations"
 
 [[tools.rclone]]

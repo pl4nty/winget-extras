@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.94
+PackageLocale: tr-TR
+ShortDescription: WinGet bildirimleri oluşturmak ve güncellemek için Anthelion’ın geliştirdiği deneysel komac çatalı.
+Description: komac, WinGet paket bildirimlerini oluşturmak, güncellemek ve göndermek için kullanılan bir komut satırı aracıdır. Anthelion’ın çatalı deneysel özellikleri, yükleyici algılama iyileştirmelerini ve hata düzeltmelerini asıl projede yayımlanmadan önce komac’a ekler.
+ManifestType: locale
+ManifestVersion: 1.28.0

@@ -1,0 +1,10 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Infralateral.komac
+PackageVersion: 0.0.94
+PackageLocale: ar-SA
+ShortDescription: نسخة تجريبية متفرعة من komac يطوّرها Anthelion لإنشاء بيانات WinGet وتحديثها.
+Description: komac أداة سطر أوامر لإنشاء ملفات بيان حزم WinGet وتحديثها وإرسالها. تضيف نسخة Anthelion ميزات تجريبية وتحسينات لاكتشاف برامج التثبيت وإصلاحات للأخطاء قبل إتاحتها في إصدارات المشروع الأصلي.
+ManifestType: locale
+ManifestVersion: 1.28.0

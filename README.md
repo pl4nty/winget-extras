@@ -46,7 +46,7 @@ Enable **Computer Configuration > Administrative Templates > Windows Components 
 
 To add a package, please [create a package request issue](https://github.com/pl4nty/winget-extras/issues/new?template=package_request.yml). A bot will attempt to add the package automatically.
 
-If you want to author or update a package manually, we recommend the Anthelion fork of Komac. Run `winget install unpn-org.Komac -s winget-extras` or download a binary for your platform from [unpn-org/Komac releases](https://github.com/unpn-org/Komac/releases/latest), then set these environment variables:
+If you want to author or update a package manually, we recommend the Anthelion fork of Komac. Run `winget install Infralateral.komac -s winget-extras` or download a binary for your platform from [Infralateral/komac releases](https://github.com/Infralateral/komac/releases/latest), then set these environment variables:
 
 | Variable           | Value                                                        |
 | ------------------ | ------------------------------------------------------------ |
