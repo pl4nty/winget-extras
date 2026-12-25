@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Overwolf.Overwolf
+PackageVersion: 0.319.0.6
+InstallerType: zip
+NestedInstallerType: nullsoft
+NestedInstallerFiles:
+- RelativeFilePath: OverwolfSetup.exe
+Scope: machine
+ProductCode: Overwolf
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: Overwolf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Overwolf'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://setup.overwolf.com/0.319.0.6/OverwolfSetup.zip
+  InstallerSha256: 7EF4934811F21D6D3ADE21E98EB665B356D2EB49D2C81CEF33193AA9BA61ABD9
+ManifestType: installer
+ManifestVersion: 1.28.0
