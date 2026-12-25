@@ -1,7 +1,7 @@
 [tools]
 bun = "1.4.5"
 zizmor = "1.33.1"
-actionlint = "1.7.12"
+arbitre = "3.1.0"
 shellcheck = "0.12.0"
 rclone = "1.76.1"
 "aqua:vcsjones/AzureSignTool" = "8.0.0"
