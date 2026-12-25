@@ -1,8 +1,0 @@
-export default defineShard({
-	strategy: 'ms-download-center',
-	msDownloadCenter: {
-		id: 46703,
-		regex: /^Surface_Diagnostic_Toolkit_for_Business_v\d+(?:\.\d+)+(?:_x86)?\.msi$/i,
-	},
-	version: { source: 'display' },
-});
