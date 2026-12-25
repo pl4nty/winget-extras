@@ -6,12 +6,10 @@ export default defineShard({
 			})
 			.json<{ latest: string }>();
 
-		// Long-term support builds carry a trailing label, such as `4.34.1-25-2025 LTS U3`.
-		// They are served alongside the mainstream release rather than as `latest`, so an
-		// unexpected shape is an upstream change worth failing on.
+		// Windows filenames omit the optional LTS label (e.g. -2026 LTS U1).
 		const {
 			groups: [release, build],
-		} = Anthelion.match(latest, /^(\d+\.\d+\.\d+)-(\d+)$/);
+		} = Anthelion.match(latest, /^(\d+\.\d+\.\d+)-(\d+)(?:-\d{4} LTS U\d+)?$/);
 
 		return { version: `${release}.${build}`, data: release! };
 	},
