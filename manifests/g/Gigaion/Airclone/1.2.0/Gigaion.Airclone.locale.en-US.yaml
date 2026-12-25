@@ -1,0 +1,91 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.2.0
+
+  Please update: files that could be lost
+  These faults are in versions up to 1.1.0 and are fixed here.
+  - Deleting a link to a folder on your computer could empty the real folder.
+    This means symbolic links, and junctions on Windows. Now only the link goes.
+    (In every version from 0.13.2.)
+  - Deleting from a search with subfolders, or from Find duplicates, could
+    remove a file of the same name one folder deeper instead of the one you
+    picked. (In every version from 0.23.0.)
+  - Moving a file over another one with the same name, size and date, and
+    answering Replace, could delete the file you moved and keep the old one. Now
+    the old one is really replaced.
+  - Find duplicates could take a Google Drive shortcut, or a link on an SFTP
+    server, for a second copy and delete the only real file. Now they are left
+    out. (On SFTP: for a server you open directly, not through an alias or union.)
+  - Replacing, moving, renaming and unpacking keep the old file until the new
+    one has arrived. If something is cut off, Airclone offers to put it back the
+    next time it starts.
+
+  Also fixed
+  - On a Mac, Airclone could crash right after it was opened. Whether it did
+    depended on how fast the Mac was at that moment.
+
+  What's new
+  - Choose how Airclone looks. Windows Style works like Windows Explorer,
+    macOS Style like Finder, and Linux Style like Nautilus. Each works on
+    computers, phones, tablets and TV, whatever system they run. Only the versions
+    from Apple's stores and the iOS file are without macOS Style. Airclone asks
+    once when it starts, with Windows Style selected, and you can change it any
+    time in Settings → Appearance.
+  - The design from before is still there for you if you use it now. It is not
+    offered to new users, and once you switch to a style it is gone from the list.
+  - Deleted files go to the Recycle Bin or Trash when they are on your
+    computer. Shift+Delete deletes them for good, after a question. Files in a
+    cloud are deleted as before.
+  - Transfers show themselves. The list opens when you start one. A check box
+    in it turns that off.
+  - New folders on S3 and similar storage stay. That storage cannot keep an
+    empty folder, so Airclone puts a small .airclone file in it, and says so.
+    When a folder cannot be made, you are told why.
+  - The newest rclone, 1.76.1, is included. In Settings → Engine you can also try
+    a beta of rclone. It says which one runs and from what day it is, and
+    Back to stable always works.
+  - Everything is there from the start. Advanced mode is always on, so nothing
+    is hidden any more.
+  - The full name of every cloud is shown, however narrow the window is.
+  - The web version shows every language. Chinese, Arabic, emoji and other
+    names no longer turn into boxes. The fonts come with Airclone, not from
+    Google.
+  - Licenses of everything in Airclone are in Settings → About.
+
+  Google Drive and Google Photos: from April 1, 2027
+  Google will limit the sign-in that every app with rclone shares. It will be slow
+  and often fail. This is Google's decision, and it is the same in every app that
+  uses rclone. With a sign-in of your own you do not notice it: Airclone shows the
+  steps when you add Google Drive, and in a line below the files of one you already
+  have. Why this happens, and what to do
+
+  Notes
+  - The styles are modelled on file managers people know. Airclone is not made by,
+    or connected with, Microsoft, Apple or the GNOME project.
+  - Tested as v1.2.0-rc1, with a few small repairs since.
+  - Desktop downloads are about 22 MB larger, because of the fonts for the web
+    version.
+  - Signing is unchanged: Windows, macOS and Android builds are signed as in
+    v1.1.0. The iOS file here is unsigned; on an iPhone or iPad, use the App Store.
+  - The stores publish after their own review, so a store can be a few days behind
+    this page.
+  - Found a problem? Open an issue
+    and attach a problem report (Settings → Diagnostics → Problem report).
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
