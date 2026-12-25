@@ -1,0 +1,169 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.3.0
+
+  Please update: files that could be lost
+  - On an SFTP server, deleting a link to a folder, or a folder with such a link
+    in it, now removes only the link and never the files it leads to. Renaming,
+    moving and syncing stop and name the link when they would empty that other
+    folder. Airclone looks for links first, so a sync or a delete on a slow server
+    can take longer than before.
+    More about links on a server
+
+  What's new
+  - Split shows two folders at once. The button is beside + for a new tab in
+    Windows Style, in the toolbar in macOS Style, in the header in Linux Style, and on
+    phones, tablets and televisions too. The new side asks what to show, and
+    Ctrl+Shift+S (Cmd+Shift+S on a Mac) does the same. Every side has an x that
+    closes it and keeps the other one, and a closed side can be opened again.
+  - Open on the other side is in the menu of every folder and place, and splits
+    the window if needed.
+  - Console opens right below your files, so you see both. It knows the folder
+    you have open, so typing ls or size is enough. A command that changes or
+    deletes something never uses that folder unless you put it in yourself.
+  - Open in Terminal opens your computer's own terminal in a folder, on Windows,
+    Mac and Linux: right-click the folder, or the empty space in it. It also works in
+    a cloud folder while Airclone has that cloud mounted as a drive. The Mac App Store
+    version does not have it, and the Flatpak needs a permission first.
+  - Put the side bar in your own order. Drag a pinned folder, a cloud or a
+    whole group to another spot, or use Move up and Move down in its menu.
+    Drop a folder between your pins to pin it there, in every style.
+  - Quick Connect opens a server without saving it. Paste an address or type the
+    server, the user name and the password: SFTP, FTP, WebDAV, a Windows share, or S3.
+    It is gone when you close Airclone, and Save this connection keeps it. Airclone
+    asks first if a server is new, or if the connection is not encrypted.
+    How it works
+  - Bring your servers from FileZilla, WinSCP or Cyberduck. Import remotes… in the
+    New menu finds them on your computer, or takes the file you choose. You see every
+    server before anything is saved. Passwords come along where the program has them in
+    its file.
+    How it works
+  - Sort your clouds into folders and subfolders, such as Work with Clients in it.
+    Drag a cloud onto a folder, or use Move to folder in its menu. The folders are kept
+    in your rclone config, so they come along when you export it to another device.
+  - The folders you know from your file manager are in Airclone too, in a group of
+    their own. On Windows, From Explorer has your Quick access and the folders of
+    OneDrive, Proton Drive, iCloud Drive and similar programs. On a Mac, From Finder has
+    the folders of such cloud programs. On Linux you see the bookmarks of Files or
+    Dolphin. You change them there, and Airclone follows. Fold or hide the group if you do
+    not want it.
+  - Each cloud has the logo of its service, such as Google Drive, OneDrive, Dropbox
+    or Amazon S3, in the side bar, on the start page and in Add a remote. Clouds
+    without a usable logo, your own servers and iCloud Drive keep our plain icon. The
+    logos belong to their owners, who have nothing to do with Airclone.
+  - Your own copy of rclone is used at once. If you use one, Airclone switches
+    to it as soon as you press Apply path, for everything it does, and keeps the
+    old one if the new one does not work.
+  - Airclone has a website: airclone.app, with the user
+    guide. If you downloaded Airclone directly, Settings → About has buttons for
+    both.
+  - macOS Style is now in the Mac App Store version too, and in its web
+    version. Choose it in Settings → Appearance. Add a folder… is in its side bar
+    and on its start page, because macOS lets this version open only the folders
+    you add. Only the iPhone and iPad version is still without the style.
+
+  Also fixed
+  - Importing a Google Drive remote no longer says it failed when it worked.
+  - Restore from this backup… opened the backup on a side that was not on the
+    screen. It now splits the window for it.
+  - Next and Previous in the media gallery go through your photos in the order
+    you see them. In macOS Style the arrow keys work there too.
+  - If a file cannot be opened with its default app, or its folder cannot be
+    shown, Airclone tells you instead of doing nothing.
+  - Windows: Show in File Explorer opens the right folder when the path has a
+    space, a comma or an = in it. Before, it opened Documents or the Desktop.
+  - Linux: Show in file manager finds files whose name or folder contains a
+    comma.
+  - In the earlier Airclone look, the details panel shows the full date and time a
+    file was changed.
+  - Windows Style: the first click on Date modified or Size shows the newest
+    or largest files first.
+  - On Windows and Linux, Airclone keeps a safe copy of your settings, scheduled
+    tasks and favorites. If a power cut damages the settings file, Airclone goes on
+    with the copy and tells you from when it is. Your scheduled tasks then wait until
+    you have looked through them and pressed Resume.
+  - When you copy a folder, Airclone tells you if links inside it were left out,
+    and which ones. If links stay behind when you move a folder, it says that too,
+    instead of guessing at files with the same name.
+  - If you press Stop at the very end of a move, Airclone still tells you when
+    something was left in the old folder.
+  - You can copy a linked folder by itself, including Desktop or Documents when
+    OneDrive looks after them. You get a copy of what is in it. If a link cannot be
+    moved to another disk or a cloud, Airclone says so in plain words.
+  - The size of a big folder is worked out however long it takes, and you can
+    stop it. Storage breakdown and Sync … into this folder no longer fail because
+    a folder is big.
+  - Keep both puts the number in the right place: Project v1.2 (2) for a
+    folder, and backup (2).tar.gz for an archive.
+  - On Windows, a USB stick or disk you plug in while Airclone is running shows up
+    by itself, and one you pull out disappears. A tab that was open on it tells you
+    so, and comes back when the disk does.
+  - When you change the memory card in a card reader, an open tab shows the new
+    card, with nothing selected.
+  - The free space of disks and clouds stays up to date after you copy, move,
+    delete or empty the trash, and when you refresh.
+  - You can paste a path copied in Windows, quotes included, into the address
+    bar, and ~ takes you to your own folder in every style.
+  - Text files in the preview could look scrambled on phones, tablets and in the
+    Mac App Store version. They are readable now.
+  - Folder pickers and the preview from a search put Season 2 before Season 10.
+  - The start page has the name of your device: This Mac, This phone,
+    This tablet, This TV, This iPhone or This iPad. It was This PC
+    everywhere. The folder of Airclone on an iPhone is On My iPhone, as in the
+    Files app, with the picture of a phone.
+  - Menus stay open on an iPad. They closed by themselves right after a tap.
+  - On a tablet, Details stand beside the files and no longer cover the last
+    ones. The x that closes them is not on the picture any more, and it also
+    works in a narrow window of macOS Style.
+  - Before something is deleted or replaced, you can read every sentence to the
+    end, also on a small phone with large text.
+  - The text under a schedule says what the box above it is set to: whether it
+    also runs while Airclone is closed.
+  - Every cloud is shown by its proper name, such as pCloud.
+  - Windows: if you remove the Microsoft Store or portable version, its scheduled
+    tasks no longer stay behind forever; Windows deletes them within six months.
+  - Scheduled tasks of the Microsoft Store version also keep working after an
+    update. Open Airclone once after installing this one.
+  - On a computer, Import with a QR code in a narrow window says when there is
+    no camera it can use, as Settings already did.
+  - Web UI: stricter checks. The computer that runs Airclone looks more closely
+    at what a signed-in browser asks for, also at remotes that lead to other
+    remotes. If you use the Web UI, please update.
+  - Mac App Store version:
+    - A folder that macOS no longer lets Airclone read says so and offers to add
+      it again. Before, it looked empty.
+    - The download folder still works after a restart.
+    - Copy to… and Move to… can add a folder of your Mac.
+    - Tabs from last time wait until macOS lets Airclone read your folders.
+    - Go to Folder says so when a folder has to be added first.
+    - This device is no longer offered as a place to copy to: it was a hidden
+      folder of the app. Where files are that you copied there
+
+  Notes
+  - Microsoft Store version: export your remotes before you uninstall it. Windows
+    deletes the list of remotes that this version made together with the app.
+    How to keep it
+  - Signing is unchanged: Windows, macOS and Android builds are signed as in
+    v1.2.0. The iOS file here is unsigned; on an iPhone or iPad, use the App Store.
+  - The stores publish after their own review, so a store can be a few days behind
+    this page.
+  - Found a problem? Open an issue
+    and attach a problem report (Settings → Diagnostics → Problem report).
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
