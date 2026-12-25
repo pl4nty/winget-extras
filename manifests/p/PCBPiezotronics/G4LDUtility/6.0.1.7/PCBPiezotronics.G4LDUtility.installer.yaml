@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PCBPiezotronics.G4LDUtility
+PackageVersion: 6.0.1.7
+InstallerType: zip
+NestedInstallerType: burn
+NestedInstallerFiles:
+- RelativeFilePath: G4Setup_v6.0.1_x64.exe
+Scope: machine
+InstallModes:
+- interactive
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: '{B014E54B-57EE-4FEA-ADEE-26543581B1EC}'
+  UpgradeCode: '{BE747F75-777A-4B4E-AAB2-02DA78FD5D98}'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PCB Piezotronics\G4'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.larsondavis.com/ContentStore/mktg/LD_Software/G4Setup_v6.0.1_x64.zip
+  InstallerSha256: 900BDFB8C77B141B087591536265590E2521DC920249256D756CBF40E523638B
+ManifestType: installer
+ManifestVersion: 1.28.0
