@@ -5,7 +5,7 @@
     "": {
       "dependencies": {
         "@ai-sdk/groq": "4.0.101",
-        "anthelion": "github:UnownPlain/anthelion-external#65693c7ace2a48d8c3de6107076270b6ec49a153",
+        "anthelion": "github:UnownPlain/anthelion-external#25f10e88727b904cea465b102a402791318d1f1c",
         "fflate": "0.8.4",
         "unicode-case-folding": "2.1.0",
       },
@@ -155,15 +155,15 @@
 
     "@parcel/codeframe": ["@parcel/codeframe@2.16.4", "", { "dependencies": { "chalk": "^4.1.2" } }, "sha512-s64aMfOJoPrXhKH+Y98ahX0O8aXWvTR+uNlOaX4yFkpr4FFDnviLcGngDe/Yo4Qq2FJZ0P6dNswbJTUH9EGxkQ=="],
 
-    "@rcompat/assert": ["@rcompat/assert@0.18.0", "", { "dependencies": { "@rcompat/error": "^0.13.0", "@rcompat/is": "^0.14.0", "@rcompat/type": "^0.21.0" } }, "sha512-sE1IfJIKr28QoUv/3yivRdZ2kRYnLUIj094rM2KlcI+gCcZgZRQQ7t3yJ1R8d3VB6TLW+45GA8MnB+6tAupu1g=="],
+    "@rcompat/assert": ["@rcompat/assert@0.19.0", "", { "dependencies": { "@rcompat/error": "^0.14.0", "@rcompat/is": "^0.15.0", "@rcompat/type": "^0.21.0" } }, "sha512-OrZz2WIStEioyUx7z9sFeXvcGKzqJ2X1SyDjvRAKCEI/bbYk0WEEKULVNnjth1RqKwqIQKvFS2UDyZgl4XmyCA=="],
 
-    "@rcompat/dict": ["@rcompat/dict@0.15.0", "", { "dependencies": { "@rcompat/assert": "^0.18.0", "@rcompat/is": "^0.14.0" } }, "sha512-O0OiK4Y1U0dzYsEC1svyXBEDm9VceCwUdvBU8P+X+dGNbc34LyRMMJWhiYSvMjBKVPaOrgFLbz/PLvay3ua2+Q=="],
+    "@rcompat/dict": ["@rcompat/dict@0.16.0", "", { "dependencies": { "@rcompat/assert": "^0.19.0", "@rcompat/is": "^0.15.0" } }, "sha512-y9dqdvJim+w6ZArDlr1zdugt9Sz825DfvVaBin3WbJy4Q6n/I3zRrThc1Z40mlXDOdaFDAoqR+vaxJ2rz1QZNw=="],
 
-    "@rcompat/error": ["@rcompat/error@0.13.0", "", { "dependencies": { "@rcompat/is": "^0.14.0", "@rcompat/type": "^0.21.0" } }, "sha512-n0j6OrGLtKPyuLA+vqhAvpnjt/mCpN3ywrJ+yuW6eeInKmwNM9LtPRzECsW5xPugJOdv+J3n1/TicY8zd73ceQ=="],
+    "@rcompat/error": ["@rcompat/error@0.14.0", "", { "dependencies": { "@rcompat/is": "^0.15.0", "@rcompat/type": "^0.21.0" } }, "sha512-AiVYskAuoSOD2E2cq3koLs8iIBmqI2/rPe2q7AHVZ5WMzkdAxN3OJzmhcjw7rJnZKE6ibUKLGhOFfnGqtr2Wkw=="],
 
-    "@rcompat/fs": ["@rcompat/fs@0.46.0", "", { "dependencies": { "@rcompat/assert": "^0.18.0", "@rcompat/dict": "^0.15.0", "@rcompat/error": "^0.13.0", "@rcompat/is": "^0.14.0" } }, "sha512-Mtwxvr7HfL3vcaXc83qkXR+iFm/TVRUs+Y7n+LkcbGyYDzi5+giL14Qmo6CRrazCKJ8IxCeqEuNh+YU9TAh3RQ=="],
+    "@rcompat/fs": ["@rcompat/fs@0.47.0", "", { "dependencies": { "@rcompat/assert": "^0.19.0", "@rcompat/dict": "^0.16.0", "@rcompat/error": "^0.14.0", "@rcompat/is": "^0.15.0" } }, "sha512-l+CCHLGJdIrzKrQR4lDNrDVb/28x7NN50ePf0ap5K8Fwf6zBWfwqAl8g0T41uP/up/2TlmHD2669yJf5yS77Vw=="],
 
-    "@rcompat/is": ["@rcompat/is@0.14.0", "", {}, "sha512-vBXpGDVjWZ03NCPUBdF1jQz0jdxDQ0tAR/mw3gC7DHNxBK7yNyxoEjSNhveCWV7ViUUyi3ltGPzgl5qAY+vPgQ=="],
+    "@rcompat/is": ["@rcompat/is@0.15.0", "", {}, "sha512-m7OGQq+HuwzzqrzPBgkG3NAaxGNK5i4G7G6XPL6kXzgWJf9055oIUacAr9nBqRFiDbASxAZSUdHceBe6dkWFFg=="],
 
     "@rcompat/type": ["@rcompat/type@0.21.0", "", {}, "sha512-hWbtenWzDGos/Mc+qr1dBq2DHgjFK+gxyRTCRxGbOh6XhqF5nYFB+HnsoR218MM0h81PKOcp3tXMu6gL94VaPw=="],
 
@@ -223,7 +223,7 @@
 
     "ansis": ["ansis@4.6.0", "", {}, "sha512-wz6SzXjMHELF8Q0dvMj3HKSRvnOxFwE91kH2BSgAf3ogDujfsjCdwUAsMfKtFonIIH8zSJHJXjeeDeyBkUP5ZQ=="],
 
-    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#65693c7", { "dependencies": { "@rcompat/fs": "0.46.0", "@unownplain/anthelion-komac": "0.0.95", "ai": "7.1.10", "ansis": "4.6.0", "es-toolkit": "1.54.0", "ky": "2.3.0", "octokit": "5.0.7", "txml": "6.0.4", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-65693c7", "sha512-ANc1M2Ve4gJW1zGMEPgBijwh+IzqXLP5Amb6pcIs1HIeUJMYTSryq1tmlN4yAHOj6HU0APGIVB7m5lK3VYM5hg=="],
+    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#25f10e8", { "dependencies": { "@rcompat/fs": "0.47.0", "@unownplain/anthelion-komac": "0.0.95", "ai": "7.1.10", "ansis": "4.6.0", "es-toolkit": "1.54.0", "ky": "2.3.0", "octokit": "5.0.7", "txml": "6.0.4", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-25f10e8", "sha512-rO9KOo2l51iu+zRwKITzZuQwZyD1IcmeTS7LQT9sechVJo4HcpRwjKNSiDeq0gan4inos8fs0AZ+Da5u7f4yuQ=="],
 
     "before-after-hook": ["before-after-hook@4.0.0", "", {}, "sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ=="],
 

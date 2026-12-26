@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rosalie241.RMG
+PackageVersion: 0.9.2
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerType: inno
+  Scope: user
+  InstallerUrl: https://github.com/Rosalie241/RMG/releases/download/v0.9.2/RMG-Setup-Windows64-v0.9.2.exe
+  InstallerSha256: 568282D65FA1AD544AA10C5E599FC9881194D4EC1DFCEF6B4B5B12198631D5A1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  ProductCode: '{AD31B3C7-8374-43D0-9C6C-81A01BE4822B}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{AD31B3C7-8374-43D0-9C6C-81A01BE4822B}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: "%LocalAppData%\\Programs\\Rosalie's Mupen GUI"
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://github.com/Rosalie241/RMG/releases/download/v0.9.2/RMG-Setup-Windows64-v0.9.2.exe
+  InstallerSha256: 568282D65FA1AD544AA10C5E599FC9881194D4EC1DFCEF6B4B5B12198631D5A1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  ProductCode: '{AD31B3C7-8374-43D0-9C6C-81A01BE4822B}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{AD31B3C7-8374-43D0-9C6C-81A01BE4822B}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: "%ProgramFiles%\\Rosalie's Mupen GUI"
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: RMG.exe
+    PortableCommandAlias: rmg
+  InstallerUrl: https://github.com/Rosalie241/RMG/releases/download/v0.9.2/RMG-Portable-Windows64-v0.9.2.zip
+  InstallerSha256: D941E87E7C2167713796939BDE5BD9F3954A88EB2CB5E5F11FAB6DE9EE5CDFE1
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0

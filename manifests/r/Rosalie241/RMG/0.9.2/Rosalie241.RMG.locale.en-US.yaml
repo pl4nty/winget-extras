@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rosalie241.RMG
+PackageVersion: 0.9.2
+PackageLocale: en-US
+Publisher: Rosalie
+PublisherUrl: https://github.com/Rosalie241
+PublisherSupportUrl: https://github.com/Rosalie241/RMG/issues
+PackageName: Rosalie's Mupen GUI
+PackageUrl: https://github.com/Rosalie241/RMG
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/Rosalie241/RMG/blob/HEAD/LICENSE
+ShortDescription: A mupen64plus front-end written in C++. It offers a simple-to-use user interface.
+Moniker: rmg
+Tags:
+- emulator
+- mupen-64-plus
+- mupen64+
+- mupen64plus
+- n64
+- nintendo-64
+- nintendo64
+- rosalies-mupen-gui
+- rosaliesmupengui
+ReleaseNotes: |-
+  Changes
+  - Fix cheat dialog allowing newlines in the notes
+  - Fix World Driver Championship not booting with parallel-rsp (see #378, #542 and libretro/parallel-rsp#19)
+  - Fix non-US locale not saving the save directory correctly (see #535 and mupen64plus/mupen64plus-core@f215da5)
+  - Add SoftRDP to the about dialog (thank you @RokkumanX)
+  - Add Recent ROMs menu to System menu in the menu bar (thank you @mruboy)
+  - Update mupen64plus-core and SDL_GameControllerDB
+ReleaseNotesUrl: https://github.com/Rosalie241/RMG/releases/tag/v0.9.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
