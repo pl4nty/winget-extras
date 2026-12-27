@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LubosHasko.Manager.Server
+PackageVersion: 26.12.27
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ManagerServer.exe
+  PortableCommandAlias: managerserver
+ReleaseDate: 2026-12-27
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/managerhq/Manager/releases/download/26.12.27/ManagerServer-win-x64.zip
+  InstallerSha256: A77B454356CD72CA640115B367C9626CFD3D0FF0ECC267A8724AB7A7BEC7ADDA
+- Architecture: arm64
+  InstallerUrl: https://github.com/managerhq/Manager/releases/download/26.12.27/ManagerServer-win-arm64.zip
+  InstallerSha256: 9FF3B1D1C8D2390D7AB635AF364EAABE7A0DB0265D43C89790D43EC96D4F3F8D
+ManifestType: installer
+ManifestVersion: 1.28.0
