@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: be5invis.Iosevka.Curly
+PackageVersion: 34.10.0
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: IosevkaCurly.ttc
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-IosevkaCurly-34.10.0.zip
+  InstallerSha256: 5DEB89181100896B8220B86C0F48D9AF8FEBC3AC6B88C66C085C8CB5657D2C23
+ManifestType: installer
+ManifestVersion: 1.28.0
