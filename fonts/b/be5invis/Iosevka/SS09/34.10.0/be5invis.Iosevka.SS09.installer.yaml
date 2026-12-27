@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: be5invis.Iosevka.SS09
+PackageVersion: 34.10.0
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: IosevkaSS09.ttc
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-IosevkaSS09-34.10.0.zip
+  InstallerSha256: D7D9BBDCE8AFB29BC0A79A585B0B46E2544549A9D2EC9B20ECA687BEAC730BDF
+ManifestType: installer
+ManifestVersion: 1.28.0
