@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SwisslogForWindows.Swisslog
+PackageVersion: '7.01'
+InstallerType: portable
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.swisslogforwindows.com/Download/SwisslogSetupv701.exe
+  InstallerSha256: C4CD06CEE08DE6CED6761292882EF05ED100EC69012EA230D0F539738507AA77
+ManifestType: installer
+ManifestVersion: 1.28.0
