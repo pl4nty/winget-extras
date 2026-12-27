@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: be5invis.Iosevka.Etoile
+PackageVersion: 34.10.0
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: IosevkaEtoile.ttc
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-IosevkaEtoile-34.10.0.zip
+  InstallerSha256: E38D5021E3005E31EFCCB6E3B4F1E5F5BA28B27ECEE684DA1E5CD16B7DC8953B
+ManifestType: installer
+ManifestVersion: 1.28.0
