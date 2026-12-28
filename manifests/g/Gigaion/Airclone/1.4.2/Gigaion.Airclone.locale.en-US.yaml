@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.4.2
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.4.2
+
+  New for everyone
+  - iCloud: the Apple ID is cleaned up. Airclone removes spaces around the Apple ID
+    and writes an e-mail Apple ID in lower case, as Apple wants it. A phone number only
+    loses the spaces around it.
+  - The keyboard leaves a password alone. Password, key and token fields no longer
+    autocorrect, suggest words, or change quotes, dashes and capitals, also while the
+    text is shown.
+  - A clear message when Apple refuses an iCloud sign-in. Airclone says that Apple
+    refused the sign-in and keeps what you typed in the form. Apple can refuse a correct
+    password too; it does not mean the password is wrong. A password made for a single
+    app does not work, and web access to iCloud has to be on.
+
+  Microsoft Store
+  1.4.1 was not published in the Microsoft Store. This version brings its news there
+  too:
+  - "Sign in again" for an iCloud sign-in that Apple has ended.
+  - The rclone version in Settings under About.
+  - Undo a rename or a move, folder sizes in the list, and marks for hidden characters
+    in file names.
+  - Airclone opens faster and needs less memory after big folders.
+  - "Continue where I left off" and the side bar that stays as you left it, with "Show
+    the open folder in the side bar".
+  - The command line program airclone-cli.exe in the Store package (run it by its full
+    path; it is not added to your command line), and Assistant access for your own AI
+    program.
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.4.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
