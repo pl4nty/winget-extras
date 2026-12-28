@@ -1,0 +1,107 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.4.1
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.4.1
+  This is the version after 1.3.0. 1.4.0 was not published.
+
+  What's new
+  - A command line. airclone-cli uses your saved places and tasks from a terminal: browse,
+    search, read text files, copy, move, rename, delete, run saved tasks and stop transfers. Every
+    command has --json and clear exit codes, and --dry-run where it applies.
+  - It works while Airclone is closed. A command starts a hidden Airclone when none is open; it
+    ends itself after five idle minutes. Opening Airclone then gives you that same window and its
+    transfers.
+  - Works with your own AI program. Airclone has no AI in it. Settings → Assistant access lets an AI
+    program you use on your computer work with it, in the places and with the rights you tick. Delete, replace and sync always ask in an
+    Airclone window; What the assistant did keeps the list. Your rclone config and Airclone's own files are closed to it.
+  - Dry run only. In Settings → Assistant access, a place where the assistant may change
+    something can be ticked Dry run only: the assistant can plan changes there and see what would
+    happen, but Airclone makes none of them. Saved tasks run with rclone's dry run on, results say
+    dryRun: true with a note, and airclone-cli mcp status shows it.
+  - Ready-made setup. Settings → Assistant access → How to connect has text to copy for Claude
+    Desktop, Claude Code, Cursor, VS Code / Copilot, Codex, Gemini CLI, opencode, LM Studio and
+    another program. A second switch lets airclone-cli commands in a terminal use Airclone.
+  - rclone commands from a terminal. airclone-cli console <rclone command> runs the app
+    console's commands with your saved clouds and folders, printing what rclone prints and exiting with
+    rclone's code. It never asks before deleting or overwriting; it is off until you turn on rclone
+    commands in the terminal in Settings → Assistant access, and assistants never get it.
+  - The Mac download brings its own rclone. It no longer asks to fetch it at the first start. Another
+    rclone on your Mac, from Homebrew for example, is used only if you name it in Settings.
+  - On a Mac, Airclone now needs macOS 13 or newer. The current rclone does not run on older systems.
+  - Airclone needs less memory after big folders. rclone keeps the answer of every finished
+    job; Airclone now lets old ones go, so a folder with many files no longer keeps growing memory.
+  - Where. The command line and Assistant access are in Airclone for Windows and Linux and in the Mac
+    download. On Linux they need a display; reads are text only.
+
+  More that is new
+  - A shorter side bar at the start. From Explorer and This PC are closed until
+    you open them, also in macOS Style and in the earlier Airclone look, and with their
+    names on a Mac or Linux. Quick access and your clouds stay open.
+  - The side bar stays as you left it. In Windows Style Airclone now remembers every
+    group, disk, cloud and folder you opened or closed in it, also after a restart. A
+    cloud that cannot be reached at the start is simply closed.
+  - Continue where I left off opens your folders, tabs and split views of last time.
+    This is the setting that was called Restore tabs when Airclone starts, in Settings →
+    Appearance. It is on for phones and tablets, and off on a computer until you turn it on.
+  - Show the open folder in the side bar is new in Settings → Appearance in Windows
+    Style. The side bar then opens down to the folder you are in, wherever you go.
+  - Airclone opens faster. Your folders are there at once, without the page
+    Starting Airclone. Your clouds follow a moment later. Until then, what needs them,
+    such as copying and deleting, is grey.
+  - Undo a rename or a move. Press Ctrl+Z (Cmd+Z on a Mac), or choose Undo in the menu
+    of the folder. On a phone or a tablet, the message after the action has Undo too.
+    Airclone remembers the last 20 until you close it. It first checks that the item is
+    still the same and that its old name is free.
+  - Folder sizes in the list. Choose Calculate size in the menu of a folder, or
+    Calculate sizes in this folder. On a computer, Airclone counts smaller folders on your
+    own disks by itself while nothing else is running. It never does that for a cloud or a
+    network drive. To turn it off: Settings → Appearance → Folder sizes on this computer.
+  - Hidden characters in names are shown. A file name can hold signs that nobody sees, or
+    that turn the text around, so that a program looks like a picture. Airclone now shows them
+    as marks like ⟦U+202E⟧. The name itself stays as it is.
+  - Replacing is checked once more. If the file you agreed to replace has changed or gone
+    since the question, Airclone stops that item and tells you.
+  - Archives are looked through before unpacking, where that is quick. Airclone stops if a
+    name would lead out of the folder, if two names would collide, or if the disk is too full.
+  - Web UI: adding a file from a link. Airclone now fetches the link itself and looks at every
+    address it leads to.
+
+  Also fixed
+  - iCloud: Sign in again. Apple ends an iCloud sign-in now and then, and Airclone had no button to renew it. Now it is in
+    the menu of iCloud, and in the message when a folder does not open. Apple sends a code to your Apple devices, or by text message.
+  - The rclone version is in Settings, under About, also on phones and tablets.
+  - Deleting a link no longer empties the folder it leads to, also when the link is
+    inside a folder that you delete. In every version so far this could happen with a cloud
+    that leads to a folder on your computer (an alias or an encrypted one, for example)
+    and has rclone's copy_links option on. Moving such a link, or a folder with one in
+    it, to another cloud or disk is now refused, because it would do the same.
+    The same goes for folders on your computer when you added rclone's --copy-links to the engine flags.
+  - Moving or renaming a link on your computer works again. Since 1.1.0 Airclone
+    refused it, with a wrong reason. Nothing was lost.
+  - A file no longer takes the place of a link without asking. That could happen when
+    a link with the same name led nowhere, because such a link is not shown. What a link
+    leads to was never touched.
+  - If your config is locked with a password, Airclone asks you to unlock it to see
+    your clouds. It could say that you have none. After a wrong password you can now try
+    again right away, also on a phone.
+    On an iPhone or iPad and in the Mac App Store version, such a config could not be
+    opened at all. Now it can.
+  - Flatpak: "Computer" shows the size of your disk, no longer that of the sandbox.
+  - Quick Connect: no stray error any more when a server hangs up while Airclone asks it.
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.4.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
