@@ -1,4 +1,6 @@
-import { inflateSync, strFromU8 } from 'fflate';
+import { inflateRawSync } from 'node:zlib';
+
+import { strFromU8 } from 'fflate';
 
 const catalogUrl = 'https://downloads.dell.com/';
 
@@ -35,7 +37,9 @@ function readCab(cab: Uint8Array): Uint8Array {
 			throw new Error('Bad MSZIP block signature');
 		}
 		// Each block's deflate stream may reference the previous block's output
-		chunks.push(inflateSync(cab.subarray(start + 2, start + size), { dictionary: chunks.at(-1) }));
+		chunks.push(
+			inflateRawSync(cab.subarray(start + 2, start + size), { dictionary: chunks.at(-1) }),
+		);
 		position = start + size;
 	}
 
@@ -48,9 +52,19 @@ function readCab(cab: Uint8Array): Uint8Array {
 	return out;
 }
 
-async function fetchCatalog(path: string): Promise<string> {
-	const cab = new Uint8Array(await Anthelion.ky(catalogUrl + path).arrayBuffer());
-	return new TextDecoder('utf-16le').decode(readCab(cab));
+// Shared by every Dell shard in the run, so each catalog is downloaded once
+const catalogs = new Map<string, Promise<string>>();
+
+function fetchCatalog(path: string): Promise<string> {
+	let catalog = catalogs.get(path);
+	if (!catalog) {
+		catalog = (async () => {
+			const cab = new Uint8Array(await Anthelion.ky(catalogUrl + path).arrayBuffer());
+			return new TextDecoder('utf-16le').decode(readCab(cab));
+		})();
+		catalogs.set(path, catalog);
+	}
+	return catalog;
 }
 
 function compareVersions(a: string, b: string): number {
