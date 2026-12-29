@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
 
 import { updateVersionState } from 'anthelion/helpers';
-import { $ } from 'bun';
+import { $, type BunFile } from 'bun';
 import { zipSync } from 'fflate';
 
 import { mirrorFile } from '@/scripts/shards-lib/mirror';
@@ -44,10 +44,14 @@ function latestRelease() {
 	})());
 }
 
-/** Site build with hotfixes, e.g. 5.0.9141.1002. 7-Zip writes version.txt as UTF-16LE. */
-async function toolsVersion(dir: string) {
+/** Version of the first exe, e.g. 5.0.9141.1002. 7-Zip writes version.txt as UTF-16LE. */
+async function toolVersion(files: BunFile[]) {
+	const exe = files
+		.map((file) => file.name!)
+		.filter((path) => path.endsWith('.exe'))
+		.sort()[0]!;
 	const info = new TextDecoder('utf-16le').decode(
-		await $`7z e -so ${join(dir, 'CMTrace.exe')} .rsrc/version.txt`.arrayBuffer(),
+		await $`7z e -so ${exe} .rsrc/version.txt`.arrayBuffer(),
 	);
 	return Anthelion.match(info, /FILEVERSION\s+(\d+),(\d+),(\d+),(\d+)/).groups.join('.');
 }
@@ -92,7 +96,7 @@ function configMgrTool(packageIdentifier: string, fileName: string, globs: strin
 
 			// MSIs carry their own version, so they're stored under the release and payload link ID
 			const msi = fileName.endsWith('.msi');
-			const version = msi ? `${name}-${payload.split('=').at(-1)}` : await toolsVersion(dir);
+			const version = msi ? `${name}-${payload.split('=').at(-1)}` : await toolVersion(files);
 			const published = await findPublished(
 				packageIdentifier,
 				msi
