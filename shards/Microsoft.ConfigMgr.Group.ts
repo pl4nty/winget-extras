@@ -2,7 +2,8 @@ import { mkdtemp } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
 
-import { $ } from 'bun';
+import { updateVersionState } from 'anthelion/helpers';
+import { $, type BunFile } from 'bun';
 import { zipSync } from 'fflate';
 
 import { mirrorFile } from '@/scripts/shards-lib/mirror';
@@ -25,7 +26,7 @@ async function extract(url: string, ...paths: string[]) {
 let release: Promise<{ name: string; payload: string }> | undefined;
 let tools: Promise<string> | undefined;
 
-/** Latest full release, e.g. 2609. Hotfixes are `Type` 2. */
+/** Newest build of the latest full release, e.g. 2609. Hotfixes are `Type` 2. */
 function latestRelease() {
 	return (release ??= (async () => {
 		const manifest = await Bun.file(
@@ -36,18 +37,42 @@ function latestRelease() {
 			.filter((update) => update.includes('<Type>0</Type>'))
 			.map((update) => ({
 				name: Anthelion.match(update, /<Update>(\d+)<\/Update>/).groups[0]!,
+				released: Anthelion.match(update, /<ReleasedDate>([^<]+)</).groups[0]!,
 				payload: Anthelion.match(update, /ContentUrl="([^"]+)"/).groups[0]!,
 			}))
-			.sort((a, b) => Number(b.name) - Number(a.name))[0]!;
+			.sort((a, b) => Number(b.name) - Number(a.name) || b.released.localeCompare(a.released))[0]!;
 	})());
 }
 
-/** Site build with hotfixes, e.g. 5.0.9141.1002. 7-Zip writes version.txt as UTF-16LE. */
-async function toolsVersion(dir: string) {
+/** Version of the first exe, e.g. 5.0.9141.1002. 7-Zip writes version.txt as UTF-16LE. */
+async function toolVersion(files: BunFile[]) {
+	const exe = files
+		.map((file) => file.name!)
+		.filter((path) => path.endsWith('.exe'))
+		.sort()[0]!;
 	const info = new TextDecoder('utf-16le').decode(
-		await $`7z e -so ${join(dir, 'CMTrace.exe')} .rsrc/version.txt`.arrayBuffer(),
+		await $`7z e -so ${exe} .rsrc/version.txt`.arrayBuffer(),
 	);
 	return Anthelion.match(info, /FILEVERSION\s+(\d+),(\d+),(\d+),(\d+)/).groups.join('.');
+}
+
+/** Version and URL of the installer manifest containing `line`. */
+async function findPublished(packageIdentifier: string, line: string) {
+	const root = join(
+		'manifests',
+		packageIdentifier.charAt(0).toLowerCase(),
+		...packageIdentifier.split('.'),
+	);
+	for await (const path of new Bun.Glob('*/*.installer.yaml').scan(root)) {
+		const manifest = await Bun.file(join(root, path)).text();
+		if (manifest.split('\n').some((text) => text.trim() === line)) {
+			return {
+				version: Anthelion.match(manifest, /PackageVersion: (\S+)/).groups[0]!,
+				url: Anthelion.match(manifest, /InstallerUrl: (\S+)/).groups[0]!,
+			};
+		}
+	}
+	return undefined;
 }
 
 /** Mirrors the file `globs` match as is, or zips them flat when `fileName` is a zip. */
@@ -56,38 +81,59 @@ function configMgrTool(packageIdentifier: string, fileName: string, globs: strin
 		strategy: async () => {
 			const { name, payload } = await latestRelease();
 			const display = { source: 'display' } as const;
-			if (await Anthelion.isStateMatching({ packageIdentifier, state: name })) {
-				return { version: display, data: { name, version: name, files: [] } };
+			// Undefined in dry runs
+			const matches = await Anthelion.isStateMatching({ packageIdentifier, state: payload });
+			if (matches) {
+				return { version: display, data: { payload, version: name, files: [], url: undefined } };
 			}
 
 			const dir = join(await (tools ??= extract(payload, 'SMSSETUP/TOOLS')), 'SMSSETUP', 'TOOLS');
-			// MSIs carry their own version, so they're stored under the release
-			const msi = fileName.endsWith('.msi');
-			const version = msi ? name : await toolsVersion(dir);
 			const files = (
 				await Promise.all(globs.map((glob) => Array.fromAsync(new Bun.Glob(glob).scan(dir))))
 			)
 				.flat()
 				.map((path) => Bun.file(join(dir, path)));
 
-			return { version: msi ? display : version, data: { name, version, files } };
+			// MSIs carry their own version, so they're stored under the release and payload link ID
+			const msi = fileName.endsWith('.msi');
+			const version = msi ? `${name}-${payload.split('=').at(-1)}` : await toolVersion(files);
+			const published = await findPublished(
+				packageIdentifier,
+				msi
+					? `InstallerSha256: ${new Bun.CryptoHasher('sha256')
+							.update(await files[0]!.bytes())
+							.digest('hex')
+							.toUpperCase()}`
+					: `PackageVersion: ${version}`,
+			);
+			// Anthelion only saves state after an update, so a rebuild with the same tools would be
+			// downloaded on every run
+			if (published && matches === false) {
+				await updateVersionState({ packageIdentifier, state: payload });
+			}
+
+			return {
+				version: published?.version ?? (msi ? display : version),
+				data: { payload, version, files, url: published?.url },
+			};
 		},
 		urls: async ({ data }) => [
-			await mirrorFile(packageIdentifier, data.version, fileName, async () =>
-				!fileName.endsWith('.zip')
-					? data.files[0]!
-					: zipSync(
-							Object.fromEntries(
-								await Promise.all(
-									data.files.map(
-										async (file) => [basename(file.name!), await file.bytes()] as const,
+			data.url ??
+				(await mirrorFile(packageIdentifier, data.version, fileName, async () =>
+					!fileName.endsWith('.zip')
+						? data.files[0]!
+						: zipSync(
+								Object.fromEntries(
+									await Promise.all(
+										data.files.map(
+											async (file) => [basename(file.name!), await file.bytes()] as const,
+										),
 									),
 								),
 							),
-						),
-			),
+				)),
 		],
-		state: ({ data }) => data.name,
+		state: ({ data }) => data.payload,
 	});
 }
 
