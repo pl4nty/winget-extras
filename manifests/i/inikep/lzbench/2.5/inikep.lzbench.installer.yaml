@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: inikep.lzbench
+PackageVersion: '2.5'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: lzbench25.exe
+  PortableCommandAlias: lzbench
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/inikep/lzbench/releases/download/v2.5/lzbench25_windows_gcc13.zip
+  InstallerSha256: F3B8266DECDA7574FA2D1F2A57DCECF4AE1D3384208410902C76BB72853A95FB
+ManifestType: installer
+ManifestVersion: 1.28.0
