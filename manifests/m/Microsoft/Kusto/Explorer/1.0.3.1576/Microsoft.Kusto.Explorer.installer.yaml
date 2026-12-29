@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.Kusto.Explorer
+PackageVersion: 1.0.3.1576
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Kusto.Explorer.exe
+ReleaseDate: 2026-12-29
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://winget.tplant.com.au/download/m/Microsoft/Kusto/Explorer/1.0.3.1576/Kusto.Explorer.exe.zip
+  InstallerSha256: 4DAB9FE32467606B24DF97FAF128403C65B57BDDFF4BCA30FE26F99CB3F7284C
+ManifestType: installer
+ManifestVersion: 1.28.0
