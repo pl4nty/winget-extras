@@ -1,39 +1,45 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v0.0.95
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: IM-Magic.PartitionResizer.Free
-PackageVersion: 7.9.6
-ReleaseDate: 2026-10-31
+PackageVersion: 9.1.0
+ReleaseDate: 2026-12-28
 Installers:
 - Architecture: x86
   InstallerType: nullsoft
+  Scope: machine
   InstallerUrl: https://download.resize-c.com/resizer-free.exe
-  InstallerSha256: 97C937D2BD5B949557CCECE8722F327193968976EF8C2044087886C5BA0BBB76
+  InstallerSha256: FFA7DBF11A97BDF7271FDCCE56FBB66484561E93E06DFEF3E07314044F7F3F4A
   ProductCode: IM_Magic_PR
   AppsAndFeaturesEntries:
   - ProductCode: IM_Magic_PR
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\IM-Magic\Partition Resizer'
 - Architecture: x86
   InstallerType: zip
   NestedInstallerType: portable
   NestedInstallerFiles:
   - RelativeFilePath: resizer-free-portable\x86\dm.resizer.exe
   InstallerUrl: https://download.resize-c.com/resizer-free-portable.zip
-  InstallerSha256: BF2941A23637C95599E534C87719A9FE768DAAFF083BA425E223CED5AB0BEC21
+  InstallerSha256: 56A19D8E1EBA84EF1390A2745DE45F007829D8C35B265B257A3751D342BFB2AB
   ArchiveBinariesDependOnPath: true
 - Architecture: x64
   InstallerType: nullsoft
+  Scope: machine
   InstallerUrl: https://download.resize-c.com/resizer-free.exe
-  InstallerSha256: 97C937D2BD5B949557CCECE8722F327193968976EF8C2044087886C5BA0BBB76
+  InstallerSha256: FFA7DBF11A97BDF7271FDCCE56FBB66484561E93E06DFEF3E07314044F7F3F4A
   ProductCode: IM_Magic_PR
   AppsAndFeaturesEntries:
   - ProductCode: IM_Magic_PR
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\IM-Magic\Partition Resizer'
 - Architecture: x64
   InstallerType: zip
   NestedInstallerType: portable
   NestedInstallerFiles:
   - RelativeFilePath: resizer-free-portable\x64\dm.resizer.exe
   InstallerUrl: https://download.resize-c.com/resizer-free-portable.zip
-  InstallerSha256: BF2941A23637C95599E534C87719A9FE768DAAFF083BA425E223CED5AB0BEC21
+  InstallerSha256: 56A19D8E1EBA84EF1390A2745DE45F007829D8C35B265B257A3751D342BFB2AB
   ArchiveBinariesDependOnPath: true
 ManifestType: installer
 ManifestVersion: 1.28.0
