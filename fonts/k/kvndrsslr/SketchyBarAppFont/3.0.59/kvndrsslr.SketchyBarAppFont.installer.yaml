@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kvndrsslr.SketchyBarAppFont
+PackageVersion: 3.0.59
+InstallerType: font
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.59/sketchybar-app-font.ttf
+  InstallerSha256: 97809D4E0B06087ED6CA03822A4831F0210DFC47F9CC4E70D3BB20FFA5CEBC23
+ManifestType: installer
+ManifestVersion: 1.28.0
