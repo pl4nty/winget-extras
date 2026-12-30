@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ATK.ATKHUB
+PackageVersion: 3.2.39
+InstallerType: nullsoft
+Scope: machine
+ProductCode: c7cfa51a-8bd9-57ef-a77d-3259ad08b8ca
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: c7cfa51a-8bd9-57ef-a77d-3259ad08b8ca
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ATK HUB'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl-global.atk.io/ATK-hub/atk-hub-3.2.39.exe
+  InstallerSha256: 4D4247ED0A3B414B9A6D7057775AE0AD57DAC5941E26F3F962F88D99B759456D
+ManifestType: installer
+ManifestVersion: 1.28.0
