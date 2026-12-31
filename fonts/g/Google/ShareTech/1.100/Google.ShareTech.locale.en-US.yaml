@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.ShareTech
+PackageVersion: '1.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Carrois Apostrophe
+PackageName: Share Tech
+PackageUrl: https://fonts.google.com/specimen/Share+Tech
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/sharetech/OFL.txt
+Copyright: © 2012 The Share Tech Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/sharetech/OFL.txt
+ShortDescription: Sans serif with squared curves from the Share family.
+Description: Share Tech has a technical appearance with nearly straight sides on rounded letters. Characters use proportional spacing.
+Moniker: share-tech
+Tags:
+- font
+- fonts
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

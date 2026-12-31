@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.MavenPro
+PackageVersion: '2.103'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/ec6798def9ecd1cdec8193127c7b232ea1a80fde/ofl/mavenpro/MavenPro%5Bwght%5D.ttf
+  InstallerSha256: BC994ED80BAAEC6EA61D7CB631F49466A1DEB29D4363138021A96931F9FAAE9A
+ManifestType: installer
+ManifestVersion: 1.28.0

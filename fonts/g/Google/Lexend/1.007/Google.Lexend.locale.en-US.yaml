@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Lexend
+PackageVersion: '1.007'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Bonnie Shaver-Troup, Thomas Jockin, Santiago Orozco, Héctor Gómez, Superunion
+PackageName: Lexend
+PackageUrl: https://fonts.google.com/specimen/Lexend
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/lexend/OFL.txt
+Copyright: © 2018 The Lexend Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/lexend/OFL.txt
+ShortDescription: Variable sans serif designed for reading.
+Description: Lexend uses open letterforms and generous spacing to help readers distinguish neighboring letters. The weight can be adjusted without switching font files.
+Moniker: lexend
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

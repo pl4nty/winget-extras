@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Comfortaa
+PackageVersion: '3.105'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Johan Aakerlund
+PackageName: Comfortaa
+PackageUrl: https://fonts.google.com/specimen/Comfortaa
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/comfortaa/OFL.txt
+Copyright: © 2011 The Comfortaa Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/comfortaa/OFL.txt
+ShortDescription: Rounded geometric typeface for large text.
+Description: Comfortaa uses circular letterforms and soft stroke endings. The variable font allows continuous weight adjustments for titles and signs.
+Moniker: comfortaa
+Tags:
+- display
+- font
+- fonts
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

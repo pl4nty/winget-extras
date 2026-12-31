@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Qwigley
+PackageVersion: '1.010'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Robert Leuschke
+PackageName: Qwigley
+PackageUrl: https://fonts.google.com/specimen/Qwigley
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/qwigley/OFL.txt
+Copyright: © 2011 The Qwigley Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/qwigley/OFL.txt
+ShortDescription: Calligraphic script with long decorative strokes.
+Description: Qwigley pairs narrow, joined lowercase letters with flourished capitals. Thin connecting strokes contrast with the heavier downstrokes.
+Moniker: qwigley
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

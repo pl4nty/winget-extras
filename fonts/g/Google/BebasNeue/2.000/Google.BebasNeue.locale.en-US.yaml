@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.BebasNeue
+PackageVersion: '2.000'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Ryoichi Tsunekawa
+PackageName: Bebas Neue
+PackageUrl: https://fonts.google.com/specimen/Bebas+Neue
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/bebasneue/OFL.txt
+Copyright: © 2010 Dharma Type.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/bebasneue/OFL.txt
+ShortDescription: Condensed display typeface for headlines and packaging.
+Description: Bebas Neue uses tall, narrow capitals with uniform strokes. The compact proportions leave room for longer titles and captions.
+Moniker: bebas-neue
+Tags:
+- display
+- font
+- fonts
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

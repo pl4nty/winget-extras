@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.VT323
+PackageVersion: '2.000'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Peter Hull
+PackageName: VT323
+PackageUrl: https://fonts.google.com/specimen/VT323
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/vt323/OFL.txt
+Copyright: © 2011 The VT323 Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/vt323/OFL.txt
+ShortDescription: Monospaced pixel font modeled on the DEC VT320 terminal.
+Description: VT323 recreates the blocky letter shapes of a text terminal. Each character occupies the same width, keeping rows and columns aligned.
+Moniker: vt323
+Tags:
+- font
+- fonts
+- monospace
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.MPlus.1
+PackageVersion: '1.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Coji Morishita
+PackageName: M PLUS 1
+PackageUrl: https://fonts.google.com/specimen/M+PLUS+1
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/mplus1/OFL.txt
+Copyright: © 2021 The M+ FONTS Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/mplus1/OFL.txt
+ShortDescription: Japanese sans serif with adjustable weight.
+Description: M PLUS 1 combines geometric Latin letters with Japanese kana and kanji. The variable font covers thin strokes through heavy display weights.
+Moniker: m-plus-1
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

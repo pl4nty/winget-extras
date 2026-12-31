@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Sunshiney
+PackageVersion: '1.001'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/15cb31c6e701c9a8b3c58835804bb5e3fd9d3160/apache/sunshiney/Sunshiney-Regular.ttf
+  InstallerSha256: 2F41CBC6263C033C18F1DB7AE6523A89EB50CD5665B0B7635CC3A4C9C9A0FE4D
+ManifestType: installer
+ManifestVersion: 1.28.0

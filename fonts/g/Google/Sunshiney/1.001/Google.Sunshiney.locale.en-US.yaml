@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Sunshiney
+PackageVersion: '1.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Sideshow
+PackageName: Sunshiney
+PackageUrl: https://fonts.google.com/specimen/Sunshiney
+License: Apache-2.0
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/apache/sunshiney/LICENSE.txt
+Copyright: © 2010 Font Diner, Inc DBA Sideshow. All rights reserved.
+ShortDescription: Casual handwritten typeface by Sideshow.
+Description: Sunshiney has irregular strokes and a loose baseline that give short notes and headings the appearance of hand lettering.
+Moniker: sunshiney
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

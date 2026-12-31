@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Abel
+PackageVersion: '1.003'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/3b99d83d2625944fc0b8bd328d793fa819b92381/ofl/abel/Abel-Regular.ttf
+  InstallerSha256: 8809DCAD25318225052F88333E208C5AAD4ADCB7B2C934C135735EC19AA410B4
+ManifestType: installer
+ManifestVersion: 1.28.0

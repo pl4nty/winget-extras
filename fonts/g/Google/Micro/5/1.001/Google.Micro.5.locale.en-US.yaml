@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Micro.5
+PackageVersion: '1.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Sarah Cadigan-Fried
+PackageName: Micro 5
+PackageUrl: https://fonts.google.com/specimen/Micro+5
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/micro5/OFL.txt
+Copyright: © 2023 The Soft Type Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/micro5/OFL.txt
+ShortDescription: Pixel font based on a five-unit grid.
+Description: Micro 5 was designed for plotting letters on knitting charts. The block shapes also work in small digital displays and pixel art.
+Moniker: micro-5
+Tags:
+- display
+- font
+- fonts
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

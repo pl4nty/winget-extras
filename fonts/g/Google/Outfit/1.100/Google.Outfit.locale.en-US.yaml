@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Outfit
+PackageVersion: '1.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Smartsheet Inc, Rodrigo Fuenzalida
+PackageName: Outfit
+PackageUrl: https://fonts.google.com/specimen/Outfit
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/outfit/OFL.txt
+Copyright: © 2021 The Outfit Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/outfit/OFL.txt
+ShortDescription: Geometric sans serif originally designed for the Outfit brand.
+Description: Outfit combines circular forms with simple, straight strokes. A single variable font covers the range from thin to black.
+Moniker: outfit
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

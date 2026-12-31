@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Murecho
+PackageVersion: '1.010'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Neil Summerour
+PackageName: Murecho
+PackageUrl: https://fonts.google.com/specimen/Murecho
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/murecho/OFL.txt
+Copyright: © 2021 The Murecho Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/murecho/OFL.txt
+ShortDescription: Japanese Gothic typeface with low stroke contrast.
+Description: Murecho combines flat stroke endings with broad Japanese letterforms. Its variable weight axis covers both body text and headings.
+Moniker: murecho
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

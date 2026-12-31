@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.BlackHanSans
+PackageVersion: '1.001'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/80a0a8ab22ed6dddb5e05bf6f59c0bc0dc7356ba/ofl/blackhansans/BlackHanSans-Regular.ttf
+  InstallerSha256: 31960809284026681774A8E52DC19EBCAD26CF69B0AD9D560F288296FBB52739
+ManifestType: installer
+ManifestVersion: 1.28.0

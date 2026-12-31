@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.MaShanZheng
+PackageVersion: '2.003'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Ma ShanZheng
+PackageName: Ma Shan Zheng
+PackageUrl: https://fonts.google.com/specimen/Ma+Shan+Zheng
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/mashanzheng/OFL.txt
+Copyright: © 2018 The Ma Shan Zheng Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/mashanzheng/OFL.txt
+ShortDescription: Chinese brush script based on traditional calligraphy.
+Description: Ma Shan Zheng takes inspiration from the lettering used for paired lines of Chinese verse. Its strokes vary in width and taper at the ends.
+Moniker: ma-shan-zheng
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

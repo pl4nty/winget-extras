@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Smythe
+PackageVersion: '1.000'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Vernon Adams
+PackageName: Smythe
+PackageUrl: https://fonts.google.com/specimen/Smythe
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/smythe/OFL.txt
+Copyright: © 2011 Vernon Adams.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/smythe/OFL.txt
+ShortDescription: Display typeface inspired by nineteenth-century lettering.
+Description: Smythe combines tall, narrow letters with decorative serifs drawn from vintage display type. The irregular details are most visible in large titles.
+Moniker: smythe
+Tags:
+- display
+- font
+- fonts
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

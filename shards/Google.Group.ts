@@ -1,0 +1,51 @@
+function googleFont(path: string) {
+	return defineShard({
+		strategy: 'github-commit',
+		github: { owner: 'google', repo: 'fonts', branch: 'main', path },
+		version: { source: 'fontVersion' },
+		urls: [`https://github.com/google/fonts/raw/{github.commit}/${path}`],
+		state: { source: 'value', value: '{github.commit}' },
+	});
+}
+
+export default {
+	'Google.Abel.Font': googleFont('ofl/abel/Abel-Regular.ttf'),
+	'Google.Actor.Font': googleFont('ofl/actor/Actor-Regular.ttf'),
+	'Google.AlexBrush.Font': googleFont('ofl/alexbrush/AlexBrush-Regular.ttf'),
+	'Google.Allura.Font': googleFont('ofl/allura/Allura-Regular.ttf'),
+	'Google.Anton.Font': googleFont('ofl/anton/Anton-Regular.ttf'),
+	'Google.ArchitectsDaughter.Font': googleFont(
+		'ofl/architectsdaughter/ArchitectsDaughter-Regular.ttf',
+	),
+	'Google.BebasNeue.Font': googleFont('ofl/bebasneue/BebasNeue-Regular.ttf'),
+	'Google.BlackHanSans.Font': googleFont('ofl/blackhansans/BlackHanSans-Regular.ttf'),
+	'Google.Comfortaa.Font': googleFont('ofl/comfortaa/Comfortaa%5Bwght%5D.ttf'),
+	'Google.Dosis.Font': googleFont('ofl/dosis/Dosis%5Bwght%5D.ttf'),
+	'Google.HammersmithOne.Font': googleFont('ofl/hammersmithone/HammersmithOne-Regular.ttf'),
+	'Google.JacquesFrancoisShadow.Font': googleFont(
+		'ofl/jacquesfrancoisshadow/JacquesFrancoisShadow-Regular.ttf',
+	),
+	'Google.Lexend.Font': googleFont('ofl/lexend/Lexend%5Bwght%5D.ttf'),
+	'Google.MPlus.1.Code.Font': googleFont('ofl/mplus1code/MPLUS1Code%5Bwght%5D.ttf'),
+	'Google.MPlus.1.Font': googleFont('ofl/mplus1/MPLUS1%5Bwght%5D.ttf'),
+	'Google.MPlus.2.Font': googleFont('ofl/mplus2/MPLUS2%5Bwght%5D.ttf'),
+	'Google.MaShanZheng.Font': googleFont('ofl/mashanzheng/MaShanZheng-Regular.ttf'),
+	'Google.Manrope.Font': googleFont('ofl/manrope/Manrope%5Bwght%5D.ttf'),
+	'Google.MavenPro.Font': googleFont('ofl/mavenpro/MavenPro%5Bwght%5D.ttf'),
+	'Google.Micro.5.Font': googleFont('ofl/micro5/Micro5-Regular.ttf'),
+	'Google.Moderustic.Font': googleFont('ofl/moderustic/Moderustic%5Bwght%5D.ttf'),
+	'Google.Murecho.Font': googleFont('ofl/murecho/Murecho%5Bwght%5D.ttf'),
+	'Google.Oswald.Font': googleFont('ofl/oswald/Oswald%5Bwght%5D.ttf'),
+	'Google.Outfit.Font': googleFont('ofl/outfit/Outfit%5Bwght%5D.ttf'),
+	'Google.OxygenMono.Font': googleFont('ofl/oxygenmono/OxygenMono-Regular.ttf'),
+	'Google.Pacifico.Font': googleFont('ofl/pacifico/Pacifico-Regular.ttf'),
+	'Google.Qwigley.Font': googleFont('ofl/qwigley/Qwigley-Regular.ttf'),
+	'Google.RedditMono.Font': googleFont('ofl/redditmono/RedditMono%5Bwght%5D.ttf'),
+	'Google.Sen.Font': googleFont('ofl/sen/Sen%5Bwght%5D.ttf'),
+	'Google.ShareTech.Font': googleFont('ofl/sharetech/ShareTech-Regular.ttf'),
+	'Google.Smythe.Font': googleFont('ofl/smythe/Smythe-Regular.ttf'),
+	'Google.Sunshiney.Font': googleFont('apache/sunshiney/Sunshiney-Regular.ttf'),
+	'Google.VT323.Font': googleFont('ofl/vt323/VT323-Regular.ttf'),
+	'Google.Vazirmatn.Font': googleFont('ofl/vazirmatn/Vazirmatn%5Bwght%5D.ttf'),
+	'Google.Whisper.Font': googleFont('ofl/whisper/Whisper-Regular.ttf'),
+};

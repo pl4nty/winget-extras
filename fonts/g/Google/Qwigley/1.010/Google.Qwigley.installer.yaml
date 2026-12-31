@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Qwigley
+PackageVersion: '1.010'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/82139bf16dcf542bfa931ec07c8ceb517eb28c70/ofl/qwigley/Qwigley-Regular.ttf
+  InstallerSha256: 6A018D872FA8AD613A71A48383B3F0F987A0E7CD305678CA3A7C87648E6CDBB2
+ManifestType: installer
+ManifestVersion: 1.28.0

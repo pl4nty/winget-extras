@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.ArchitectsDaughter
+PackageVersion: '1.003'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/2a0c94b33e35d8fca983a4e50efdf7de50019ce2/ofl/architectsdaughter/ArchitectsDaughter-Regular.ttf
+  InstallerSha256: 6159718A08898E34BC1CB7354086141A5F9A70B73E54DBEC27EAD0D59A697359
+ManifestType: installer
+ManifestVersion: 1.28.0

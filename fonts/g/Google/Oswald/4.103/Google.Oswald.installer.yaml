@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Oswald
+PackageVersion: '4.103'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/b6f0fe1740573b70ee367fbaba04b7586be85af3/ofl/oswald/Oswald%5Bwght%5D.ttf
+  InstallerSha256: 5B38C246E255A12F5712D640D56BCCED0472466FC68983D2D0410EC0457C2817
+ManifestType: installer
+ManifestVersion: 1.28.0

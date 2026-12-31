@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Sen
+PackageVersion: '2.000'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/1d6b19c74fb8812e08056c80d17f54c8babe9e6e/ofl/sen/Sen%5Bwght%5D.ttf
+  InstallerSha256: 5A2D5777100BE28024B4F28505D678C006BC52E9D9FA78F554A1252B5F254C77
+ManifestType: installer
+ManifestVersion: 1.28.0

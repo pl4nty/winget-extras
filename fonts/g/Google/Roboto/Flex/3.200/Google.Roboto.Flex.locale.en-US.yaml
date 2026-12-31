@@ -13,7 +13,7 @@ PackageUrl: https://fonts.google.com/specimen/Roboto+Flex
 License: OFL-1.1
 LicenseUrl: https://github.com/googlefonts/roboto-flex/blob/HEAD/OFL.txt
 Copyright: © 2017 The Roboto Flex Project Authors.
-CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/robotoflex/METADATA.pb
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/robotoflex/OFL.txt
 ShortDescription: Variable sans serif with 13 axes for adjusting letterforms.
 Description: Roboto Flex lets you adjust weight, width, slant and optical size in a single font. The grade axis changes stroke thickness without reflowing the text, and additional axes control details such as the height of lowercase letters.
 Moniker: roboto-flex
