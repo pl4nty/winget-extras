@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Condensed
+PackageVersion: '3.016'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/roboto-3-classic/issues
+Author: Christian Robertson
+PackageName: Roboto Condensed
+PackageUrl: https://fonts.google.com/specimen/Roboto+Condensed
+License: OFL-1.1
+LicenseUrl: https://github.com/googlefonts/roboto-3-classic/blob/HEAD/OFL.txt
+Copyright: © 2011 The Roboto Project Authors.
+CopyrightUrl: https://github.com/googlefonts/roboto-3-classic/blob/HEAD/OFL.txt
+ShortDescription: Narrow sans serif for headlines and compact interface labels.
+Description: Roboto Condensed fits more text into narrow columns while keeping the height of the letters. Its upright and italic fonts each have a continuous weight range from thin to black.
+Moniker: roboto-condensed
+Tags:
+- condensed
+- font
+- fonts
+- sans-serif
+- variable-font
+ReleaseNotes: |-
+  What's Changed
+  - Add 18 new glyphs by @m4rc1e in #193
+ReleaseNotesUrl: https://github.com/googlefonts/roboto-3-classic/releases/tag/v3.016
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

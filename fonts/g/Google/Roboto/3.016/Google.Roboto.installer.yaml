@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto
+PackageVersion: '3.016'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: web\split\Roboto-Italic[wdth,wght].ttf
+- RelativeFilePath: web\split\Roboto[wdth,wght].ttf
+ReleaseDate: 2026-06-17
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/roboto-3-classic/releases/download/v3.016/Roboto_v3.016.zip
+  InstallerSha256: 1653DBE12F248DA8FB0B9920DB7B9496CD677ED3981154F6F15285C8BD4E334F
+ManifestType: installer
+ManifestVersion: 1.28.0

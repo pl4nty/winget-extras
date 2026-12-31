@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Flex
+PackageVersion: '3.200'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: roboto-flex-fonts\fonts\variable\RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf
+ReleaseDate: 2023-08-11
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/roboto-flex/releases/download/3.200/roboto-flex-fonts.zip
+  InstallerSha256: 6B2B14E11308C7D3E8388B623CF740C46B872E7519198E0CFF8062E52B75239B
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HelenaZhang.DepartureMono
+PackageVersion: '1.500'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: DepartureMono-1.500\DepartureMono-Regular.otf
+ReleaseDate: 2025-05-25
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/rektdeckard/departure-mono/releases/download/v1.500/DepartureMono-1.500.zip
+  InstallerSha256: BF3E48059AEEF4617EC585BDEA81DCC3491C576B3E7A472F52FAF40E09EE5C3A
+ManifestType: installer
+ManifestVersion: 1.28.0

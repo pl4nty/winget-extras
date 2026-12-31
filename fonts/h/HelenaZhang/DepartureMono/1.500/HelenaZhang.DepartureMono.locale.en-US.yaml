@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HelenaZhang.DepartureMono
+PackageVersion: '1.500'
+PackageLocale: en-US
+Publisher: Helena Zhang
+PublisherUrl: https://www.helenazhang.com/
+PublisherSupportUrl: https://github.com/rektdeckard/departure-mono/issues
+Author: Helena Zhang
+PackageName: Departure Mono
+PackageUrl: https://departuremono.com/
+License: OFL-1.1
+LicenseUrl: https://github.com/rektdeckard/departure-mono/blob/HEAD/public/assets/LICENSE
+Copyright: © 2022–2024 Helena Zhang.
+CopyrightUrl: https://github.com/rektdeckard/departure-mono/blob/HEAD/public/assets/LICENSE
+ShortDescription: Monospaced pixel font inspired by early computer interfaces.
+Description: Departure Mono includes small caps, old-style numerals, fractions and box-drawing characters. Its pixel grid aligns to the screen at multiples of 11 pixels.
+Moniker: departure-mono
+Tags:
+- font
+- fonts
+- monospace
+- opentype
+- pixel-font
+- retro
+ReleaseNotes: |-
+  Hello!
+  Thanks for trying Departure Mono (departuremono.com), licensed under the SIL OFL. Send your questions and suggestions to hello@helenazhang.com or DM me on Twitter/X @minor_axis. Donations much appreciated at: buymeacoffee.com/helenazhang. Enjoy!
+  — Helena Zhang (helenazhang.com)
+
+  Font Information
+  Version 1.500 features 1,186 glyphs, including support for:
+  - Basic Latin, Latin-1, Latin Extended-A, and most Latinate languages
+  - Cyrillic
+  - Basic Greek
+  - Small caps
+  - Old-style numerals and fractions
+  - Simple box-drawing characters and selected symbols
+
+  Usage
+  For pixel-perfect results, set the font size to increments of 11px.
+  Experiment with tighter or wider tracking (letter-spacing).
+
+  Changelog
+  - 1,186 glyphs
+  - Added box-drawing characters: ▁ ▂ ▃ ▅ ▆ ▇ ▔ ▏ ▎ ▍ ▌ ▋ ▊ ▉ ▐ ▕ ▖ ▗ ▘ ▙ ▚ ▛ ▜ ▝ ▞ ▟ ■ □ ▪ ▫ ╦ ╖ ╓ ┰ ┒ ┧ ┎ ┟ ╁ ┯ ┑ ┩ ┍ ┡ ╇ ╤ ╕ ╒ ╍ ╏ ╻ ┳ ┓ ┏ ━ ╸ ╾ ┉ ┋ ╺ ┅ ┇ ╹ ┻ ┛ ╿ ┗ ┃ ╋ ┫ ┣ ╅ ┭ ┵ ┽ ┲ ┺ ╊ ╃ ╮ ╭ ╯ ╰ ╳ ╲ ╱ ╌ ╎ ╷ ╴ ╼ ┈ ┊ ╶ ┄ ┆ ╵ ╽ ╆ ┮ ┶ ┾ ┱ ┹ ╉ ╄ ╨ ╜ ╙ ╀ ┸ ┦ ┚ ┞ ┖ ╈ ┷ ┪ ┙ ┢ ┕ ╧ ╛ ╘ ╫ ╢ ╟ ╂ ┨ ┠ ┿ ┥ ┝ ╪ ╡ ╞ 🮂 🮃 🮄 🮅 🮆 🮇 🮈 🮉 🮊 🮋
+  - Added brackets: ❰ ❮ ❱ ❯ ❬ ❭
+
+  Thanks
+  A big thank you to: Tobias Fried, Christine Lee, Daniel Stern, Kim Slawson, Parker McGowan, Alex Krivov, Karl Peterson, Alexander Zaytsev, Vadim Pleshkov, and Maxim Iorsh for their general feedback and testing across languages
+ReleaseNotesUrl: https://github.com/rektdeckard/departure-mono/releases/tag/v1.500
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
