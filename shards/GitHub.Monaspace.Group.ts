@@ -10,5 +10,7 @@ function monaspace(file: string) {
 
 export default {
 	'GitHub.Monaspace.Font': monaspace('static'),
+	'GitHub.Monaspace.Frozen.Font': monaspace('frozen'),
 	'GitHub.Monaspace.NerdFont.Font': monaspace('nerdfonts'),
+	'GitHub.Monaspace.Variable.Font': monaspace('variable'),
 };
