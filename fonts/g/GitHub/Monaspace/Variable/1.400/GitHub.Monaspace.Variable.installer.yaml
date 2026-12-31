@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Monaspace.Variable
+PackageVersion: '1.400'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Variable Fonts\Monaspace Argon\Monaspace Argon Var.ttf
+- RelativeFilePath: Variable Fonts\Monaspace Krypton\Monaspace Krypton Var.ttf
+- RelativeFilePath: Variable Fonts\Monaspace Neon\Monaspace Neon Var.ttf
+- RelativeFilePath: Variable Fonts\Monaspace Radon\Monaspace Radon Var.ttf
+- RelativeFilePath: Variable Fonts\Monaspace Xenon\Monaspace Xenon Var.ttf
+ReleaseDate: 2026-03-27
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-variable-v1.400.zip
+  InstallerSha256: B69A7F2A3C455C89DCB6CC23B61BB3FB8BEECBA728CCDEBECCD80577E58DE0C8
+ManifestType: installer
+ManifestVersion: 1.28.0
