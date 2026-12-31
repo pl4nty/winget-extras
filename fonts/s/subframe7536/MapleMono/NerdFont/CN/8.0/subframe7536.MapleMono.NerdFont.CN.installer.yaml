@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: subframe7536.MapleMono.NerdFont.CN
+PackageVersion: '8.0'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: MapleMono-NF-CN-Bold.ttf
+- RelativeFilePath: MapleMono-NF-CN-BoldItalic.ttf
+- RelativeFilePath: MapleMono-NF-CN-ExtraBold.ttf
+- RelativeFilePath: MapleMono-NF-CN-ExtraBoldItalic.ttf
+- RelativeFilePath: MapleMono-NF-CN-ExtraLight.ttf
+- RelativeFilePath: MapleMono-NF-CN-ExtraLightItalic.ttf
+- RelativeFilePath: MapleMono-NF-CN-Italic.ttf
+- RelativeFilePath: MapleMono-NF-CN-Light.ttf
+- RelativeFilePath: MapleMono-NF-CN-LightItalic.ttf
+- RelativeFilePath: MapleMono-NF-CN-Medium.ttf
+- RelativeFilePath: MapleMono-NF-CN-MediumItalic.ttf
+- RelativeFilePath: MapleMono-NF-CN-Regular.ttf
+- RelativeFilePath: MapleMono-NF-CN-SemiBold.ttf
+- RelativeFilePath: MapleMono-NF-CN-SemiBoldItalic.ttf
+- RelativeFilePath: MapleMono-NF-CN-Thin.ttf
+- RelativeFilePath: MapleMono-NF-CN-ThinItalic.ttf
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/subframe7536/Maple-font/releases/download/v8.0/MapleMono-NF-CN-unhinted.zip
+  InstallerSha256: C96E84E50C552AB5E3DB7B44C94F772AA63E636D44B7A07F3E3311FD8396485B
+ManifestType: installer
+ManifestVersion: 1.28.0
