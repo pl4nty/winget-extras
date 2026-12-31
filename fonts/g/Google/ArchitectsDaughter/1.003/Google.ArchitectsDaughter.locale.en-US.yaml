@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.ArchitectsDaughter
+PackageVersion: '1.003'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Kimberly Geswein
+PackageName: Architects Daughter
+PackageUrl: https://fonts.google.com/specimen/Architects+Daughter
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/architectsdaughter/OFL.txt
+Copyright: © 2010 Kimberly Geswein.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/architectsdaughter/OFL.txt
+ShortDescription: Handwritten typeface inspired by architectural lettering.
+Description: Architects Daughter mixes the straight strokes of drafting annotations with the uneven shapes of everyday handwriting.
+Moniker: architects-daughter
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

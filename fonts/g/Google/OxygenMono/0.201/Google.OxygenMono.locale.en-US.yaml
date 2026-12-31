@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.OxygenMono
+PackageVersion: '0.201'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Vernon Adams
+PackageName: Oxygen Mono
+PackageUrl: https://fonts.google.com/specimen/Oxygen+Mono
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/oxygenmono/OFL.txt
+Copyright: © 2012 Vernon Adams.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/oxygenmono/OFL.txt
+ShortDescription: Monospaced companion to the KDE Oxygen typeface.
+Description: Oxygen Mono adapts the shapes of Oxygen to a fixed character width for terminals, code and tabular text.
+Moniker: oxygen-mono
+Tags:
+- font
+- fonts
+- monospace
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

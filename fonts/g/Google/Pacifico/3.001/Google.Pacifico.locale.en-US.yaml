@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Pacifico
+PackageVersion: '3.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Vernon Adams, Jacques Le Bailly, Botjo Nikoltchev, Ani Petrova
+PackageName: Pacifico
+PackageUrl: https://fonts.google.com/specimen/Pacifico
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/pacifico/OFL.txt
+Copyright: © 2018 The Pacifico Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/pacifico/OFL.txt
+ShortDescription: Connected brush script inspired by American surf lettering.
+Description: Pacifico draws on 1950s surf culture. Its rounded strokes, looping capitals and joined lowercase letters form a continuous line of handwriting.
+Moniker: pacifico
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

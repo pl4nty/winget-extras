@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Manrope
+PackageVersion: '4.505'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Mikhail Sharanda
+PackageName: Manrope
+PackageUrl: https://fonts.google.com/specimen/Manrope
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/manrope/OFL.txt
+Copyright: © 2018 The Manrope Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/manrope/OFL.txt
+ShortDescription: Geometric sans serif with variable weight.
+Description: Manrope combines circular forms with straight cuts and open counters. One upright font covers light text through bold headings.
+Moniker: manrope
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

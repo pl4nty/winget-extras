@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.MavenPro
+PackageVersion: '2.103'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Joe Prince
+PackageName: Maven Pro
+PackageUrl: https://fonts.google.com/specimen/Maven+Pro
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/mavenpro/OFL.txt
+Copyright: © 2011 The Maven Pro Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/mavenpro/OFL.txt
+ShortDescription: Sans serif with curved joins and variable weight.
+Description: Maven Pro combines rounded bowls with squared shoulders. Its upright styles share the same proportions across the weight range.
+Moniker: maven-pro
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

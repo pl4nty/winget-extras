@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.BebasNeue
+PackageVersion: '2.000'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/1e42f687f08eac15a39bde41db3d32198d269067/ofl/bebasneue/BebasNeue-Regular.ttf
+  InstallerSha256: 08E4623805102D819F58601E46E345648846075E363B2CEB23313C2D1C83EC73
+ManifestType: installer
+ManifestVersion: 1.28.0

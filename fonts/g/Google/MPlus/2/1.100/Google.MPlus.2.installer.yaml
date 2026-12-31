@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.MPlus.2
+PackageVersion: '1.100'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/e20f9bdde5d8538dcef0c95022d1d3d12acbc453/ofl/mplus2/MPLUS2%5Bwght%5D.ttf
+  InstallerSha256: 2E4F45C2391355FB03195DA4854FFBE85FEA49BFDFF5CC51020238083AF6B75C
+ManifestType: installer
+ManifestVersion: 1.28.0

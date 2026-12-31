@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.JacquesFrancoisShadow
+PackageVersion: '1.003'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/90abd17b4f97671435798b6147b698aa9087612f/ofl/jacquesfrancoisshadow/JacquesFrancoisShadow-Regular.ttf
+  InstallerSha256: 3947827A196A3C12CEB471ED589168A9B57285DB7258EB468A83F4C17945784C
+ManifestType: installer
+ManifestVersion: 1.28.0

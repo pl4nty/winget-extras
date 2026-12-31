@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Vazirmatn
+PackageVersion: '33.003'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/6f9713a50c628d79f60259319d05fa0a239a9a7f/ofl/vazirmatn/Vazirmatn%5Bwght%5D.ttf
+  InstallerSha256: 696249A2C74B39FFDEF55DE4DF2809C5B639D3FF80D618D8160A095D2FD49DCA
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.RedditMono
+PackageVersion: '1.014'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/737d4a7b99765a4c921471722fcba9cd027d2bb9/ofl/redditmono/RedditMono%5Bwght%5D.ttf
+  InstallerSha256: 5B092E066EB178A4450A5CB53469015468EC33E19716A4CBF9257EAF1E5A10C2
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -13,7 +13,7 @@ PackageUrl: https://fonts.google.com/specimen/Roboto+Serif
 License: OFL-1.1
 LicenseUrl: https://github.com/googlefonts/roboto-serif/blob/HEAD/OFL.txt
 Copyright: © 2020 The Roboto Serif Project Authors.
-CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/robotoserif/METADATA.pb
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/robotoserif/OFL.txt
 ShortDescription: Variable serif companion to Roboto for reading and display text.
 Description: Roboto Serif has separate upright and italic fonts with controls for weight, width, optical size and grade. Adjust optical size for captions or headlines and use grade to change the darkness of the text without moving line breaks.
 Moniker: roboto-serif

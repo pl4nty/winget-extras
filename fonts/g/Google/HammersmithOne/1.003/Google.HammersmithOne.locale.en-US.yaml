@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.HammersmithOne
+PackageVersion: '1.003'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Nicole Fally
+PackageName: Hammersmith One
+PackageUrl: https://fonts.google.com/specimen/Hammersmith+One
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/hammersmithone/OFL.txt
+Copyright: © 2011 Sorkin Type Co.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/hammersmithone/OFL.txt
+ShortDescription: Low-contrast sans serif inspired by lettering on the London Underground.
+Description: Hammersmith One has broad strokes and distinctive curves drawn from Edward Johnston’s lettering. The family comes in a single regular weight.
+Moniker: hammersmith-one
+Tags:
+- font
+- fonts
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

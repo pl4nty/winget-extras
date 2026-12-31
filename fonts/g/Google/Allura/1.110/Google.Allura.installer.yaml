@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Allura
+PackageVersion: '1.110'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/df7361c02f95af215f3ffc4b51bd441c147a6fca/ofl/allura/Allura-Regular.ttf
+  InstallerSha256: 9C142B2E515832C0DFC4FF8B8EA18F40314943BF937B72E2B23C4661BAC14CC6
+ManifestType: installer
+ManifestVersion: 1.28.0

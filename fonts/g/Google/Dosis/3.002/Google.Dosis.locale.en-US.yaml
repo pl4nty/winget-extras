@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Dosis
+PackageVersion: '3.002'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Impallari Type
+PackageName: Dosis
+PackageUrl: https://fonts.google.com/specimen/Dosis
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/dosis/OFL.txt
+Copyright: © 2011 The Dosis Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/dosis/OFL.txt
+ShortDescription: Variable sans serif with rounded stroke endings.
+Description: Dosis has narrow proportions and rounded terminals. The weight range extends from fine strokes to heavy display lettering.
+Moniker: dosis
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

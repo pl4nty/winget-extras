@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Anton
+PackageVersion: '2.116'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Vernon Adams
+PackageName: Anton
+PackageUrl: https://fonts.google.com/specimen/Anton
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/anton/OFL.txt
+Copyright: © 2020 The Anton Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/anton/OFL.txt
+ShortDescription: Heavy condensed sans serif for advertising and headlines.
+Description: Anton adapts traditional advertising lettering for screens. Narrow counters and thick upright strokes create compact titles.
+Moniker: anton
+Tags:
+- display
+- font
+- fonts
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

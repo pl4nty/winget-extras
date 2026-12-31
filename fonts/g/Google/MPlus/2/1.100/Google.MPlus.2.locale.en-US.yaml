@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.MPlus.2
+PackageVersion: '1.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Coji Morishita
+PackageName: M PLUS 2
+PackageUrl: https://fonts.google.com/specimen/M+PLUS+2
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/mplus2/OFL.txt
+Copyright: © 2021 The M+ FONTS Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/mplus2/OFL.txt
+ShortDescription: Japanese sans serif with curved stroke endings.
+Description: M PLUS 2 combines Japanese and Latin characters in a variable font. Its rounded strokes distinguish it from the straighter forms of M PLUS 1.
+Moniker: m-plus-2
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

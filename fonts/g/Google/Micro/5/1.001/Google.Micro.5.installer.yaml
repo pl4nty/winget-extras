@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Micro.5
+PackageVersion: '1.001'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/c9403f933c516b837b4ec2a79a714a4952add6f0/ofl/micro5/Micro5-Regular.ttf
+  InstallerSha256: 08A08C0D10129D2ECD869FF2F8914FCBF32487D3CBEE3568B2A2957866DFDAC8
+ManifestType: installer
+ManifestVersion: 1.28.0

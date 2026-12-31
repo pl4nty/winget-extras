@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Anton
+PackageVersion: '2.116'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/e0a8124cf36bb7c32ca68e5d46d6acdbc3df866a/ofl/anton/Anton-Regular.ttf
+  InstallerSha256: A4BA3A92350EBB031DA0CB47630AC49EB265082CA1BC0450442F4A83AB947CAB
+ManifestType: installer
+ManifestVersion: 1.28.0

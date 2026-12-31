@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.ShareTech
+PackageVersion: '1.100'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/b62a9cb704ec5f83dd4f29583cb596212e8eb60e/ofl/sharetech/ShareTech-Regular.ttf
+  InstallerSha256: 2D1DC42631C22CE99285A3A7C1D0CA9E0BAE9E67AA1CA01A501081F27A203DF4
+ManifestType: installer
+ManifestVersion: 1.28.0

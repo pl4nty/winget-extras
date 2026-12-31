@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Moderustic
+PackageVersion: '2.120'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/af49d1bcc3dd85fcdbb14cd1b36c73a82bbcc7eb/ofl/moderustic/Moderustic%5Bwght%5D.ttf
+  InstallerSha256: BA465AE65B26BBC2EEDE93F05D983912999C0916EF1160449DA773FA3BEB7467
+ManifestType: installer
+ManifestVersion: 1.28.0

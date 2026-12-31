@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.AlexBrush
+PackageVersion: '1.111'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Robert Leuschke
+PackageName: Alex Brush
+PackageUrl: https://fonts.google.com/specimen/Alex+Brush
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/alexbrush/OFL.txt
+Copyright: © 2011 The Alex Brush Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/alexbrush/OFL.txt
+ShortDescription: Connected brush script with short ascenders and descenders.
+Description: Alex Brush combines sloping lowercase letters with large, sweeping capitals. Short strokes above and below the line keep adjacent lines of text close together.
+Moniker: alex-brush
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

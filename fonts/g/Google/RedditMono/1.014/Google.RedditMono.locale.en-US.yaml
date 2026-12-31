@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.RedditMono
+PackageVersion: '1.014'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Stephen Hutchings, OrangeRed
+PackageName: Reddit Mono
+PackageUrl: https://fonts.google.com/specimen/Reddit+Mono
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/redditmono/OFL.txt
+Copyright: © 2020-2023 Reddit, Inc.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/redditmono/OFL.txt
+ShortDescription: Monospaced member of the Reddit type family.
+Description: Reddit Mono adapts the humanist shapes of Reddit Sans to equal character widths. It supports aligned text and code at a range of weights.
+Moniker: reddit-mono
+Tags:
+- font
+- fonts
+- monospace
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

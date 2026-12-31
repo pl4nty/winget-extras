@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Actor
+PackageVersion: '1.001'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/90abd17b4f97671435798b6147b698aa9087612f/ofl/actor/Actor-Regular.ttf
+  InstallerSha256: A7CF62975A5ECAA8A3BE2E2913FFB4A335831315478B93BEC722AD982308EA38
+ManifestType: installer
+ManifestVersion: 1.28.0
