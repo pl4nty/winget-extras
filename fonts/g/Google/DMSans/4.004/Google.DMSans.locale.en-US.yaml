@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.DMSans
+PackageVersion: '4.004'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/dm-fonts/issues
+Author: Colophon Foundry
+PackageName: DM Sans
+PackageUrl: https://fonts.google.com/specimen/DM+Sans
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/dmsans/OFL.txt
+Copyright: © 2014 The DM Sans Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/dmsans/OFL.txt
+ShortDescription: Low-contrast geometric sans serif for small text.
+Description: DM Sans combines broad circular shapes with open counters. The family includes upright and italic styles for interface text and longer passages.
+Moniker: dm-sans
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

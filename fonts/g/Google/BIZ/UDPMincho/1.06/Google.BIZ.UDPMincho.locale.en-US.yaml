@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.BIZ.UDPMincho
+PackageVersion: '1.06'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/morisawa-biz-ud-mincho/issues
+Author: Type Bank Co., Morisawa Inc.
+PackageName: BIZ UDPMincho
+PackageUrl: https://fonts.google.com/specimen/BIZ+UDPMincho
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/bizudpmincho/OFL.txt
+Copyright: © 2022 The BIZ UDMincho Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/bizudpmincho/OFL.txt
+ShortDescription: Japanese Mincho typeface with proportional Latin characters.
+Description: BIZ UDPMincho combines contrasting strokes and triangular serifs with forms intended to distinguish similar characters. Latin letters vary in width within Japanese text.
+Moniker: biz-udpmincho
+Tags:
+- font
+- fonts
+- serif
+ReleaseNotes: |-
+  Addition of a new weight (Bold) of UD Mincho and UD PMincho.
+  Build system requirements also updated and all fonts rebuilt.
+ReleaseNotesUrl: https://github.com/googlefonts/morisawa-biz-ud-mincho/releases/tag/v1.06
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

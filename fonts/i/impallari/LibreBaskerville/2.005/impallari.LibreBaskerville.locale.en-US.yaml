@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: impallari.LibreBaskerville
+PackageVersion: '2.005'
+PackageLocale: en-US
+Publisher: Impallari Type
+PublisherUrl: https://github.com/impallari
+PublisherSupportUrl: https://github.com/impallari/Libre-Baskerville/issues
+Author: Impallari Type
+PackageName: Libre Baskerville
+PackageUrl: https://fonts.google.com/specimen/Libre+Baskerville
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/librebaskerville/OFL.txt
+Copyright: © 2012 The Libre Baskerville Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/librebaskerville/OFL.txt
+ShortDescription: Serif adapted from Baskerville for reading on screens.
+Description: Libre Baskerville has a taller x-height, wider counters and less contrast than its historical model. These changes keep the finer strokes visible at body text sizes.
+Moniker: libre-baskerville
+Tags:
+- font
+- fonts
+- opentype
+- serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

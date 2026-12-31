@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.PlayfairDisplay
+PackageVersion: '1.203'
+PackageLocale: en-US
+Publisher: Claus Eggers Sørensen
+PublisherUrl: https://www.playfairdisplay.com/
+PublisherSupportUrl: https://github.com/aaronbell/Playfair-Display/issues
+Author: Claus Eggers Sørensen
+PackageName: Playfair Display
+PackageUrl: https://fonts.google.com/specimen/Playfair+Display
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/playfairdisplay/OFL.txt
+Copyright: © 2017 The Playfair Display Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/playfairdisplay/OFL.txt
+ShortDescription: High-contrast serif for headlines and titles.
+Description: Playfair Display draws on eighteenth-century transitional type. The contrast between fine hairlines and heavy vertical strokes is most visible at large sizes.
+Moniker: playfair-display
+Tags:
+- font
+- fonts
+- opentype
+- serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

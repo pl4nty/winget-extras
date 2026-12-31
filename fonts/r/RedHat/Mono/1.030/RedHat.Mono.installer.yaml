@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RedHat.Mono
+PackageVersion: '1.030'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-Bold.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-BoldItalic.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-Italic.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-Light.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-LightItalic.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-Medium.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-MediumItalic.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-Regular.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-SemiBold.otf
+- RelativeFilePath: RedHatFont-e567ccaf5f4d64f943af9cae4b0d26031403de3c\fonts\Mono\RedHatMono\otf\RedHatMono-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/RedHatFont/archive/e567ccaf5f4d64f943af9cae4b0d26031403de3c.zip
+  InstallerSha256: 409BCB3D3C8BE01B422F1CE9F73C17D6610B02385765942B58FC7B87A337B3B5
+ManifestType: installer
+ManifestVersion: 1.28.0

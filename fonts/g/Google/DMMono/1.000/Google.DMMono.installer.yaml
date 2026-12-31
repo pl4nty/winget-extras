@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.DMMono
+PackageVersion: '1.000'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: dm-mono-57fadabfb200a77de2812540026c249dc3013077\exports\DMMono-Italic.ttf
+- RelativeFilePath: dm-mono-57fadabfb200a77de2812540026c249dc3013077\exports\DMMono-Light.ttf
+- RelativeFilePath: dm-mono-57fadabfb200a77de2812540026c249dc3013077\exports\DMMono-LightItalic.ttf
+- RelativeFilePath: dm-mono-57fadabfb200a77de2812540026c249dc3013077\exports\DMMono-Medium.ttf
+- RelativeFilePath: dm-mono-57fadabfb200a77de2812540026c249dc3013077\exports\DMMono-MediumItalic.ttf
+- RelativeFilePath: dm-mono-57fadabfb200a77de2812540026c249dc3013077\exports\DMMono-Regular.ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/dm-mono/archive/57fadabfb200a77de2812540026c249dc3013077.zip
+  InstallerSha256: C44CD6A3CFACDDB28818525B1E7D322CB494EAF1E87B7D9BE4AE595035A823EC
+ManifestType: installer
+ManifestVersion: 1.28.0

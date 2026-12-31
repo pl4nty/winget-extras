@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.B612.Mono
+PackageVersion: '1.008'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: b612-8c3b6cc513deffd88fdac04af7508482201be988\fonts\ttf\B612Mono-Bold.ttf
+- RelativeFilePath: b612-8c3b6cc513deffd88fdac04af7508482201be988\fonts\ttf\B612Mono-BoldItalic.ttf
+- RelativeFilePath: b612-8c3b6cc513deffd88fdac04af7508482201be988\fonts\ttf\B612Mono-Italic.ttf
+- RelativeFilePath: b612-8c3b6cc513deffd88fdac04af7508482201be988\fonts\ttf\B612Mono-Regular.ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/b612/archive/8c3b6cc513deffd88fdac04af7508482201be988.zip
+  InstallerSha256: B5E059B6089534E32F446115F699B27D1F3AC903B5BEBCD0724EE92D1EAC9107
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.GreatVibes
+PackageVersion: '1.103'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: great-vibes-v1.103\fonts\ttf\GreatVibes-Regular.ttf
+ReleaseDate: 2024-03-28
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/great-vibes/releases/download/v1.103/great-vibes-v1.103.zip
+  InstallerSha256: 33659D8DF4664E0D4A147741B28695D83BD48BE048100CDBCC2B2139F6A96E82
+ManifestType: installer
+ManifestVersion: 1.28.0

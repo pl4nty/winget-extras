@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Nunito
+PackageVersion: '3.602'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: nunito-93a90a30df72f180aba6b34fdffed7067c9bba11\fonts\variable\Nunito-Italic[wght].ttf
+- RelativeFilePath: nunito-93a90a30df72f180aba6b34fdffed7067c9bba11\fonts\variable\Nunito[wght].ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/nunito/archive/93a90a30df72f180aba6b34fdffed7067c9bba11.zip
+  InstallerSha256: D0B27C635E610EFE540B83E91190C28EA1BBA33483CE15AE3AE55CEEFEE4FADF
+ManifestType: installer
+ManifestVersion: 1.28.0

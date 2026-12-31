@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.BIZ.UDMincho
+PackageVersion: '1.06'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: morisawa-biz-ud-mincho-fonts\fonts\ttf\BIZUDMincho-Bold.ttf
+- RelativeFilePath: morisawa-biz-ud-mincho-fonts\fonts\ttf\BIZUDMincho-Regular.ttf
+ReleaseDate: 2022-12-07
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/morisawa-biz-ud-mincho/releases/download/v1.06/morisawa-biz-ud-mincho-fonts.zip
+  InstallerSha256: 7C93630A3B9DEB583C782C930DF2E3F478FFB9963F467B6D804187AF2E853149
+ManifestType: installer
+ManifestVersion: 1.28.0

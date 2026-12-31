@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.BIZ.UDPGothic
+PackageVersion: '1.051'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/morisawa-biz-ud-gothic/issues
+Author: Type Bank Co., Morisawa Inc.
+PackageName: BIZ UDPGothic
+PackageUrl: https://fonts.google.com/specimen/BIZ+UDPGothic
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/bizudpgothic/OFL.txt
+Copyright: © 2022 The BIZ UDGothic Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/bizudpgothic/OFL.txt
+ShortDescription: Japanese Gothic typeface with proportional Latin characters.
+Description: BIZ UDPGothic uses distinct shapes for similar characters in school and business documents. Proportional spacing allows narrow Latin letters to take up less room.
+Moniker: biz-udpgothic
+Tags:
+- font
+- fonts
+- sans-serif
+ReleaseNotes: Production ready fonts
+ReleaseNotesUrl: https://github.com/googlefonts/morisawa-biz-ud-gothic/releases/tag/v1.051
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

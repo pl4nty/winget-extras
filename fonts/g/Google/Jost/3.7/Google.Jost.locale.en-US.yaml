@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Jost
+PackageVersion: '3.7'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Owen Earl
+PackageName: Jost
+PackageUrl: https://fonts.google.com/specimen/Jost
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/jost/OFL.txt
+Copyright: © 2020 The Jost Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/jost/OFL.txt
+ShortDescription: Geometric sans serif inspired by German type of the 1920s.
+Description: Jost combines nearly circular bowls with sharp corners and tall capitals. The family ranges from fine hairline strokes to heavy display styles.
+Moniker: jost
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

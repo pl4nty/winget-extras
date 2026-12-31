@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RedHat.Overpass.Mono
+PackageVersion: 3.0.5
+PackageLocale: en-US
+Publisher: Red Hat, Inc.
+PublisherUrl: https://www.redhat.com/
+PublisherSupportUrl: https://github.com/RedHatOfficial/Overpass/issues
+Author: Delve Withrington, Dave Bailey, Thomas Jockin
+PackageName: Overpass Mono
+PackageUrl: https://fonts.google.com/specimen/Overpass+Mono
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/overpassmono/OFL.txt
+Copyright: © 2021 The Overpass Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/overpassmono/OFL.txt
+ShortDescription: Monospaced companion to the highway sign typeface Overpass.
+Description: Overpass Mono adapts the open counters and angled terminals of Overpass to a fixed-width grid. It keeps code, numbers and terminal output aligned.
+Moniker: overpass-mono
+Tags:
+- font
+- fonts
+- monospace
+- opentype
+ReleaseNotes: A minor release to also include the updated webfonts for Overpass built by @teleyinex with the rest of v3.0.4
+ReleaseNotesUrl: https://github.com/RedHatOfficial/Overpass/releases/tag/v3.0.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

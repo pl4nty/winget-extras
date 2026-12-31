@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Cabin
+PackageVersion: '3.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Impallari Type, Rodrigo Fuenzalida
+PackageName: Cabin
+PackageUrl: https://fonts.google.com/specimen/Cabin
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/cabin/OFL.txt
+Copyright: © 2018 The Cabin Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/cabin/OFL.txt
+ShortDescription: Humanist sans serif inspired by British lettering.
+Description: Cabin combines the proportions of Edward Johnston’s and Eric Gill’s lettering with rounded curves and tapered strokes. Its weights come with matching italics.
+Moniker: cabin
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

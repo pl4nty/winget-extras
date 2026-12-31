@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Lora
+PackageVersion: '3.021'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-Bold.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-BoldItalic.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-Italic.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-Medium.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-MediumItalic.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-Regular.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-SemiBold.otf
+- RelativeFilePath: Lora-Cyrillic-990d096770ec849579270d3031e1b84ea32e1272\fonts\otf\Lora-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Lora-Cyrillic/archive/990d096770ec849579270d3031e1b84ea32e1272.zip
+  InstallerSha256: 12AB2DA60480F69CF37ABC9E9DF5006C4F9E3545AD2AE16FA1637AE32D7F78BC
+ManifestType: installer
+ManifestVersion: 1.28.0

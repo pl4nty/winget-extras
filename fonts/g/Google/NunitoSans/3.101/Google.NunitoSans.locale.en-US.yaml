@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.NunitoSans
+PackageVersion: '3.101'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/NunitoSans/issues
+Author: Vernon Adams, Jacques Le Bailly, Manvel Shmavonyan, Alexei Vanyashin
+PackageName: Nunito Sans
+PackageUrl: https://fonts.google.com/specimen/Nunito+Sans
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/nunitosans/OFL.txt
+Copyright: © 2016 The Nunito Sans Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/nunitosans/OFL.txt
+ShortDescription: Variable sans serif with straight stroke endings.
+Description: Nunito Sans keeps the proportions of Nunito and gives the strokes flat ends. Separate upright and italic fonts provide adjustable weight and width.
+Moniker: nunito-sans
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

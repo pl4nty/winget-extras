@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SorkinType.Merriweather.Sans
+PackageVersion: '2.001'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-Bold.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-BoldItalic.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-ExtraBold.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-ExtraBoldItalic.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-Italic.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-Light.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-LightItalic.otf
+- RelativeFilePath: Merriweather-Sans-df645349406c0d06562040d3a5268d60dc34ec56\fonts\otf\MerriweatherSans-Regular.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/SorkinType/Merriweather-Sans/archive/df645349406c0d06562040d3a5268d60dc34ec56.zip
+  InstallerSha256: C0F6D1C5CC1378F2CFE9D369FA78929C94096EA092B12CC09B550D493795C9A5
+ManifestType: installer
+ManifestVersion: 1.28.0

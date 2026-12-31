@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Merriweather
+PackageVersion: '2.100'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Merriweather4-bbf7afee61e14d7dd0fb20fa54f6c03e9a10d3fe\fonts\variable\Merriweather-Italic[opsz,wdth,wght].ttf
+- RelativeFilePath: Merriweather4-bbf7afee61e14d7dd0fb20fa54f6c03e9a10d3fe\fonts\variable\Merriweather[opsz,wdth,wght].ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Merriweather4/archive/bbf7afee61e14d7dd0fb20fa54f6c03e9a10d3fe.zip
+  InstallerSha256: BB5430CA32A35608076D687C38EB12C3A3FE1AE3C8628F8CE11D523C4AE92778
+ManifestType: installer
+ManifestVersion: 1.28.0

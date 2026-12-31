@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Figtree
+PackageVersion: '2.001'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-Black.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-BlackItalic.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-Bold.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-BoldItalic.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-ExtraBold.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-ExtraBoldItalic.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-Italic.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-Light.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-LightItalic.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-Medium.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-MediumItalic.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-Regular.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-SemiBold.otf
+- RelativeFilePath: figtree-48ad76bba9fa1d25241f5ef53382bf8143055ff5\fonts\otf\Figtree-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/figtree/archive/48ad76bba9fa1d25241f5ef53382bf8143055ff5.zip
+  InstallerSha256: 39B0C4C9663FC0E70CFBC2DB63CAF8A9963FF1A6E6BC4575BCEF3CBEDDB9474E
+ManifestType: installer
+ManifestVersion: 1.28.0

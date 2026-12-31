@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.JosefinSans
+PackageVersion: '2.000'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/josefinsans/issues
+Author: Santiago Orozco
+PackageName: Josefin Sans
+PackageUrl: https://fonts.google.com/specimen/Josefin+Sans
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/josefinsans/OFL.txt
+Copyright: © 2010 The Josefin Sans Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/josefinsans/OFL.txt
+ShortDescription: Geometric sans serif inspired by early twentieth-century display type.
+Description: Josefin Sans has a low x-height and tall ascenders. Its slender letters and angled forms are designed for use at larger sizes.
+Moniker: josefin-sans
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

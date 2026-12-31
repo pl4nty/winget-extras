@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Bitter
+PackageVersion: '3.021'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: BitterPro-3238d7ae2cb0b564b81225d68b3c893a40b1d3ce\fonts\variable\Bitter-Italic[wght].ttf
+- RelativeFilePath: BitterPro-3238d7ae2cb0b564b81225d68b3c893a40b1d3ce\fonts\variable\Bitter[wght].ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/BitterPro/archive/3238d7ae2cb0b564b81225d68b3c893a40b1d3ce.zip
+  InstallerSha256: 8454831D06E505E91EC99A668BD4E5DD39DE7A7A3E3A753C3E2D0069AC173C24
+ManifestType: installer
+ManifestVersion: 1.28.0

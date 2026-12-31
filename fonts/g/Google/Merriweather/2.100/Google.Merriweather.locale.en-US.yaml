@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Merriweather
+PackageVersion: '2.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Sorkin Type
+PackageName: Merriweather
+PackageUrl: https://fonts.google.com/specimen/Merriweather
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/merriweather/OFL.txt
+Copyright: © 2020 The Merriweather Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/merriweather/OFL.txt
+ShortDescription: Variable serif designed for reading on screens.
+Description: Merriweather has tall lowercase letters, sturdy serifs and open shapes. Its upright and italic fonts let you adjust weight, width and optical size.
+Moniker: merriweather
+Tags:
+- font
+- fonts
+- serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

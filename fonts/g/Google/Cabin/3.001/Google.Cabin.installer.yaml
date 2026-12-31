@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Cabin
+PackageVersion: '3.001'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-Bold.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-BoldItalic.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-Italic.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-Medium.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-MediumItalic.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-Regular.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-SemiBold.otf
+- RelativeFilePath: Cabin-29e4fd717ea0e4ddfe9d66a8020136bf1542bc23\fonts\OTF\Cabin-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Cabin/archive/29e4fd717ea0e4ddfe9d66a8020136bf1542bc23.zip
+  InstallerSha256: 98DCDB860537AA84ABA3EBCEF58FCA946A764F55D2AA68863E318F3200E016CC
+ManifestType: installer
+ManifestVersion: 1.28.0

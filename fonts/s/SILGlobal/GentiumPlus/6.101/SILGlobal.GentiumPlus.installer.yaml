@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SILGlobal.GentiumPlus
+PackageVersion: '6.101'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: GentiumPlus-6.101\GentiumPlus-Bold.ttf
+- RelativeFilePath: GentiumPlus-6.101\GentiumPlus-BoldItalic.ttf
+- RelativeFilePath: GentiumPlus-6.101\GentiumPlus-Italic.ttf
+- RelativeFilePath: GentiumPlus-6.101\GentiumPlus-Regular.ttf
+ReleaseDate: 2022-02-09
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/silnrsi/font-gentium/releases/download/v6.101/GentiumPlus-6.101.zip
+  InstallerSha256: 5244209B44A5111736379686119CD54042DCE18E308A351C366999AC563CA6BB
+ManifestType: installer
+ManifestVersion: 1.28.0

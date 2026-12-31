@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.BIZ.UDMincho
+PackageVersion: '1.06'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/morisawa-biz-ud-mincho/issues
+Author: Type Bank Co., Morisawa Inc.
+PackageName: BIZ UDMincho
+PackageUrl: https://fonts.google.com/specimen/BIZ+UDMincho
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/bizudmincho/OFL.txt
+Copyright: © 2022 The BIZ UDMincho Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/bizudmincho/OFL.txt
+ShortDescription: Japanese Mincho typeface for school and business documents.
+Description: BIZ UDMincho combines distinct character shapes with the contrasting strokes of traditional Mincho lettering. Fixed-width Latin characters fit a regular Japanese text grid.
+Moniker: biz-udmincho
+Tags:
+- font
+- fonts
+- serif
+ReleaseNotes: |-
+  Addition of a new weight (Bold) of UD Mincho and UD PMincho.
+  Build system requirements also updated and all fonts rebuilt.
+ReleaseNotesUrl: https://github.com/googlefonts/morisawa-biz-ud-mincho/releases/tag/v1.06
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Caladea
+PackageVersion: '1.001'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: caladea-bea9e4996451fb18e0bdb5cbd177c8a263c0343d\fonts\otf\Caladea-Bold.otf
+- RelativeFilePath: caladea-bea9e4996451fb18e0bdb5cbd177c8a263c0343d\fonts\otf\Caladea-BoldItalic.otf
+- RelativeFilePath: caladea-bea9e4996451fb18e0bdb5cbd177c8a263c0343d\fonts\otf\Caladea-Italic.otf
+- RelativeFilePath: caladea-bea9e4996451fb18e0bdb5cbd177c8a263c0343d\fonts\otf\Caladea-Regular.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/caladea/archive/bea9e4996451fb18e0bdb5cbd177c8a263c0343d.zip
+  InstallerSha256: AA31075CA16569350B07AF8AAF51040FF192C1664F2BC73E2E5E149F63833925
+ManifestType: installer
+ManifestVersion: 1.28.0

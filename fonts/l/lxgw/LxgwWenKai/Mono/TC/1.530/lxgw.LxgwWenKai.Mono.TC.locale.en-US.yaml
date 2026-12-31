@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lxgw.LxgwWenKai.Mono.TC
+PackageVersion: '1.530'
+PackageLocale: en-US
+Publisher: LXGW
+PublisherUrl: https://github.com/lxgw
+PublisherSupportUrl: https://github.com/lxgw/LxgwWenKaiTC/issues
+Author: LXGW
+PackageName: LXGW WenKai Mono TC
+PackageUrl: https://fonts.google.com/specimen/LXGW+WenKai+Mono+TC
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/lxgwwenkaimonotc/OFL.txt
+Copyright: © 2024 The LXGW WenKai Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/lxgwwenkaimonotc/OFL.txt
+ShortDescription: Monospaced traditional Chinese typeface inspired by regular script.
+Description: LXGW WenKai Mono TC combines the brush-like forms of WenKai with fixed character widths. Its traditional Chinese glyphs follow Taiwanese conventions.
+Moniker: lxgw-wenkai-mono-tc
+Tags:
+- font
+- fonts
+- monospace
+ReleaseNotes: |-
+  - 統一調整以下漢字：㑩㕮㛅㧎㧑㩙㳇㴔䋲䢀䢁䢂䥺䥽专东习买仌仪伡伣伤伪佴傤僿儾军冻凘创劐匦卖卤厍发启呃呋呓呖咡哕哚哧啭啰喼嘧噘噻囔囫围囵圇场坜坠垛堇堑塆头妫媵嫠嬏嬚实屰岘岵岽崭库废心忏恽惭懑懒戗战戹扬报拣拨挕挥掷揙揽搅摊撵擀攤攮敩斩旸晕晖暂暵曌杨枥枧栋栮桌梿棸椝椠榄榉槼殇殸毂氟汤沉沥沩泺泼洱浑浼涟渐渑湢溧滗滚漦灢灭炀炼烫煏煞熯燫爱犛獭玎玚现珲琏畀畅疡瘝皲盯瞒砀砗砚砯硇稳窥窸笃笫笾箅箩篮籜糌緗练绳缃缆罗翘翚翪翸肠胨臁舆苃茇茳茺荡荤荥荪莲萝葦蓝蓦蘀虾蚁蚬蝇螨蟎蠊衅衈衔补衮袯裈裢裤观规视觊觋觞訚譧诨贬贱赂赃赅赈赌赎赔赚赵趖踦踯蹒车轧轨轩轪轫转轭轮软轰轱轲轳轴轵轶轷轸轹轺轻轼载轾轿辀辁辂较辄辅辆辇辈辉辊辋辌辍辎辏辐辑辒输辔辕辖辗辘辙辚进违连选逊逛邓邗郓酦鈀鉺錾鏹鐮鑔鑤钒钖钤铒铴链锹锼镰闪闲闻阵陈陴隐靰韋韱飏饢饧馕駪驴驵驺驽驾骁骂骄骆骇骈骋骏骑骒骖骗骘骚骛骜骝骞骠骡骢髒鬶鬷鬹鮈鰳鲢鳓鳦鴯鵃鵪鸧鸫鸸鹌鹰齉齐龄𠃓𠊟𠺝𡁶𢽾𣱝𥇢𦈃𧝝𨐈𩽼𪠳𪨶𪮶𫂈𫈟𫉁𫏐𫐄𫐐𫐑𫐓𫐖𫐘𫟦𫠣𫵷𬍡𬒗𬟽𬨂𬨎𬳶𬳽𬴂𮝴𮝵𮝷𮝸𮝹𮝺𰅊𰛒𰹰𰹲𰹷𰹹𱇣𱺰
+  - 單獨調整漢字：䴗最漫穝綧繓聑閉鸷
+  - 新增漢字：䃥𠮩𠹌𠹳𡵌𢵮𤒹𤟠𨨛𪻕𫋷𫓼𫛪𫠞𫪩𫱖𫽥𬩶𬭄𬭓𭎜𰽱𱈜𱉗𱕸𱷥𱺧𲁤𲆦𲆰𲆱𲇊𲇙𲈊𲋄
+  - 對「豜U+8C5C」新增 U+8C63「豣」碼位映射。
+    -「鿃U+9FC3」和「䀹U+FAD4」共用同一字形。
+  - 根據 Unicode 18.0 新增字元，對「⊞U+229E」新增 U+1F7FC「🟼」碼位映射。
+  - 新增 Unicode 18.0 引入的字元：₏₝₞₟⃂⃃⃄。
+    > 等寬版本「⃂」的設計參考：Hassan Hameed
+  - 新增 Unicode 18.0 引入的 CJK 漢字筆劃區字元的變體序列（UVS）。
+  - 新增寒武紀符號「ꞒU+A792」及其小寫「ꞓU+A793」。
+  - 新增骰子和麻將符號：⚀⚁⚂⚃⚄⚅🀀🀁🀂🀃🀄🀅🀆🀇🀈🀉🀊🀋🀌🀍🀎🀏🀐🀑🀒🀓🀔🀕🀖🀗🀘🀙🀚🀛🀜🀝🀞🀟🀠🀡🀢🀣🀤🀥🀦🀧🀨🀩🀪🀫。
+    > 部分麻將符號借用以下字體輪廓：I.Mahjong（mplus 授權許可，公共領域等效）；蘭花圖示來源：BoldPath in Freeicon.com（個人商用均免費且無須署名）。
+  - 新增字元組合：Ŋ̄ŋ̄Ŋ́ŋ́Ŋ̌ŋ̌Ŋ̀ŋ̀。
+  - 新增 fwid 特性，用於將以下字元切換為全寬：§°±·×÷‘’“”′″€∏∑√
+  - 調整 LXGW logo（󿿽U+FFFFD）的位置和寬度。
+ReleaseNotesUrl: https://github.com/lxgw/LxgwWenKaiTC/releases/tag/v1.530
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

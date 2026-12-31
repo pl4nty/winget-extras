@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.FragmentMono
+PackageVersion: '1.021'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Wei Huang, URW Design Studio
+PackageName: Fragment Mono
+PackageUrl: https://fonts.google.com/specimen/Fragment+Mono
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/fragmentmono/OFL.txt
+Copyright: © 2022 The Fragment-Mono Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/fragmentmono/OFL.txt
+ShortDescription: Monospaced coding typeface based on Helvetica.
+Description: Fragment Mono adapts the proportions of a Swiss sans serif to a fixed grid. The upright and italic styles keep code aligned across lines.
+Moniker: fragment-mono
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

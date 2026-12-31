@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RedHat.Mono
+PackageVersion: '1.030'
+PackageLocale: en-US
+Publisher: Red Hat, Inc.
+PublisherUrl: https://www.redhat.com/
+PublisherSupportUrl: https://github.com/googlefonts/RedHatFont/issues
+Author: MCKL
+PackageName: Red Hat Mono
+PackageUrl: https://fonts.google.com/specimen/Red+Hat+Mono
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/redhatmono/OFL.txt
+Copyright: © 2024 The Red Hat Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/redhatmono/OFL.txt
+ShortDescription: Monospaced member of the Red Hat type family.
+Description: Red Hat Mono uses the same geometric shapes as Red Hat Text and Display, with a fixed character width for terminals and source code.
+Moniker: red-hat-mono
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

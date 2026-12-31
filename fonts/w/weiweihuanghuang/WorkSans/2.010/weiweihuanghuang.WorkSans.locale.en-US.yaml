@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: weiweihuanghuang.WorkSans
+PackageVersion: '2.010'
+PackageLocale: en-US
+Publisher: Wei Huang
+PublisherUrl: https://weiweihuanghuang.github.io/
+PublisherSupportUrl: https://github.com/weiweihuanghuang/Work-Sans/issues
+Author: Wei Huang
+PackageName: Work Sans
+PackageUrl: https://fonts.google.com/specimen/Work+Sans
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/worksans/OFL.txt
+Copyright: © 2019 The Work Sans Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/worksans/OFL.txt
+ShortDescription: Variable sans serif based on early grotesque typefaces.
+Description: Work Sans has open forms and widely spaced letters for reading on screens. The middle weights suit paragraphs, while the lighter and heavier cuts are intended for display.
+Moniker: work-sans
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ReleaseNotesUrl: https://github.com/weiweihuanghuang/Work-Sans/releases/tag/v2.010
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

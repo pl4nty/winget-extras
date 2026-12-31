@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JulietaUla.Montserrat
+PackageVersion: '7.222'
+PackageLocale: en-US
+Publisher: Julieta Ulanovsky
+PublisherUrl: https://www.zkysky.com.ar/
+PublisherSupportUrl: https://github.com/JulietaUla/Montserrat/issues
+Author: Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly
+PackageName: Montserrat
+PackageUrl: https://fonts.google.com/specimen/Montserrat
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/montserrat/OFL.txt
+Copyright: © 2024 The Montserrat.Git Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/montserrat/OFL.txt
+ShortDescription: Geometric sans serif inspired by the signs of Buenos Aires.
+Description: Julieta Ulanovsky drew Montserrat from posters and shop lettering in the neighborhood of the same name. It has wide capitals and a large x-height, with separate upright and italic styles.
+Moniker: montserrat
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ReleaseNotesUrl: https://github.com/JulietaUla/Montserrat/releases/tag/v7.222
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

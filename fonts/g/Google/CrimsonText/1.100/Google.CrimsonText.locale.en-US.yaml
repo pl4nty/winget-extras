@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.CrimsonText
+PackageVersion: '1.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Sebastian Kosch
+PackageName: Crimson Text
+PackageUrl: https://fonts.google.com/specimen/Crimson+Text
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/crimsontext/OFL.txt
+Copyright: © 2010 The Crimson Text Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/crimsontext/OFL.txt
+ShortDescription: Old-style serif designed for books.
+Description: Crimson Text draws on traditional book typefaces. Regular, semibold and bold weights with matching italics support body text, headings and emphasis.
+Moniker: crimson-text
+Tags:
+- font
+- fonts
+- opentype
+- serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

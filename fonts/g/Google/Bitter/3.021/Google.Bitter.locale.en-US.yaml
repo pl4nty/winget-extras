@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Bitter
+PackageVersion: '3.021'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Sol Matas
+PackageName: Bitter
+PackageUrl: https://fonts.google.com/specimen/Bitter
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/bitter/OFL.txt
+Copyright: © 2011 The Bitter Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/bitter/OFL.txt
+ShortDescription: Variable slab serif for reading on screens.
+Description: Bitter uses thick serifs and low stroke contrast to keep text clear at small sizes. Its upright and italic fonts have adjustable weights.
+Moniker: bitter
+Tags:
+- font
+- fonts
+- serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

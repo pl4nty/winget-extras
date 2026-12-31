@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Archivo
+PackageVersion: '2.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Omnibus-Type
+PackageName: Archivo
+PackageUrl: https://fonts.google.com/specimen/Archivo
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/archivo/OFL.txt
+Copyright: © 2020 The Archivo Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/archivo/OFL.txt
+ShortDescription: Grotesque sans serif originally designed for headlines.
+Description: Archivo draws on late nineteenth-century American type. Its compact shapes and sturdy strokes work in print headlines and digital text.
+Moniker: archivo
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

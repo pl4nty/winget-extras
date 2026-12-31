@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Cousine
+PackageVersion: '1.241'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/cousine/issues
+Author: Steve Matteson
+PackageName: Cousine
+PackageUrl: https://fonts.google.com/specimen/Cousine
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/cousine/OFL.txt
+Copyright: © 2026 The Cousine Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/cousine/OFL.txt
+ShortDescription: Monospaced font with the same character widths as Courier New.
+Description: Cousine can replace Courier New in fixed-width documents while preserving column alignment and line breaks. It includes regular, bold, italic and bold italic styles.
+Moniker: cousine
+Tags:
+- font
+- fonts
+- monospace
+- opentype
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

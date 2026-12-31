@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: impallari.LibreBaskerville
+PackageVersion: '2.005'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-Bold.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-BoldItalic.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-Italic.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-Medium.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-MediumItalic.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-Regular.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-SemiBold.otf
+- RelativeFilePath: Libre-Baskerville-d20160cfa0ac4c532327f85b3ca4054acf92ed38\fonts\otf\LibreBaskerville-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/impallari/Libre-Baskerville/archive/d20160cfa0ac4c532327f85b3ca4054acf92ed38.zip
+  InstallerSha256: 0AE6352DF0832C3248509B2919FE9597A991FC33EBA7B9665401424C82997DDB
+ManifestType: installer
+ManifestVersion: 1.28.0

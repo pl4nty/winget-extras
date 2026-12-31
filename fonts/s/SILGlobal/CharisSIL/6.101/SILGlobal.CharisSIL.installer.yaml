@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SILGlobal.CharisSIL
+PackageVersion: '6.101'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: CharisSIL-6.101\CharisSIL-Bold.ttf
+- RelativeFilePath: CharisSIL-6.101\CharisSIL-BoldItalic.ttf
+- RelativeFilePath: CharisSIL-6.101\CharisSIL-Italic.ttf
+- RelativeFilePath: CharisSIL-6.101\CharisSIL-Regular.ttf
+ReleaseDate: 2022-02-09
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/silnrsi/font-charis/releases/download/v6.101/CharisSIL-6.101.zip
+  InstallerSha256: 2DE585F4517636D18039F1DC082258DFB89262D7A7FEEA2526FB21C0CC69131F
+ManifestType: installer
+ManifestVersion: 1.28.0

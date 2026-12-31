@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RasmusAndersson.Inter.Tight
+PackageVersion: 20220701-1
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: InterTight.var.ttf
+ReleaseDate: 2022-07-01
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/rsms/inter-gf-tight/releases/download/20220701-1/InterTight-20220701-131311.zip
+  InstallerSha256: 62AE39EBD5A39F662A253DED302EDCA8009B35D5BC1EE681DDAEA9950C73C633
+ManifestType: installer
+ManifestVersion: 1.28.0

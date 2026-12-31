@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Archivo
+PackageVersion: '2.001'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Black.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-BlackItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Bold.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-BoldItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-ExtraBold.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-ExtraBoldItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-ExtraLight.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-ExtraLightItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Italic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Light.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-LightItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Medium.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-MediumItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Regular.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-SemiBold.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-SemiBoldItalic.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-Thin.otf
+- RelativeFilePath: Archivo-b5d63988ce19d044d3e10362de730af00526b672\fonts\otf\Archivo-ThinItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Archivo/archive/b5d63988ce19d044d3e10362de730af00526b672.zip
+  InstallerSha256: A6207CD14A5B61EADDC40B752363F57B6159379D743DD3E02ED772F1C7B9B14F
+ManifestType: installer
+ManifestVersion: 1.28.0

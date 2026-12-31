@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.BIZ.UDPGothic
+PackageVersion: '1.051'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: morisawa-biz-ud-gothic-fonts\fonts\ttf\BIZUDPGothic-Bold.ttf
+- RelativeFilePath: morisawa-biz-ud-gothic-fonts\fonts\ttf\BIZUDPGothic-Regular.ttf
+ReleaseDate: 2023-09-06
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/morisawa-biz-ud-gothic/releases/download/v1.051/morisawa-biz-ud-gothic-fonts.zip
+  InstallerSha256: 0B639F526609AFFE753D5C18D36A65DD68134FBE9B530B4D055A54F51158B0A7
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.ComicNeue
+PackageVersion: '2.003'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Craig Rozynski, Hrant Papazian
+PackageName: Comic Neue
+PackageUrl: https://fonts.google.com/specimen/Comic+Neue
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/comicneue/OFL.txt
+Copyright: © 2014 The Comic Neue Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/comicneue/OFL.txt
+ShortDescription: Informal sans serif for comic lettering.
+Description: Comic Neue redraws the uneven shapes of hand lettering with more consistent curves and spacing. The family includes light, regular and bold weights with italics.
+Moniker: comic-neue
+Tags:
+- font
+- fonts
+- handwriting
+- opentype
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

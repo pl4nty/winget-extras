@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: weiweihuanghuang.WorkSans
+PackageVersion: '2.010'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Work-Sans-2.010\fonts\variable\WorkSans-Italic[wght].ttf
+- RelativeFilePath: Work-Sans-2.010\fonts\variable\WorkSans[wght].ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/weiweihuanghuang/Work-Sans/archive/refs/tags/v2.010.zip
+  InstallerSha256: 44E05FFB17D97205EC85FEB82EDCB2F6F99EF0874074096CEC0D64F1B5AF1973
+ManifestType: installer
+ManifestVersion: 1.28.0

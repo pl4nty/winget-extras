@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VernonAdams.Oxygen
+PackageVersion: Release 0.2.3 webfont
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: oxygenFont-d08e2b4a00de1b491f8d4c74435908eaecfed005\Oxygen-GoogleWebFont\Oxygen-Bold.ttf
+- RelativeFilePath: oxygenFont-d08e2b4a00de1b491f8d4c74435908eaecfed005\Oxygen-GoogleWebFont\Oxygen-Light.ttf
+- RelativeFilePath: oxygenFont-d08e2b4a00de1b491f8d4c74435908eaecfed005\Oxygen-GoogleWebFont\Oxygen-Regular.ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/vernnobile/oxygenFont/archive/d08e2b4a00de1b491f8d4c74435908eaecfed005.zip
+  InstallerSha256: 5175152ED1C5234F36A55E0508585937F1328A11A2F80C04591E54376691469F
+ManifestType: installer
+ManifestVersion: 1.28.0

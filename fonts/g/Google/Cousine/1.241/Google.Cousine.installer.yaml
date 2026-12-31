@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Cousine
+PackageVersion: '1.241'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: cousine-0c999beec9ab736acbf2cc15b1c87857c1a76352\fonts\otf\Cousine-Bold.otf
+- RelativeFilePath: cousine-0c999beec9ab736acbf2cc15b1c87857c1a76352\fonts\otf\Cousine-BoldItalic.otf
+- RelativeFilePath: cousine-0c999beec9ab736acbf2cc15b1c87857c1a76352\fonts\otf\Cousine-Italic.otf
+- RelativeFilePath: cousine-0c999beec9ab736acbf2cc15b1c87857c1a76352\fonts\otf\Cousine-Regular.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/cousine/archive/0c999beec9ab736acbf2cc15b1c87857c1a76352.zip
+  InstallerSha256: 3481D101B18D1FB1A063B1EFE0414BAD88EF663A5F85636EC702F34CE76608A8
+ManifestType: installer
+ManifestVersion: 1.28.0

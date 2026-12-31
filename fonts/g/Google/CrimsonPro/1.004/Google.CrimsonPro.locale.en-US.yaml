@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.CrimsonPro
+PackageVersion: '1.004'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Jacques Le Bailly
+PackageName: Crimson Pro
+PackageUrl: https://fonts.google.com/specimen/Crimson+Pro
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/crimsonpro/OFL.txt
+Copyright: © 2018 The Crimson Pro Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/crimsonpro/OFL.txt
+ShortDescription: Old-style serif designed for long passages of text.
+Description: Crimson Pro revisits the shapes of Crimson Text with more open counters and a wider range of weights. Each weight includes an italic for emphasis.
+Moniker: crimson-pro
+Tags:
+- font
+- fonts
+- opentype
+- serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

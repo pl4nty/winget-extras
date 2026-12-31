@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Karla
+PackageVersion: '2.004'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-Bold.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-BoldItalic.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-ExtraBold.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-ExtraBoldItalic.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-ExtraLight.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-ExtraLightItalic.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-Italic.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-Light.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-LightItalic.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-Medium.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-MediumItalic.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-Regular.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-SemiBold.otf
+- RelativeFilePath: karla-60de962ce721db1f1a67a37c1e3586dbfd53a0df\fonts\otf\Karla-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/karla/archive/60de962ce721db1f1a67a37c1e3586dbfd53a0df.zip
+  InstallerSha256: 1AEE87E679DF14F6FD59603D180C3A1AC85474EFAC9619D211A4747E1ECF214F
+ManifestType: installer
+ManifestVersion: 1.28.0

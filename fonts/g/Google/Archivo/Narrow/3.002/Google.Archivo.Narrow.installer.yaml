@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Archivo.Narrow
+PackageVersion: '3.002'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-Bold.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-BoldItalic.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-Italic.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-Medium.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-MediumItalic.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-Regular.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-SemiBold.otf
+- RelativeFilePath: ArchivoNarrow-9793ec77b6682a26bc7a6ed523ca65cc3cb90aec\fonts\otf\ArchivoNarrow-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/ArchivoNarrow/archive/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec.zip
+  InstallerSha256: A39FC0BF63AAC849F8FF26C6297552892BDAFF03CE532073BEBE114430534DFB
+ManifestType: installer
+ManifestVersion: 1.28.0

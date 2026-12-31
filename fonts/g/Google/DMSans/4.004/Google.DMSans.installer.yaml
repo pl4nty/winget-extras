@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.DMSans
+PackageVersion: '4.004'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Black.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-BlackItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Bold.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-BoldItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-ExtraBold.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-ExtraBoldItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-ExtraLight.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-ExtraLightItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Italic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Light.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-LightItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Medium.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-MediumItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Regular.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-SemiBold.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-SemiBoldItalic.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-Thin.otf
+- RelativeFilePath: dm-fonts-4412393b7d2de9fe7a92064c2dce9b5af5d7fd26\Sans\fonts\otf\DMSans-ThinItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/dm-fonts/archive/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26.zip
+  InstallerSha256: 849E7BA9828F183488842B6049B061ACFA062EB8919913E39C484AF04A5BADB4
+ManifestType: installer
+ManifestVersion: 1.28.0

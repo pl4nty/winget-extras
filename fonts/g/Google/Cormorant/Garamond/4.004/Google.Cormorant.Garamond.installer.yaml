@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Cormorant.Garamond
+PackageVersion: '4.004'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-Bold.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-BoldItalic.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-Italic.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-Light.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-LightItalic.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-Medium.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-MediumItalic.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-Regular.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-SemiBold.otf
+- RelativeFilePath: Cormorant-016784836d2ad47bc4c62b7f504a0a5875d85aeb\fonts\otf\CormorantGaramond-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Cormorant/archive/016784836d2ad47bc4c62b7f504a0a5875d85aeb.zip
+  InstallerSha256: A1E07A6A9A18DB388C57F2D2A2D823DF20A915C95C844464381235B23AF1985E
+ManifestType: installer
+ManifestVersion: 1.28.0

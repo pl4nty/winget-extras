@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Jost
+PackageVersion: '3.7'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-100-Hairline.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-100-HairlineItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-200-Thin.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-200-ThinItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-300-Light.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-300-LightItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-400-Book.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-400-BookItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-500-Medium.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-500-MediumItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-600-Semi.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-600-SemiItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-700-Bold.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-700-BoldItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-800-Hevy.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-800-HevyItalic.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-900-Black.otf
+- RelativeFilePath: Jost-814c58001f052904102a631b9cff92b4e522fb15\fonts\otf\Jost-900-BlackItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Jost/archive/814c58001f052904102a631b9cff92b4e522fb15.zip
+  InstallerSha256: 40D111D4734C20CE8A8550F58BB5BF148FA2479817102CE6471596861F2689EB
+ManifestType: installer
+ManifestVersion: 1.28.0

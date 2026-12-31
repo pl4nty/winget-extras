@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RedHat.Overpass.Mono
+PackageVersion: 3.0.5
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Overpass-3.0.5\desktop-fonts\overpass-mono\overpass-mono-bold.otf
+- RelativeFilePath: Overpass-3.0.5\desktop-fonts\overpass-mono\overpass-mono-light.otf
+- RelativeFilePath: Overpass-3.0.5\desktop-fonts\overpass-mono\overpass-mono-regular.otf
+- RelativeFilePath: Overpass-3.0.5\desktop-fonts\overpass-mono\overpass-mono-semibold.otf
+ReleaseDate: 2021-12-07
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/RedHatOfficial/Overpass/releases/download/v3.0.5/overpass-3.0.5.zip
+  InstallerSha256: 87D738D647546F95996F8A2AD9E2D4B19F93718E7A1695A3831D2D900D132562
+ManifestType: installer
+ManifestVersion: 1.28.0

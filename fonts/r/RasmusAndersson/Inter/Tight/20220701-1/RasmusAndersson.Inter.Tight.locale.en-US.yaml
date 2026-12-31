@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RasmusAndersson.Inter.Tight
+PackageVersion: 20220701-1
+PackageLocale: en-US
+Publisher: Rasmus Andersson
+PublisherUrl: https://rsms.me/
+PublisherSupportUrl: https://github.com/rsms/inter-gf-tight/issues
+Author: Rasmus Andersson
+PackageName: Inter Tight
+PackageUrl: https://fonts.google.com/specimen/Inter+Tight
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/intertight/OFL.txt
+Copyright: © 2022 The Inter Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/intertight/OFL.txt
+ShortDescription: A tightly spaced version of Inter for display text.
+Description: Inter Tight reduces the space between letters for large headings and titles. Its variable font lets you adjust the weight without switching files.
+Moniker: inter-tight
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ReleaseNotesUrl: https://github.com/rsms/inter-gf-tight/releases/tag/20220701-1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

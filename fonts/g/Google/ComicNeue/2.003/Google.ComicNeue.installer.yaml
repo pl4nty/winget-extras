@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.ComicNeue
+PackageVersion: '2.003'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: comicneue-eae92b268de14950e75a6005547824065566e11f\Fonts\OTF\ComicNeue\ComicNeue-Bold.otf
+- RelativeFilePath: comicneue-eae92b268de14950e75a6005547824065566e11f\Fonts\OTF\ComicNeue\ComicNeue-BoldItalic.otf
+- RelativeFilePath: comicneue-eae92b268de14950e75a6005547824065566e11f\Fonts\OTF\ComicNeue\ComicNeue-Italic.otf
+- RelativeFilePath: comicneue-eae92b268de14950e75a6005547824065566e11f\Fonts\OTF\ComicNeue\ComicNeue-Light.otf
+- RelativeFilePath: comicneue-eae92b268de14950e75a6005547824065566e11f\Fonts\OTF\ComicNeue\ComicNeue-LightItalic.otf
+- RelativeFilePath: comicneue-eae92b268de14950e75a6005547824065566e11f\Fonts\OTF\ComicNeue\ComicNeue-Regular.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/comicneue/archive/eae92b268de14950e75a6005547824065566e11f.zip
+  InstallerSha256: AD8528844CFDCE115D0EDC690DE58622A7339A17E4F1528ADA2C98C16198C416
+ManifestType: installer
+ManifestVersion: 1.28.0

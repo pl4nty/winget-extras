@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: VernonAdams.Oxygen
+PackageVersion: Release 0.2.3 webfont
+PackageLocale: en-US
+Publisher: Vernon Adams
+PublisherUrl: https://github.com/vernnobile
+PublisherSupportUrl: https://github.com/vernnobile/oxygenFont/issues
+Author: Vernon Adams
+PackageName: Oxygen
+PackageUrl: https://fonts.google.com/specimen/Oxygen
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/oxygen/OFL.txt
+Copyright: © 2012 Vernon Adams.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/oxygen/OFL.txt
+ShortDescription: Sans serif originally designed for the KDE desktop.
+Description: Oxygen uses open shapes and even spacing for menus, dialog boxes and labels. The family includes light, regular and bold styles.
+Moniker: oxygen
+Tags:
+- font
+- fonts
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

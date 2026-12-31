@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JulietaUla.Montserrat
+PackageVersion: '7.222'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Black.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-BlackItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Bold.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-BoldItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-ExtraBold.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-ExtraBoldItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-ExtraLight.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-ExtraLightItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Italic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Light.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-LightItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Medium.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-MediumItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Regular.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-SemiBold.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-SemiBoldItalic.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-Thin.otf
+- RelativeFilePath: Montserrat-7.222\fonts\otf\Montserrat-ThinItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/JulietaUla/Montserrat/archive/refs/tags/v7.222.zip
+  InstallerSha256: FB9405D28652AA5F01F7BE34AEDE6211F54CDA6E3F75614A39F451F281A35B6C
+ManifestType: installer
+ManifestVersion: 1.28.0

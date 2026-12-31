@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.PlayfairDisplay
+PackageVersion: '1.203'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-Black.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-BlackItalic.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-Bold.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-BoldItalic.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-ExtraBold.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-ExtraBoldItalic.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-Italic.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-Medium.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-MediumItalic.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-Regular.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-SemiBold.otf
+- RelativeFilePath: Playfair-Display-e9c6c4f96e929d6b39cf13d8349816c4424e4254\fonts\otf\PlayfairDisplay-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/aaronbell/Playfair-Display/archive/e9c6c4f96e929d6b39cf13d8349816c4424e4254.zip
+  InstallerSha256: 9C9EBA3D01B8E64EDE3F7F2923E4712A6F45A3F9C11595C81125DDD4DF1CEE8A
+ManifestType: installer
+ManifestVersion: 1.28.0

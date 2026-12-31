@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.CrimsonText
+PackageVersion: '1.100'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Crimson-554fca224a99bcb9058d0638854e428b42789c92\fonts\otf\CrimsonText-Bold.otf
+- RelativeFilePath: Crimson-554fca224a99bcb9058d0638854e428b42789c92\fonts\otf\CrimsonText-BoldItalic.otf
+- RelativeFilePath: Crimson-554fca224a99bcb9058d0638854e428b42789c92\fonts\otf\CrimsonText-Italic.otf
+- RelativeFilePath: Crimson-554fca224a99bcb9058d0638854e428b42789c92\fonts\otf\CrimsonText-Regular.otf
+- RelativeFilePath: Crimson-554fca224a99bcb9058d0638854e428b42789c92\fonts\otf\CrimsonText-SemiBold.otf
+- RelativeFilePath: Crimson-554fca224a99bcb9058d0638854e428b42789c92\fonts\otf\CrimsonText-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Crimson/archive/554fca224a99bcb9058d0638854e428b42789c92.zip
+  InstallerSha256: 2A663C2DAAD7D1BAD86473B51B97DB4ADC064D96188B7D8F2193F1099C196272
+ManifestType: installer
+ManifestVersion: 1.28.0

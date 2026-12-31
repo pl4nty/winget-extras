@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Nunito
+PackageVersion: '3.602'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/nunito/issues
+Author: Vernon Adams, Cyreal, Jacques Le Bailly
+PackageName: Nunito
+PackageUrl: https://fonts.google.com/specimen/Nunito
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/nunito/OFL.txt
+Copyright: © 2014 The Nunito Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/nunito/OFL.txt
+ShortDescription: Rounded sans serif with variable weight.
+Description: Nunito has soft stroke endings and balanced proportions. Separate upright and italic fonts share a continuous range of weights.
+Moniker: nunito
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

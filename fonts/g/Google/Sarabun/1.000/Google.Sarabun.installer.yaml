@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Sarabun
+PackageVersion: '1.000'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-Bold.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-BoldItalic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-ExtraBold.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-ExtraBoldItalic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-ExtraLight.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-ExtraLightItalic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-Italic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-Light.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-LightItalic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-Medium.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-MediumItalic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-Regular.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-SemiBold.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-SemiBoldItalic.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-Thin.ttf
+- RelativeFilePath: Sarabun-c4603d868e87653790ff519f1223b54fb85573da\fonts\Sarabun-ThinItalic.ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Sarabun/archive/c4603d868e87653790ff519f1223b54fb85573da.zip
+  InstallerSha256: 84D2AA2D875D066747E02F7ED639E72FC1E902063BCD1670F7097933B6EFDF46
+ManifestType: installer
+ManifestVersion: 1.28.0

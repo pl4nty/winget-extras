@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Lora
+PackageVersion: '3.021'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Cyreal
+PackageName: Lora
+PackageUrl: https://fonts.google.com/specimen/Lora
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/lora/OFL.txt
+Copyright: © 2011 The Lora Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/lora/OFL.txt
+ShortDescription: Contemporary serif with calligraphic strokes.
+Description: Lora pairs brush-like curves with pronounced serifs. Its upright and italic styles are intended for paragraphs in print and on screen.
+Moniker: lora
+Tags:
+- font
+- fonts
+- opentype
+- serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

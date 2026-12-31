@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.AzeretMono
+PackageVersion: '1.002'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Displaay, Martin Vácha
+PackageName: Azeret Mono
+PackageUrl: https://fonts.google.com/specimen/Azeret+Mono
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/azeretmono/OFL.txt
+Copyright: © 2021 The Azeret Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/azeretmono/OFL.txt
+ShortDescription: Monospaced typeface inspired by early computer interfaces.
+Description: Azeret Mono combines nearly uniform strokes with squared curves. All characters have the same width, keeping terminal and tabular text aligned.
+Moniker: azeret-mono
+Tags:
+- font
+- fonts
+- monospace
+- opentype
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

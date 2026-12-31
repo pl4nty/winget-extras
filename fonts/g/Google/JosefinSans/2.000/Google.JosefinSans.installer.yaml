@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.JosefinSans
+PackageVersion: '2.000'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-Bold.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-BoldItalic.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-Light.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-LightItalic.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-Regular.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-SemiBold.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-Thin.otf
+- RelativeFilePath: josefinsans-132fdfd997a62411375d15e20ef81285923750c6\fonts\otf\JosefinSans-ThinItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/josefinsans/archive/132fdfd997a62411375d15e20ef81285923750c6.zip
+  InstallerSha256: D39622C7F1F458A8DB724ECC3B57375354055E793FF62237717A29D14DEB2D27
+ManifestType: installer
+ManifestVersion: 1.28.0

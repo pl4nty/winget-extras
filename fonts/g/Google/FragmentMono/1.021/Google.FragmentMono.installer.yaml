@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.FragmentMono
+PackageVersion: '1.021'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: fragment-mono-498da27ba83f1e21a5d0c4973ef651a44874dfb1\fonts\otf\FragmentMono-Italic.otf
+- RelativeFilePath: fragment-mono-498da27ba83f1e21a5d0c4973ef651a44874dfb1\fonts\otf\FragmentMono-Regular.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/fragment-mono/archive/498da27ba83f1e21a5d0c4973ef651a44874dfb1.zip
+  InstallerSha256: 1301332327732E5064317ACA553DF6EDEC719F5A1F3E8E662A47763F1AE3BFF9
+ManifestType: installer
+ManifestVersion: 1.28.0

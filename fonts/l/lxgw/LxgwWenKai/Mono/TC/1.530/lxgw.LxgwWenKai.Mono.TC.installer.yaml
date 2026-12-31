@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: lxgw.LxgwWenKai.Mono.TC
+PackageVersion: '1.530'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: lxgw-wenkai-tc-v1.530\LXGWWenKaiMonoTC-Light.ttf
+- RelativeFilePath: lxgw-wenkai-tc-v1.530\LXGWWenKaiMonoTC-Medium.ttf
+- RelativeFilePath: lxgw-wenkai-tc-v1.530\LXGWWenKaiMonoTC-Regular.ttf
+ReleaseDate: 2026-10-17
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/lxgw/LxgwWenKaiTC/releases/download/v1.530/lxgw-wenkai-tc-v1.530.zip
+  InstallerSha256: 2B030463C9212D6E31CB19A733537A4688D421D253A7727A1C6EBD19A6E2146A
+ManifestType: installer
+ManifestVersion: 1.28.0

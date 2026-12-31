@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SorkinType.Merriweather.Sans
+PackageVersion: '2.001'
+PackageLocale: en-US
+Publisher: Sorkin Type
+PublisherUrl: https://sorkintype.com/
+PublisherSupportUrl: https://github.com/SorkinType/Merriweather-Sans/issues
+Author: Sorkin Type
+PackageName: Merriweather Sans
+PackageUrl: https://fonts.google.com/specimen/Merriweather+Sans
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/merriweathersans/OFL.txt
+Copyright: © 2019 The Merriweather Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/merriweathersans/OFL.txt
+ShortDescription: Semi-condensed sans serif for reading on screens.
+Description: Merriweather Sans shares the tall lowercase letters and open forms of its serif companion. Low stroke contrast keeps small text clear.
+Moniker: merriweather-sans
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

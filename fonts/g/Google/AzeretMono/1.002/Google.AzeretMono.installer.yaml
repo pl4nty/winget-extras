@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.AzeretMono
+PackageVersion: '1.002'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Black.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-BlackItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Bold.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-BoldItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-ExtraBold.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-ExtraBoldItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-ExtraLight.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-ExtraLightItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Italic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Light.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-LightItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Medium.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-MediumItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Regular.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-SemiBold.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-SemiBoldItalic.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-Thin.otf
+- RelativeFilePath: Azeret-25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0\fonts\otf\AzeretMono-ThinItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Azeret/archive/25f0d1c7e87aeac8e2f0ddb6571dfe2ebbbc1ac0.zip
+  InstallerSha256: D4260F71D2DB41DDFB60C8F858C4C258AA914C7A1E5B4C22884AFCCD3AA461A8
+ManifestType: installer
+ManifestVersion: 1.28.0

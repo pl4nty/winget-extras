@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Archivo.Narrow
+PackageVersion: '3.002'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Omnibus-Type
+PackageName: Archivo Narrow
+PackageUrl: https://fonts.google.com/specimen/Archivo+Narrow
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/archivonarrow/OFL.txt
+Copyright: © 2019 The Archivo Narrow Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/archivonarrow/OFL.txt
+ShortDescription: Narrow sans serif for print and digital layouts.
+Description: Archivo Narrow fits more letters into a line while retaining the proportions of the Archivo family. Its upright and italic styles suit headlines and compact columns.
+Moniker: archivo-narrow
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

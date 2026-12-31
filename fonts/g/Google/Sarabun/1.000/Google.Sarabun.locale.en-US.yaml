@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Sarabun
+PackageVersion: '1.000'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Suppakit Chalermlarp
+PackageName: Sarabun
+PackageUrl: https://fonts.google.com/specimen/Sarabun
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/sarabun/OFL.txt
+Copyright: © 2018 The Sarabun Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/sarabun/OFL.txt
+ShortDescription: Thai and Latin typeface for documents.
+Description: Sarabun pairs looped Thai letters with Latin forms for mixed-language text. The family has eight weights with matching italics.
+Moniker: sarabun
+Tags:
+- font
+- fonts
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

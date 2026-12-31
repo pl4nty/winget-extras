@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.CrimsonPro
+PackageVersion: '1.004'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-Black.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-BlackItalic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-Bold.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-BoldItalic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-ExtraBold.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-ExtraBoldItalic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-ExtraLight.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-ExtraLightItalic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-Italic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-Light.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-LightItalic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-Medium.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-MediumItalic.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-Regular.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-SemiBold.otf
+- RelativeFilePath: CrimsonPro-936c8c419690d16844f9547c86c2136464cf6063\fonts\otf\CrimsonPro-SemiBoldItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/CrimsonPro/archive/936c8c419690d16844f9547c86c2136464cf6063.zip
+  InstallerSha256: B97688C91BB41AF1BFD3882EBDF6D8B7C9617EEDB98CFA4683FC48CF56197B29
+ManifestType: installer
+ManifestVersion: 1.28.0

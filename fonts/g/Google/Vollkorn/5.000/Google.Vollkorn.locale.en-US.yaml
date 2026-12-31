@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Vollkorn
+PackageVersion: '5.000'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Friedrich Althausen
+PackageName: Vollkorn
+PackageUrl: https://fonts.google.com/specimen/Vollkorn
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/vollkorn/OFL.txt
+Copyright: © 2017 The Vollkorn Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/vollkorn/OFL.txt
+ShortDescription: Book serif with sturdy strokes and pronounced serifs.
+Description: Vollkorn was designed for reading long passages in print and on screen. The heavier weights bring out the rounded shapes of the serifs in headings.
+Moniker: vollkorn
+Tags:
+- font
+- fonts
+- serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

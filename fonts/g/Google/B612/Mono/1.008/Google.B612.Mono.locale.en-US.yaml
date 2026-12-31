@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.B612.Mono
+PackageVersion: '1.008'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Nicolas Chauveau, Thomas Paillot, Jonathan Favre-Lamarine, Jean-Luc Vinot
+PackageName: B612 Mono
+PackageUrl: https://fonts.google.com/specimen/B612+Mono
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/b612mono/OFL.txt
+Copyright: © 2012 The B612 Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/b612mono/OFL.txt
+ShortDescription: Monospaced typeface designed for aircraft cockpit displays.
+Description: B612 Mono uses distinct letter and number shapes to keep instrument readings legible. Equal character widths align numbers and labels in columns.
+Moniker: b612-mono
+Tags:
+- font
+- fonts
+- monospace
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

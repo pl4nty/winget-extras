@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Vollkorn
+PackageVersion: '5.000'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-Black.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-BlackItalic.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-Bold.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-BoldItalic.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-ExtraBold.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-ExtraBoldItalic.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-Italic.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-Medium.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-MediumItalic.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-Regular.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-SemiBold.ttf
+- RelativeFilePath: Vollkorn-Typeface-332bcd74a6e5a4d6028eede752cec3dee7d371c8\fonts\ttf\Vollkorn-SemiBoldItalic.ttf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/Vollkorn-Typeface/archive/332bcd74a6e5a4d6028eede752cec3dee7d371c8.zip
+  InstallerSha256: 1ACE3C1DC77C5E35FFB51E8DD22A66C13C021B140DD8D1C4103EE1EAD6819662
+ManifestType: installer
+ManifestVersion: 1.28.0
