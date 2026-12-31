@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Slab
+PackageVersion: '2.002'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/robotoslab/issues
+Author: Christian Robertson
+PackageName: Roboto Slab
+PackageUrl: https://fonts.google.com/specimen/Roboto+Slab
+License: Apache-2.0
+LicenseUrl: https://github.com/googlefonts/robotoslab/blob/HEAD/LICENSE.txt
+Copyright: © 2018 The Roboto Slab Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/apache/robotoslab/METADATA.pb
+ShortDescription: Variable slab serif with nine named weights.
+Description: Roboto Slab pairs the curved forms of Roboto with thick, squared serifs. Its weight axis ranges from 100 to 900 and the font includes Latin, Greek and Cyrillic characters.
+Moniker: roboto-slab
+Tags:
+- font
+- fonts
+- serif
+- slab-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

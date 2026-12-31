@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Slab
+PackageVersion: '2.002'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/robotoslab/raw/1be6141f85b68b48c06ccac50d234302d6e59643/fonts/variable/RobotoSlab%5Bwght%5D.ttf
+  InstallerSha256: 786AE192477447D33C6672C3055FBA7CBFE45184C9A79E77A14F15716CA05B16
+ManifestType: installer
+ManifestVersion: 1.28.0

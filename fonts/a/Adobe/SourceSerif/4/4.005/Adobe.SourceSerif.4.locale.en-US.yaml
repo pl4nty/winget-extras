@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Adobe.SourceSerif.4
+PackageVersion: '4.005'
+PackageLocale: en-US
+Publisher: Adobe
+PublisherUrl: https://www.adobe.com/
+PublisherSupportUrl: https://github.com/adobe-fonts/source-serif/issues
+Author: Frank Grießhammer
+PackageName: Source Serif 4
+PackageUrl: https://adobe-fonts.github.io/source-serif/
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/adobe-fonts/source-serif/blob/HEAD/LICENSE.md
+Copyright: © 2014–2023 Adobe.
+CopyrightUrl: https://github.com/adobe-fonts/source-serif/blob/HEAD/LICENSE.md
+ShortDescription: Serif companion to Source Sans with five optical sizes.
+Description: Source Serif 4 has distinct designs for captions, small text, body text, subheadings and display type. Each design includes six weights with matching italics, for a total of 60 styles.
+Moniker: source-serif-4
+Tags:
+- font
+- fonts
+- opentype
+- serif
+- typography
+ReleaseNotes: |-
+  Technical update – the CFF2 variable fonts (.otf) are now hinted.
+  ⚠️ CAUTION:
+  Windows 10 and 11 currently have a major bug handling CFF2 variable fonts that could result in text corruption; we recommend using the TTF files on Windows machines until Microsoft addresses this. Microsoft is aware of the issue.
+  Minor fixes:
+  - solve contextual kerning for the geminated l (#109)
+  - fix hmtx issue in TTF VFs (#110)
+  - fix substitution for io + combining mark (#90)
+ReleaseNotesUrl: https://github.com/adobe-fonts/source-serif/releases/tag/4.005R
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

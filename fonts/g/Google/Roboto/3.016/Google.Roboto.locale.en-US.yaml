@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto
+PackageVersion: '3.016'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/roboto-3-classic/issues
+Author: Christian Robertson, ParaType, Font Bureau
+PackageName: Roboto
+PackageUrl: https://fonts.google.com/specimen/Roboto
+License: OFL-1.1
+LicenseUrl: https://github.com/googlefonts/roboto-3-classic/blob/HEAD/OFL.txt
+Copyright: © 2011 The Roboto Project Authors.
+CopyrightUrl: https://github.com/googlefonts/roboto-3-classic/blob/HEAD/OFL.txt
+ShortDescription: Variable sans serif for interface labels and body text.
+Description: Roboto combines geometric shapes with open curves. Separate upright and italic fonts let you adjust weight and width independently, from thin to black and from condensed to regular width.
+Moniker: roboto
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ReleaseNotes: |-
+  What's Changed
+  - Add 18 new glyphs by @m4rc1e in #193
+ReleaseNotesUrl: https://github.com/googlefonts/roboto-3-classic/releases/tag/v3.016
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
