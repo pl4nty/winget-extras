@@ -1,0 +1,119 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: subframe7536.MapleMono.NerdFont.CN
+PackageVersion: '8.1'
+PackageLocale: en-US
+Publisher: subframe7536
+PublisherUrl: https://github.com/subframe7536
+PublisherSupportUrl: https://github.com/subframe7536/Maple-font/issues
+Author: subframe7536
+PackageName: Maple Mono NF CN
+PackageUrl: https://font.subf.dev/en/
+License: OFL-1.1
+LicenseUrl: https://github.com/subframe7536/maple-font/blob/HEAD/OFL.txt
+Copyright: © 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font).
+CopyrightUrl: https://github.com/subframe7536/maple-font/blob/HEAD/OFL.txt
+ShortDescription: Open source monospace font focused on coding, with rounded corners and fine-grained customization options.
+Moniker: maple-mono-nf-cn
+Tags:
+- coding-font
+- font
+- ligatures
+- monospace
+- monospace-font
+- opentype
+- programming-font
+- programming-ligatures
+- typeface
+- typography
+- variable-font
+ReleaseNotes: |-
+  Maple Mono v8.1 is a quick follow-up to v8.0, focused on addressing community feedback, fixing regressions, and improving the font customization experience.
+  Thanks to everyone who reported issues and shared suggestions after the v8.0 release!
+  Visit the website here: https://font.subf.dev
+  Changelog
+
+  Features
+  - Add cv14 and cv15 for alternative upright f and k glyphs #922
+  - Add support for custom tag ligatures in the build system and playground #938
+  - Add --disable-feat to the CLI and Custom Build workflow #935
+  - Refine the letter e for better readability at small sizes #934
+
+  Fixes
+  - Restore missing diagonal strokes in italic ≠ and ≉ #945
+  - Fix incorrect lower-half-black circle and italic arrow glyphs #946 #947
+  - Fix overlapping ligatures, including arrows adjacent to colons #946 #947 #948
+  - Preserve capitalization in custom font family names and fix output replacement on case-insensitive filesystems #939
+  - Fix missing CJK glyphs on the website and incorrect italic CJK rendering in the playground #941 #943
+  - Fix website routing and outdated release downloads
+  - Improve the download guide, playground controls, font export and error recovery
+
+  Build
+  - Fix gftools builds in paths containing spaces
+  - Fix FontForge installation in the Custom Build workflow #949
+  - Fix website builds on forks by downloading CJK base fonts from upstream #951
+
+  Download
+  You can use Interactive Guide choose desired packages.
+
+  Note
+  - Default width publishes the full release matrix. Narrow (NR) and Slim (SL) publish the common compact matrix.
+  - Static output is the default and has no Static suffix. Variable archives use the -VF suffix.
+  - NFMono, NFPropo, NF variable, and CJK hinted/variable packages are published only for the default width.
+  - The complete machine-readable matrix is available in release-manifest.json.
+
+  Default width
+  ────────┬─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────
+  Format  │Ligature (default)                                                   │Normal-Ligature                                                      │No-Ligature                                                          │Normal-No-Ligature
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  Variable│Download                                                             │Download                                                             │Download                                                             │Download
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  TTF     │Download / Hinted                                                    │Download / Hinted                                                    │Download / Hinted                                                    │Download / Hinted
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  OTF     │Download                                                             │Download                                                             │Download                                                             │Download
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  WOFF2   │Download                                                             │Download                                                             │Download                                                             │Download
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  NF      │Download (NFMono / NFPropo) / Hinted / Variable                      │Download (NFMono / NFPropo) / Hinted / Variable                      │Download (NFMono / NFPropo) / Hinted / Variable                      │Download (NFMono / NFPropo) / Hinted / Variable
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  NF-CN   │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  NF-TC   │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  NF-JP   │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable
+  ────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────
+  NF-KR   │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable                                         │Download / Hinted / Variable
+  ────────┴─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────
+
+  Narrow width (NR)
+  Click me to expand
+  Compact release: common base packages and unhinted NF-CJK packages.
+  ────────┬──────────────────────────┬──────────────────────────┬──────────────────────────┬──────────────────────────
+  Format  │Ligature (default)        │Normal-Ligature           │No-Ligature               │Normal-No-Ligature
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  Variable│Download                  │Download                  │Download                  │Download
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  TTF     │Download / Hinted         │Download / Hinted         │Download / Hinted         │Download / Hinted
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  OTF     │Download                  │Download                  │Download                  │Download
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  WOFF2   │Download                  │Download                  │Download                  │Download
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  NF      │Download / Hinted         │Download / Hinted         │Download / Hinted         │Download / Hinted
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  NF-CN   │Download                  │Download                  │Download                  │Download
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  NF-TC   │Download                  │Download                  │Download                  │Download
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  NF-JP   │Download                  │Download                  │Download                  │Download
+  ────────┼──────────────────────────┼──────────────────────────┼──────────────────────────┼──────────────────────────
+  NF-KR   │Download                  │Download                  │Download                  │Download
+  ────────┴──────────────────────────┴──────────────────────────┴──────────────────────────┴──────────────────────────
+
+  Slim width (SL)
+  Click me to expand
+  Compact release: common base packages and unhinted NF-CJK packages.
+ReleaseNotesUrl: https://github.com/subframe7536/maple-font/releases/tag/v8.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
