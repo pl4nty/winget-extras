@@ -1,0 +1,125 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WinDirStat.WinDirStat
+PackageVersion: 2.10.9
+ReleaseDate: 2027-01-01
+Installers:
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x86
+  InstallerType: msix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_x86.msix
+  InstallerSha256: 297AE56C2634E3C18B705F29491FAAC3F4A2C27204AE4228F8AB5F2DD28A3C35
+  SignatureSha256: 83551A9A75C41F6745BFAE39712EE1A1F77B758292CC41E038FDB526A11ACB75
+  UpgradeBehavior: install
+  PackageFamilyName: WinDirStatTeam.WinDirStat_fwg4687h5hqam
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\WinDirStatTeam.WinDirStat_2.10.9.0_x86__fwg4687h5hqam'
+- Architecture: x86
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-x86.msi
+  InstallerSha256: DDB9E120381A84E134DD5E9650136B7DD6CE6A55F445B3BB6A0A989C72019478
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{57A73F6D-FC3C-4ED3-B35A-503209B2DB21}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{57A73F6D-FC3C-4ED3-B35A-503209B2DB21}'
+    UpgradeCode: '{46F106C9-090C-43D0-8815-D03BA9FA55A9}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\WinDirStat'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: x86\WinDirStat.exe
+    PortableCommandAlias: windirstat
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat.zip
+  InstallerSha256: C656D53B2CD60109621213FFA39D498717EEA2C814EACB638112144A4D2A0901
+  UnsupportedOSArchitectures:
+  - x64
+  - arm64
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_x64.msix
+  InstallerSha256: 244C8FCADC5E21B635A3B26E51F07B68C8A2E56CCA44E088F88A7C221104136D
+  SignatureSha256: DF0FE446B113654BF08B047DA321A24C177BB10C982BED44DEDAA267EA51663B
+  UpgradeBehavior: install
+  PackageFamilyName: WinDirStatTeam.WinDirStat_fwg4687h5hqam
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\WinDirStatTeam.WinDirStat_2.10.9.0_x64__fwg4687h5hqam'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-x64.msi
+  InstallerSha256: 52F74CC55178ED5C0934AEBC9E4304C1CB1532B07D63F0AB455D250D6BC03A10
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{29CDF3D0-3072-4261-B205-622146853882}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{29CDF3D0-3072-4261-B205-622146853882}'
+    UpgradeCode: '{46F106C9-090C-43D0-8815-D03BA9FA55A9}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinDirStat'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: x64\WinDirStat.exe
+    PortableCommandAlias: windirstat
+  - RelativeFilePath: x86\WinDirStat.exe
+    PortableCommandAlias: windirstatx86
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat.zip
+  InstallerSha256: C656D53B2CD60109621213FFA39D498717EEA2C814EACB638112144A4D2A0901
+  UnsupportedOSArchitectures:
+  - arm64
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: arm64
+  InstallerType: msix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_arm64.msix
+  InstallerSha256: D1E2CA253C5020A8483721C03A3FFAA5F080F80854B39719BFA0A637F1E99684
+  SignatureSha256: D8B52060205218A68BA0C268CF818CAF109550C3F75E511CE47FDDDD1EFE9BEA
+  UpgradeBehavior: install
+  PackageFamilyName: WinDirStatTeam.WinDirStat_fwg4687h5hqam
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\WinDirStatTeam.WinDirStat_2.10.9.0_arm64__fwg4687h5hqam'
+- Architecture: arm64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-arm64.msi
+  InstallerSha256: 5F7F2C9E00A277483782A682ADE1B64896B78D6F9D6EEB9C62D609F348C56DAE
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{66653195-A278-4FCC-8E13-2FC345904668}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{66653195-A278-4FCC-8E13-2FC345904668}'
+    UpgradeCode: '{46F106C9-090C-43D0-8815-D03BA9FA55A9}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinDirStat'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: arm64\WinDirStat.exe
+    PortableCommandAlias: windirstat
+  - RelativeFilePath: x64\WinDirStat.exe
+    PortableCommandAlias: windirstatx64
+  - RelativeFilePath: x86\WinDirStat.exe
+    PortableCommandAlias: windirstatx86
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat.zip
+  InstallerSha256: C656D53B2CD60109621213FFA39D498717EEA2C814EACB638112144A4D2A0901
+ManifestType: installer
+ManifestVersion: 1.28.0
