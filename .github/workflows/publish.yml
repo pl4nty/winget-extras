@@ -106,7 +106,7 @@ jobs:
             env:
               TEMP: ${{ runner.temp }}
 
-          - uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+          - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
             if: github.ref == 'refs/heads/main'
             with:
               client-id: ${{ vars.AZURE_CLIENT_ID }}
@@ -114,9 +114,9 @@ jobs:
               subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
 
           - name: Install Tools
-            uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+            uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
             with:
-              version: 2026.12.16
+              version: 2026.12.21
               install_args: rclone aqua:vcsjones/AzureSignTool
 
       - name: Sign source package
