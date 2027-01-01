@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.OxygenMono
+PackageVersion: '0.201'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/90abd17b4f97671435798b6147b698aa9087612f/ofl/oxygenmono/OxygenMono-Regular.ttf
+  InstallerSha256: DCC671DA93F7FC31F2E7A4A7C058C815C1EAEC6A3D27792E18EDFF4D3BF539F0
+ManifestType: installer
+ManifestVersion: 1.28.0

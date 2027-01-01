@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Dosis
+PackageVersion: '3.002'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/59f86d8fc9353b362d45c981917024bc45a64145/ofl/dosis/Dosis%5Bwght%5D.ttf
+  InstallerSha256: B2238EEF0B3464904FED097EF274C704BC63D21407369B7D7A5BE7B0821A0E82
+ManifestType: installer
+ManifestVersion: 1.28.0

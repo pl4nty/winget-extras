@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Actor
+PackageVersion: '1.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Thomas Junold
+PackageName: Actor
+PackageUrl: https://fonts.google.com/specimen/Actor
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/actor/OFL.txt
+Copyright: © 2011 Thomas Junold.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/actor/OFL.txt
+ShortDescription: Sans serif with tall lowercase letters and old-style figures.
+Description: Actor has a high x-height and numerals that rise above or drop below the text line. Its designer recommends generous line spacing.
+Moniker: actor
+Tags:
+- font
+- fonts
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

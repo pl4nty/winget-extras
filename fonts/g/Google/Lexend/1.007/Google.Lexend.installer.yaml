@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Lexend
+PackageVersion: '1.007'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/beda156f5a2abc96ec52442f60bb1ab4d122e38d/ofl/lexend/Lexend%5Bwght%5D.ttf
+  InstallerSha256: 3ADD53E641FBC81DA64DA4BB254285E2831B52B029527BC0714E2B9610832EE6
+ManifestType: installer
+ManifestVersion: 1.28.0

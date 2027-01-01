@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Serif
+PackageVersion: '1.008'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: variable\RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf
+- RelativeFilePath: variable\RobotoSerif[GRAD,opsz,wdth,wght].ttf
+ReleaseDate: 2023-02-28
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/roboto-serif/releases/download/v1.008/RobotoSerifFonts-v1.008.zip
+  InstallerSha256: 366F437312F40A0039D6719E6493D64828A982AC2734F9618F4C07C8684B6984
+ManifestType: installer
+ManifestVersion: 1.28.0

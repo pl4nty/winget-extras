@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.MPlus.1.Code
+PackageVersion: '1.100'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Coji Morishita
+PackageName: M PLUS 1 Code
+PackageUrl: https://fonts.google.com/specimen/M+PLUS+1+Code
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/mplus1code/OFL.txt
+Copyright: © 2021 The M+ FONTS Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/mplus1code/OFL.txt
+ShortDescription: Monospaced Japanese font for source code.
+Description: M PLUS 1 Code pairs fixed-width Latin characters with full-width Japanese glyphs so code and comments align in columns. The stroke weight is adjustable.
+Moniker: m-plus-1-code
+Tags:
+- font
+- fonts
+- monospace
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

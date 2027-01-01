@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Mono
+PackageVersion: '3.001'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-Bold.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-BoldItalic.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-Italic.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-Light.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-LightItalic.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-Medium.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-MediumItalic.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-Regular.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-Thin.otf
+- RelativeFilePath: RobotoMono-3.001\fonts\otf\RobotoMono-ThinItalic.otf
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/googlefonts/RobotoMono/archive/refs/tags/v3.001.zip
+  InstallerSha256: 7807328108B423FFF7150EB58A44312949D21CEC07B352B44A08203F18E42B61
+ManifestType: installer
+ManifestVersion: 1.28.0

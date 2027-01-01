@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Cantor
+PackageVersion: 26.12.2732
+InstallerType: nullsoft
+Scope: machine
+ProductCode: cantor
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- DisplayVersion: 26.12.0
+  ProductCode: cantor
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\cantor'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/cantor/release-26.12/windows/cantor-release_26.12-2732-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: C1FE43865B028878488A03DB77F1E0B1E76D2FB85ED739E1325675F0231EBB5E
+ManifestType: installer
+ManifestVersion: 1.28.0

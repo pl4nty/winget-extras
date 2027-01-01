@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EnkleSystemer.ENKRegnskap
+PackageVersion: 3.16.1
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{5BDEEDBC-CE46-4240-A299-F412AB6880F8}'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- Publisher: Enkle Systemer AS
+  ProductCode: '{5BDEEDBC-CE46-4240-A299-F412AB6880F8}'
+  UpgradeCode: '{70F6D435-BEC1-5123-A68E-129FDE21506D}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ENK-elt regnskap'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://enkregnskap.no/last-ned/ENK-elt-regnskap-windows.msi
+  InstallerSha256: F995FDA052BF30B3D660F82DEA6E65D0869CBAD4A9D7457A2555CF21BE1EE0A5
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.CoveredByYourGrace
+PackageVersion: 2015.03.06
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Kimberly Geswein
+PackageName: Covered By Your Grace
+PackageUrl: https://fonts.google.com/specimen/Covered+By+Your+Grace
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/coveredbyyourgrace/OFL.txt
+Copyright: © 2010 Kimberly Geswein.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/coveredbyyourgrace/OFL.txt
+ShortDescription: Handwritten typeface based on a teacher’s handwriting.
+Description: Covered By Your Grace has long, loose strokes and irregular letter sizes. It gives labels and notes the appearance of writing with a marker.
+Moniker: covered-by-your-grace
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

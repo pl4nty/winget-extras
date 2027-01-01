@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.HammersmithOne
+PackageVersion: '1.003'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/ff6fd2655deb043f1aee47a842525ad6533e0268/ofl/hammersmithone/HammersmithOne-Regular.ttf
+  InstallerSha256: 6FAF4E9A59A2B25E1016C4E47CF4DA4A494D07AEE15DC2F708A88CAAE015FF8A
+ManifestType: installer
+ManifestVersion: 1.28.0

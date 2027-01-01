@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.BlackHanSans
+PackageVersion: '1.001'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Zess Type
+PackageName: Black Han Sans
+PackageUrl: https://fonts.google.com/specimen/Black+Han+Sans
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/blackhansans/OFL.txt
+Copyright: © 2015 The Black Han Sans Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/blackhansans/OFL.txt
+ShortDescription: Heavy Korean sans serif for display text.
+Description: Black Han Sans adapts the Hangul forms of ZBLACK Original for headlines. Thick strokes and compact spacing give short titles a dark, even texture.
+Moniker: black-han-sans
+Tags:
+- font
+- fonts
+- sans-serif
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

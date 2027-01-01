@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Whisper
+PackageVersion: '1.010'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Robert Leuschke
+PackageName: Whisper
+PackageUrl: https://fonts.google.com/specimen/Whisper
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/whisper/OFL.txt
+Copyright: © 1993-2022 The Whisper Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/whisper/OFL.txt
+ShortDescription: Calligraphic script with a slanted baseline rhythm.
+Description: Whisper pairs connected lowercase letters with sweeping capitals. Its thin upstrokes and heavier downstrokes follow the movement of a pen.
+Moniker: whisper
+Tags:
+- font
+- fonts
+- handwriting
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

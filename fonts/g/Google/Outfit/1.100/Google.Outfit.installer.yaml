@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Outfit
+PackageVersion: '1.100'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/5f246070882b903ed95a911dba83d9d4a6836152/ofl/outfit/Outfit%5Bwght%5D.ttf
+  InstallerSha256: FC7287273E66929776E2BA54F144FE699080BEC29F61BF649D70D871468AEADE
+ManifestType: installer
+ManifestVersion: 1.28.0

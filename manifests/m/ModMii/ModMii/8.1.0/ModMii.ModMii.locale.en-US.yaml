@@ -1,0 +1,70 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ModMii.ModMii
+PackageVersion: 8.1.0
+PackageLocale: en-US
+Publisher: ModMii
+PublisherUrl: https://github.com/modmii
+PublisherSupportUrl: https://github.com/modmii/modmii.github.io/issues
+PackageName: ModMii (Portable)
+PackageUrl: https://modmii.github.io/
+License: Proprietary
+ShortDescription: Able to download all the files needed to modify ANY Wii, WiiU or vWii.
+Description: |-
+  Able to download all the files needed to modify ANY Wii, WiiU or vWii.
+
+  As of July 6, 2026, the Winget package is known to trigger Windows Security, which is known to be a false positive.
+Moniker: modmii
+Tags:
+- bootmii
+- d2x-cios-installer
+- gamingconsoles
+- homebrew
+- nanddumper
+- nintendo-wii
+- nintendowii
+- sneek
+- softmodding
+- usbloadergx
+- vwii
+- wadmanager
+- wii-u
+- wiiu
+ReleaseNotes: |-
+  - ModMii can now run on Linux and macOS via Wine 11 or newer! The new ModMiiLinuxHelper.sh script makes installation super easy. A huge thanks to Korbo @korbosoft and blackb0x @wiidev for helping me make this possible!
+  - Windows 7 is back on the guest list! Windows Vista asked, but was denied entry. ModMii now supports Windows 7 and later, including both 32-bit and 64-bit systems (previously Windows 8.1+ and 64-bit only). Thanks blackb0x!
+  - Added Contentbomb as ModMii's default/recommended exploit for Wii and vWii-only modding! Contentbomb doesn't require a game, save file, or MAC address, and supports Wii System Menu versions 2.0–4.3 across all regions, as well as supported vWii versions! Thanks to Layle for this awesome contribution, and for working with me and the Wii homebrew community to make the exploit easier to use! See Layle's original announcement and follow-up for more details.
+  - Other disc-based exploits remain available on the download pages but are no longer included in Wizards/Guides. ModMii no longer asks users which exploit they'd prefer, and users no longer need their console's MAC address when following the recommended modding path. As a result, the Abstinence Wizard no longer needs to ask for the console region, and the HackMii Solutions Wizard no longer requires the console region or System Menu version. The Browser Exploit continues to be used for Wii U modding, while str2hax and Wilbrand remain available as alternative exploit options for Wii modding.
+  - WiiPy and ThemeWii have been fully replaced by rustwii, which is now bundled with ModMii. This also improves compatibility with Wine and older systems. Thanks NinjaCheetah!
+  - Reworked ModMii's installer and uninstaller using Inno Setup (thanks Korbo!). The installer is smaller, no longer requires admin rights, and the uninstaller can also clean up installations made using the portable ZIP or older installers. Context-menu integration and file associations are now supported.
+  - Added IdentifyMii, a new NAND tool that can determine whether two NAND backups came from the same console.
+  - Inspector Wadget now includes a Log option to save WAD information to a text file for easier comparison. Its output can also include MD5 and SHA1 hashes of the complete WAD file.
+  - ModMii's WAD Modifier can now build and inject a custom forwarder DOL in one step.
+  - Updated ModMii's Download pages with various improvements, including tabs, search, and queue management (thanks Korbo!).
+  - Dolphin's download is now auto-updating, and Tiny Wii Backup Manager (TWBM) downloads now select the most appropriate version based on processor architecture (thanks mq1!). WBM and GCBM have been replaced by TWBM in the guides, but remain available on Download Page 5. Diskitude was also replaced by a faster alternative, WinDirStat. WiiLink Patcher has also been replaced with its GUI version.
+  - Various guide improvements, including updated videos and links, support for Wine, and guides optimized for mobile viewing. Generated guides are now also copied to the Desktop, and guide sections now have anchor IDs, making it easier to link directly to specific sections.
+  - Adjusted SysCheck Updater's handling of stub IOSs. Stub IOS versions are now aligned with official slots where applicable, while v404 continues to be used to correct non-standard IOSs as needed.
+  - Adjusted ModMii's extra brick protection option so when disabled it directs users to install just the stock IOS used by the console's particular System Menu version, rather than installing a patched IOS60 across various System Menu IOS slots. Also, all EmuNANDs built by ModMii now use a stock System Menu IOS instead of a patched one.
+  - Added compatibility checks when injecting CSM theme files into EmuNANDs. ModMii now also displays information on user-provided CSMs, including console type, System Menu version, region, file size, and where possible also theme name, theme ID, spin information, and signature status (retrieved via MyMenuifyMod's GitHub database, thanks scooby74029!). Updated Japanese DarkWii themes (thanks diddy81!) to fix a problem in Wii Options pages.
+  - Updated OpenDolBoot to v0.5 (thanks DacoTaco!). Channels that previously didn't work universally on both Wii and vWii after being converted to use OpenDolBoot's NandLoader can now be converted again and retested. With this update, ModMii will automatically update any previously downloaded versions older than v0.5. Fresh installations of ModMii v8.0.0–8.0.6 have already been using v0.5 since its release, as ModMii always retrieves the latest available version. Also updated ModMii's USBLoader forwarder channel icon texture to match its banner (thanks Korbo!).
+  - Updated ModMii's Wilbrand download to support all System Menu versions instead of just 4.3, and fixed an issue preventing Wilbrand downloads from being saved properly to download queues. Updated the Wilbrand-web URL to AndyRogi's version, while retaining emilydaemon's as a backup.
+  - Added BC to the list of active IOS downloads.
+  - Added support for cleaning up Wilbrand and Letterbomb exploit files, along with all of Layle's newly discovered exploits.
+  - Updated Wii U guides for the latest vWii Compat Title Installer, and streamlined the vWii-only guide to focus on Contentbomb rather than including the Browser Exploit and Aroma.
+  - Switched from SaveMii Mod WUT Port to SaveMii ProcessMod.
+  - Bloopair's Tiramisu folder is now excluded from extraction when using a ModMii Wizard.
+  - ModMii now works on Wine. Coincidentally, so does its developer.
+  Technical Details & Other Changes:
+  - When running under Wine, the blue background is no longer displayed, and default COPY_TO_SD/USB destinations are now saved to the Desktop instead of ModMii's installation/running directory.
+  - Thanks to blackb0x, Wii-tools/Zestig has been updated to work without requiring external DLLs, with improved compatibility across additional and older Windows versions. ModMii uses Zestig to extract NAND.bin backups.
+  - Fixed an issue in DefragMii, ModMii's NAND defragmentation tool, that accidentally disabled a safety check ensuring that an optional newer NAND backup provided to avoid new bad blocks came from the same Wii as the original backup.
+  - Fixed an issue where some drag-and-drop operations failed when using relative file paths.
+  - Optimized hash checking for better performance and support for multiple valid hashes.
+  - Fixed a SysCheck Updater issue where IOS58 was not queued when it was missing from the SysCheck log, Update Active IOSs was disabled, and HBC 1.1.0 or newer was installed.
+  - Fixed issues when comparing some software versions that include versions with different numbers of components (e.g. 2.1 vs. 2.1.1).
+  - Fixed HTML guide pop-up issues (again!). Thanks Julienraptor01 and GABO1423!
+  - Other minor changes, internal cleanup and various additional bug fixes.
+ReleaseNotesUrl: https://github.com/modmii/modmii.github.io/releases/tag/8.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

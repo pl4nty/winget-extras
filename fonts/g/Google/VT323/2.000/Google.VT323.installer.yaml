@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.VT323
+PackageVersion: '2.000'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/eb8781e516576b414603df8cd267c0f21c9b4ee2/ofl/vt323/VT323-Regular.ttf
+  InstallerSha256: CF4DE751ADA78CEAC033DBE16A687742939995B77BC2A052AE17A4957958594D
+ManifestType: installer
+ManifestVersion: 1.28.0

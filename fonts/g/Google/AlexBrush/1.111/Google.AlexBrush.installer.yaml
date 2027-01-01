@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.AlexBrush
+PackageVersion: '1.111'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/3f9fd6d69e4159a8aa05055539ed1acc1b3986a3/ofl/alexbrush/AlexBrush-Regular.ttf
+  InstallerSha256: DF702038D8E27797230C77959C139EEEA38CAC0CAF53E19EA5B513D3B0D3362D
+ManifestType: installer
+ManifestVersion: 1.28.0

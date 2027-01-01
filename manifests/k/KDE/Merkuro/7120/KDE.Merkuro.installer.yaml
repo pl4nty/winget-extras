@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Merkuro
+PackageVersion: '7120'
+InstallerType: nullsoft
+Scope: machine
+ProductCode: merkuro
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- DisplayVersion: 27.03.70
+  ProductCode: merkuro
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\merkuro'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/pim/merkuro/master/windows/merkuro-master-7120-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: 74EC506951AECC6C5A6BA6FEB7CDF40BAD7037377EDDC8EA163BE7D22E00D399
+ManifestType: installer
+ManifestVersion: 1.28.0

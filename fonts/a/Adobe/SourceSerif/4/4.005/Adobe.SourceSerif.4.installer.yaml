@@ -1,0 +1,75 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Adobe.SourceSerif.4
+PackageVersion: '4.005'
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-Black.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-BlackIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-Bold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-BoldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-ExtraLight.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-ExtraLightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-It.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-Light.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-LightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-Regular.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-Semibold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4-SemiboldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-Black.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-BlackIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-Bold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-BoldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-ExtraLight.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-ExtraLightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-It.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-Light.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-LightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-Regular.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-Semibold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Caption-SemiboldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-Black.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-BlackIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-Bold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-BoldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-ExtraLight.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-ExtraLightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-It.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-Light.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-LightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-Regular.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-Semibold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Display-SemiboldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-Black.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-BlackIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-Bold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-BoldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-ExtraLight.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-ExtraLightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-It.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-Light.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-LightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-Regular.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-Semibold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4SmText-SemiboldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-Black.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-BlackIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-Bold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-BoldIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-ExtraLight.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-ExtraLightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-It.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-Light.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-LightIt.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-Regular.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-Semibold.otf
+- RelativeFilePath: source-serif-4.005_Desktop\OTF\SourceSerif4Subhead-SemiboldIt.otf
+ReleaseDate: 2023-01-20
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/adobe-fonts/source-serif/releases/download/4.005R/source-serif-4.005_Desktop.zip
+  InstallerSha256: 549FDB8F9A682BD06944298621404969F6DE77C2E422FF3B8244A1DCD6A0C425
+ManifestType: installer
+ManifestVersion: 1.28.0

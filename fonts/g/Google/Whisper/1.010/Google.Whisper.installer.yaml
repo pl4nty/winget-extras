@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Whisper
+PackageVersion: '1.010'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/21635fa33f706273ffadc353d1c2f4a0b35e13cd/ofl/whisper/Whisper-Regular.ttf
+  InstallerSha256: F1F415A0DE888897AB638FE6A0547406ECC469901D26AFD06AF619DDB4C623EC
+ManifestType: installer
+ManifestVersion: 1.28.0

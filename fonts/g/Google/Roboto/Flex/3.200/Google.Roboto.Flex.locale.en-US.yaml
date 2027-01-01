@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Roboto.Flex
+PackageVersion: '3.200'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/googlefonts/roboto-flex/issues
+Author: Font Bureau, David Berlow, Santiago Orozco, Irene Vlachou, Ilya Ruderman, Yury Ostromentsky, Mikhail Strukov
+PackageName: Roboto Flex
+PackageUrl: https://fonts.google.com/specimen/Roboto+Flex
+License: OFL-1.1
+LicenseUrl: https://github.com/googlefonts/roboto-flex/blob/HEAD/OFL.txt
+Copyright: © 2017 The Roboto Flex Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/robotoflex/OFL.txt
+ShortDescription: Variable sans serif with 13 axes for adjusting letterforms.
+Description: Roboto Flex lets you adjust weight, width, slant and optical size in a single font. The grade axis changes stroke thickness without reflowing the text, and additional axes control details such as the height of lowercase letters.
+Moniker: roboto-flex
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ReleaseNotes: Production ready fonts
+ReleaseNotesUrl: https://github.com/googlefonts/roboto-flex/releases/tag/3.200
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

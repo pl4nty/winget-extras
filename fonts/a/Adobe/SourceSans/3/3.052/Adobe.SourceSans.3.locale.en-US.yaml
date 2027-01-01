@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Adobe.SourceSans.3
+PackageVersion: '3.052'
+PackageLocale: en-US
+Publisher: Adobe
+PublisherUrl: https://www.adobe.com/
+PublisherSupportUrl: https://github.com/adobe-fonts/source-sans/issues
+Author: Paul D. Hunt
+PackageName: Source Sans 3
+PackageUrl: https://adobe-fonts.github.io/source-sans/
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/adobe-fonts/source-sans/blob/HEAD/LICENSE.md
+Copyright: © 2010–2024 Adobe.
+CopyrightUrl: https://github.com/adobe-fonts/source-sans/blob/HEAD/LICENSE.md
+ShortDescription: Sans serif family designed for user interfaces.
+Description: Source Sans 3 has open letterforms and compact vertical spacing for text in menus, labels and paragraphs. The family includes seven weights from ExtraLight to Black, each with a matching italic.
+Moniker: source-sans-3
+Tags:
+- font
+- fonts
+- opentype
+- sans-serif
+- user-interface
+ReleaseNotes: |-
+  Source Sans 3, version 3.052 created 2023/03/30
+  Adds Medium weight requested by user. (GitHub issue #253)
+  Updates the design of several glyphs to arrive at more compact vertical metrics.
+ReleaseNotesUrl: https://github.com/adobe-fonts/source-sans/releases/tag/3.052R
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

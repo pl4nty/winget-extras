@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.JacquesFrancoisShadow
+PackageVersion: '1.003'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Cyreal
+PackageName: Jacques Francois Shadow
+PackageUrl: https://fonts.google.com/specimen/Jacques+Francois+Shadow
+License: OFL-1.1-RFN
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/jacquesfrancoisshadow/OFL.txt
+Copyright: © 2011 Cyreal.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/jacquesfrancoisshadow/OFL.txt
+ShortDescription: Shadowed display serif based on Jacques Francois.
+Description: Jacques Francois Shadow traces the edges of each letter with an offset shadow. The open interiors give large headings the appearance of engraved lettering.
+Moniker: jacques-francois-shadow
+Tags:
+- display
+- font
+- fonts
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

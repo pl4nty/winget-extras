@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Moderustic
+PackageVersion: '2.120'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Tural Alisoy
+PackageName: Moderustic
+PackageUrl: https://fonts.google.com/specimen/Moderustic
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/moderustic/OFL.txt
+Copyright: © 2023 The Moderustic Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/moderustic/OFL.txt
+ShortDescription: Variable sans serif designed for user interfaces.
+Description: Moderustic combines open letterforms with low stroke contrast. Its weight axis supports both compact interface labels and larger headings.
+Moniker: moderustic
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

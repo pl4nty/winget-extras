@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Murecho
+PackageVersion: '1.010'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/15010ad77ab4506015ff78788f3991db34a94ded/ofl/murecho/Murecho%5Bwght%5D.ttf
+  InstallerSha256: 3A273C2F11E0164F829BC15C0689E587FE34D1493FF167D5AFFF8FE71A29E667
+ManifestType: installer
+ManifestVersion: 1.28.0

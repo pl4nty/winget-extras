@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Google.Oswald
+PackageVersion: '4.103'
+PackageLocale: en-US
+Publisher: Google LLC
+PublisherUrl: https://about.google/
+PublisherSupportUrl: https://github.com/google/fonts/issues
+Author: Vernon Adams, Kalapi Gajjar, Cyreal
+PackageName: Oswald
+PackageUrl: https://fonts.google.com/specimen/Oswald
+License: OFL-1.1
+LicenseUrl: https://github.com/google/fonts/blob/HEAD/ofl/oswald/OFL.txt
+Copyright: © 2016 The Oswald Project Authors.
+CopyrightUrl: https://github.com/google/fonts/blob/HEAD/ofl/oswald/OFL.txt
+ShortDescription: Condensed sans serif for headlines and screen text.
+Description: Oswald adapts the proportions of Alternate Gothic for digital displays. Its narrow letterforms fit long headings into a limited width.
+Moniker: oswald
+Tags:
+- font
+- fonts
+- sans-serif
+- variable-font
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

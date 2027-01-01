@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.Comfortaa
+PackageVersion: '3.105'
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/0c01af346718560354ea183d63169c8269bc76a2/ofl/comfortaa/Comfortaa%5Bwght%5D.ttf
+  InstallerSha256: 0FC3F45DC48B614DB9C39181502544B37217ECBF8BEE2FB35886992BC96C5BD3
+ManifestType: installer
+ManifestVersion: 1.28.0

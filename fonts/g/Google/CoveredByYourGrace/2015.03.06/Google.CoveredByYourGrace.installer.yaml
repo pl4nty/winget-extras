@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Google.CoveredByYourGrace
+PackageVersion: 2015.03.06
+InstallerType: font
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/google/fonts/raw/90abd17b4f97671435798b6147b698aa9087612f/ofl/coveredbyyourgrace/CoveredByYourGrace.ttf
+  InstallerSha256: 8A7E5687A4F9AAD95243EB28CDC624009A335E0DE5175113BC5F1348A4D67FD7
+ManifestType: installer
+ManifestVersion: 1.28.0
