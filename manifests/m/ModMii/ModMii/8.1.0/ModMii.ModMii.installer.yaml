@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ModMii.ModMii
+PackageVersion: 8.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ModMii.exe
+  PortableCommandAlias: modmii
+- RelativeFilePath: ModMiiSkin.exe
+  PortableCommandAlias: modmiiskin
+ReleaseDate: 2026-12-30
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/modmii/modmii.github.io/releases/download/8.1.0/ModMii.zip
+  InstallerSha256: BBC1AE4466C397D0ADE1CE3A9523C69099840DE02D61CDE19081AD1670442998
+ManifestType: installer
+ManifestVersion: 1.28.0
