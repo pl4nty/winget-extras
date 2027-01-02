@@ -1,0 +1,121 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gigaion.Airclone
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: Gigaion, LLC
+PublisherUrl: https://github.com/GigaionLLC
+PublisherSupportUrl: https://github.com/GigaionLLC/Airclone/issues
+PackageName: Airclone
+PackageUrl: https://github.com/GigaionLLC/Airclone
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/GigaionLLC/Airclone/blob/main/LICENSE
+ShortDescription: A modern, intuitive, cross-platform GUI for rclone.
+Description: 'A modern, cross-platform desktop and mobile interface for rclone: browse, transfer, sync, back up and mount 70+ cloud storage systems, or serve the whole app to a browser. Free, open source, no telemetry.'
+Moniker: airclone
+ReleaseNotes: |-
+  Airclone v1.5.0
+  In short
+  - Android: changed files that kept their size are copied now. A two-way task with a folder of the phone needs its first sync again, once.
+  - Every replaced version of a file is kept, not only the last one.
+  - The older Airclone look is gone. Airclone now looks like Windows, macOS or Linux; if you used the older look, it opens in Windows Style and nothing else in your settings changes.
+  - You can choose the rclone version, in every build.
+  - Very large S3 folders load in parts.
+  - New: Keep file details, and a new QR code scanner.
+
+  Three styles, and the older Airclone look is gone
+  The older Airclone look is gone. Airclone now looks like Windows, macOS or Linux: choose Windows Style,
+  macOS Style or Linux Style, each in light and dark. (The iPhone and iPad version has Windows Style and
+  Linux Style; macOS Style is not in that build.)
+  If you used the older Airclone look, Airclone opens in Windows Style and shows once that the older look is
+  gone. The page suggests Windows Style as well. You can pick another style at any time in Settings → Appearance.
+  Nothing else in your settings changes: your clouds, saved tasks, connections, folders and other preferences
+  stay as they are. Tabs were not brought back in the older look after a restart, so there were none to carry over;
+  in Windows, macOS and Linux Style, tabs continue as before.
+  If you already chose Windows, macOS or Linux Style, it stays your choice.
+
+  Android: changed files of the same size
+  Since Android was first supported (July 2026), Airclone there compared files on the phone by size only. A file
+  that was changed without changing its size (on the phone or in the cloud) was not
+  copied, and a sync reported success while the old file stayed. Move was not affected,
+  nor was a quick copy of a folder. Where your phone allows file times to be set, Airclone
+  now compares them and keeps them.
+  - A two-way task with a folder of the phone needs its first sync again, once. It does
+    not run by itself until you have started it. Files deleted on one side since the last
+    run come back. Every file that this run replaces is kept, on each side, in a folder
+    Airclone kept <date and time>, a new one for every attempt. The result and the task's
+    history name it, and the task leaves exactly these folders alone from then on. Look
+    there: a newer time can belong to an older copy.
+  - With Skip newer, from the phone to the cloud: files that an older Airclone copied to
+    this phone carry the time of the copy and can look newer than they are.
+  - One-way transfers need nothing. Files that had once been copied to the phone by
+    Airclone carry the time of that copy. Where the storage has checksums they are checked
+    against them at every run and not sent again; where it has none (an encrypted remote),
+    a sync or copy back sends each of them once more. Such a file replaces what is
+    in the cloud, so a dry run or Skip newer first helps where files were also edited there. Photos and other files made on the
+    phone are not sent again.
+  - A copy from the phone now replaces a file of the same size that was changed in the
+    cloud, as the computer versions do.
+  - Some older phones (seen on Android 8) do not allow file times to be set. There Airclone
+    compares checksums where both sides have them; where not, the transfer window and the
+    result say that only the size is compared. A two-way task made before keeps comparing by
+    size until you use "Do the first sync again". "Keep file details" is not offered for a copy
+    to such a phone, and a saved task that has it on copies without the details.
+
+  Fixed: your files
+  - Two-way tasks run from the command line, including Windows schedules that run while
+    Airclone is closed: a task whose first run was never made in the app was run as a
+    first run at every run, with the winner saved in the task (the left side unless you
+    changed it). That could bring back deleted files and replace newer ones. It is now not run at all. Open Airclone and run the task once;
+    after that the schedule works as usual.
+  - Replaced files: backups and "Keep replaced files" kept only the last replaced copy of a file, because each one had the same name. Now every one is kept, with its date and time in the name (report.replaced-20261230-141502123.pdf), until you clean up. Each takes up space in your storage. Clean up old versions counts age from the replacement; before, it used the file's own age and could delete a copy replaced the same day. Copies kept by older versions stay as they are, and for those the file's own age still counts.
+  - Clean up old versions could delete a file of yours named like a kept copy (notes.replaced.txt beside notes.txt). Names without a date are now left alone unless you tick Delete these too.
+  - Clean up old versions refused altogether above 500. Now it deletes the 500 oldest, says before you confirm how many there are in all, can be run again for the rest and has a Stop button.
+  - Edit on a saved task: a folder of the phone (or of a disk other than your home folder) came up as "Not chosen yet" and the task could not be saved. Both places are now filled in.
+
+  Choose the rclone version
+  - Choose a rclone engine version. Every build of Airclone 1.5.0 offers rclone 1.76.1, 1.75.2, 1.74.4 and 1.73.5; choose in Settings. On Google Play an older version is downloaded when you choose it. A direct Windows, macOS or Linux download also offers a beta. Older versions have known security holes, which Airclone says before the change, do not extract archives, do not do two-way sync and do not act on links on this computer. On iPhone, iPad and the Mac App Store, a different version takes effect after Airclone restarts.
+  - The downloads are larger, because four rclone versions are inside: about 115 MB for the unsigned iPhone and iPad app (was 48.6 MB), about 259.6 MB for the Mac App Store app zipped (was 100.6 MB), about 133 MB for the Android arm64 APK (was 57 MB), about 305 MB for the Windows zip (about 215 MB installer, about 308 MB MSIX), about 562 MB for the Mac zip (about 433 MB DMG), and about 310 MB for the Linux x64 tar.gz (about 381 MB AppImage, about 228 MB Flatpak). From Google Play, an older version is downloaded only when you choose it.
+  - On a Mac with the direct download of 1.4.2 or older, get this version by hand, once. The updater in those versions refuses a file this large. Download the DMG below and replace Airclone in Applications; your clouds and settings stay. Later updates work from inside the app again.
+
+  Very large S3 folders
+  On an S3 connection, a very large folder now loads in parts instead of waiting for the whole listing. The first 5,000 items appear after a few seconds, more load as you scroll or press Load more, up to 100,000. Stop stops loading and keeps the rows already shown, and Name starts with asks S3 for that prefix.
+  It works for S3 connections, including ones saved by earlier versions of Airclone; other clouds keep the normal listing. While the listing is only part of the folder, sorting, search and Select all cover only the loaded files, and the notice in the file area says so.
+
+  Also new
+  - Keep file details (metadata). A new box in the transfer window, off unless you
+    tick it. It does what rclone's --metadata does: permissions, owner, extra
+    attributes and cloud details are copied with the file, where both sides support
+    them. A later change to these details alone is not copied.
+  - Use this choice for new tasks remembers the box for new transfer windows. Saved
+    tasks stay as they are. Copies started without that window, such as paste or drag
+    and drop, do not use it.
+  - Web UI: exporting your config, as a file or a QR code, now works. Importing is
+    done in the app on the computer, so those buttons are gone there.
+
+  A new QR code scanner
+  - Import QR Config scans with an open-source scanner, on Android phones and tablets,
+    iPhone, iPad and the direct-download Mac app.
+  - It uses the camera only, not the microphone or your photos.
+  - Android: if you refuse the camera once, Try again asks you again.
+  - On Android, Google's scanning library is gone.
+
+  Also fixed
+  - A normal start of the engine no longer leaves a warning “no answer from the engine for core/version” in the problem report. A start that really fails is still reported, with its cause.
+  - Deleting a folder in a large S3 folder: Airclone no longer lists the whole parent folder to check that the deleted folder is gone, so deleting it is quick.
+  - Settings on a phone: changing light or dark, or the style, now updates the open page at once.
+  - Saved tasks: the options window of Edit and New task says Save, not Run, and Edit no longer offers a dry run that would be saved with the task. The empty list no longer says "Press Split" on a phone.
+  - Import QR Config: after a large import, the list of what was imported did not scroll, so the rows below the screen and the Done button could not be reached.
+  - Phones: in Saved tasks the text of a task was squeezed to one letter per line and its buttons were out of reach.
+  - Android: the problem report no longer lists a missing extra file attribute as an error.
+  - Copy / Move / Sync selection… works with single files. It failed for every selected file ("It is not there any more"), on all systems. Folders were not affected.
+  - Android: Settings no longer shows -DEV after the version of the built-in rclone.
+  - Android: after some system changes, such as turning on bold text, Back could leave the app although a window or folder was open.
+  - Web UI: on storage that moves files itself, a move that would replace files now says that the browser cannot do it, where it could stay listed under Transfers without ever starting. Copy and then delete the originals, or move them in the app on the computer.
+  - When an AI assistant ran a saved two-way or dry-run task, the Assistant's activity list could show a good run as failed.
+  - A two-way task whose first run failed and then succeeded with Retry was still
+    asked for its first run.
+ReleaseNotesUrl: https://github.com/GigaionLLC/Airclone/releases/tag/v1.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
