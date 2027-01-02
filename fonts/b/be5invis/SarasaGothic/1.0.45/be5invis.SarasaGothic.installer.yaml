@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: be5invis.SarasaGothic
+PackageVersion: 1.0.45
+InstallerType: zip
+NestedInstallerType: font
+NestedInstallerFiles:
+- RelativeFilePath: Sarasa-SuperTTC.ttc
+ReleaseDate: 2027-01-02
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.45/Sarasa-SuperTTC-1.0.45.zip
+  InstallerSha256: A6A0D180424E1632B1D3002085AE8CF584DFF07FAC1BBBB33DD31B980A18AB5C
+ManifestType: installer
+ManifestVersion: 1.28.0
