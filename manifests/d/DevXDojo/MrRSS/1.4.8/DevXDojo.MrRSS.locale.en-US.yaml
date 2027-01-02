@@ -1,0 +1,84 @@
+# Created by Anthelion using komac v0.0.95
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevXDojo.MrRSS
+PackageVersion: 1.4.8
+PackageLocale: en-US
+Publisher: DevXDojo
+PublisherUrl: https://github.com/DevXDojo
+PublisherSupportUrl: https://github.com/DevXDojo/MrRSS/issues
+PackageName: MrRSS
+PackageUrl: https://github.com/DevXDojo/MrRSS
+License: GPL-3.0-only
+LicenseUrl: https://github.com/DevXDojo/MrRSS/blob/main/LICENSE
+Copyright: © Ch3nyang.
+ShortDescription: Desktop RSS feed reader.
+Moniker: mrrss
+Tags:
+- ai
+- atom
+- feed-reader
+- feeds
+- rss
+- rss-reader
+ReleaseNotes: |-
+  English
+
+  Added
+  - Android release APKs and iOS packages for compatible jailbroken devices.
+  - Read desktop article chat replies as they arrive from compatible OpenAI Chat Completions and DeepSeek endpoints. (#1361) (@shouzhuoshouzhuo)
+  - Send individual local subscriptions to FreshRSS or Miniflux, or choose one server to receive newly added public feeds on sync. Confirm server unsubscriptions from the feed menu and keep the local articles. (#1355)
+
+  Changed
+  - Redesigned mobile navigation, reading, settings and dialogs for touch.
+  - Remember the reading voice on each device. Online and Windows SAPI voices still require confirmation for each reading session. (#1347, #1354)
+
+  Fixed
+  - Reduce FreshRSS timeouts on large libraries by saving smaller pages as they arrive, fetching up to three feeds at once and reusing read and favorite state within a sync. (#1359)
+  - Refresh each feed at its calculated interval in intelligent mode. A single scheduler handles automatic refreshes across open readers and applies mode changes without a restart. (#1371)
+  - Decode legacy Chinese pages before preparing the in-app webpage preview. (#1368)
+  - Honor the documented favorite and read_later article filters and reject unknown filters with HTTP 400. (#1366, #1367) (@FilipNowakowicz)
+  - Restore Microsoft Edge translation after the authorization endpoint was removed. (#1370) (@Claniel)
+  - Decode HTML entities and count Unicode characters when generating titles for untitled posts. (#1376) (@juno-kyojin)
+  - Fix Linux ARM64 AppImage packaging, authenticate Task setup and offer Intel build machines for macOS and iOS when Apple Silicon capacity is limited. (#1365)
+
+  Security
+  - Restrict custom stylesheet storage to the managed CSS file.
+  - Limit media, webpage and XPath previews to public web destinations, including redirects. XPath previews can use the application proxy only.
+  - Update domutils in the Cypress test toolchain to address excessive CPU and memory use and stack overflows when parsing complex documents.
+  - Before upgrading Docker or a network server, set a strong MRRSS_SERVER_PASSWORD. Sign in as mrrss in the browser or use the password as a Bearer token. The server now listens on loopback by default. Use HTTPS for network access. Deployment guide
+  - Set MRRSS_OBSIDIAN_VAULT on the server to enable exports to an existing vault. Exports now keep existing notes and number new files with the same title.
+  - Limit server custom translation requests to public web endpoints. Use the final URL directly for custom translators.
+  - Update glob, minimatch and ws in the frontend development tools.
+
+  中文
+
+  新增
+  - 提供 Android 正式版 APK 和越狱设备专用的 iOS 安装包。
+  - 桌面端文章对话支持流式显示回答，适用于兼容 OpenAI Chat Completions 的接口和 DeepSeek。 (#1361) (@shouzhuoshouzhuo)
+  - 支持将单个本地订阅推送到 FreshRSS 或 Miniflux，也可指定一台服务器，在同步时自动接收新增的公开订阅。从订阅菜单确认远端退订后，本地仍保留订阅和文章。 (#1355)
+
+  优化
+  - 重新设计移动端导航、阅读、设置和弹窗，适配触屏操作。
+  - 在当前设备记住上次选择的朗读音色。每次使用在线或 Windows SAPI 音色朗读时仍会请求确认。 (#1347, #1354)
+
+  修复
+  - 缩小 FreshRSS 分页并逐页保存，最多同时拉取三个订阅，复用同一轮同步的已读和收藏状态，减少大批量文章同步超时。 (#1359)
+  - 智能模式按每个订阅源的计算间隔刷新。多个阅读窗口共用后端调度，避免重复触发，切换模式无需重启。 (#1371)
+  - 内置网页预览先识别原网页编码再处理内容，修复部分中文网页乱码。 (#1368)
+  - 文章 API 支持文档中的 favorite 和 read_later 筛选值，未知筛选值返回 HTTP 400。 (#1366, #1367) (@FilipNowakowicz)
+  - 修复授权接口下线后 Microsoft Edge 翻译失效的问题。 (#1370) (@Claniel)
+  - 从无标题文章的正文生成标题时，按 Unicode 字符截取并解码 HTML 实体。 (#1376) (@juno-kyojin)
+  - 修复 Linux ARM64 AppImage 打包失败和安装 Task 时的匿名请求限流问题。Apple Silicon 构建机紧张时，可选用 Intel 构建机打包 macOS 和 iOS。 (#1365)
+
+  安全
+  - 自定义样式表的读写和删除仅限应用管理的 CSS 文件。
+  - 媒体、网页和 XPath 预览仅可访问公开网站，重定向也会检查。XPath 预览只支持应用全局代理。
+  - 更新 Cypress 测试工具链中的 domutils，修复处理复杂文档时 CPU、内存消耗过高和栈溢出的问题。
+  - Docker 或网络部署升级前请设置强密码 MRRSS_SERVER_PASSWORD。浏览器使用用户名 mrrss 登录，API 也支持将密码作为 Bearer 令牌。服务默认仅监听本机，网络访问请使用 HTTPS。详见部署指南。
+  - 服务端需通过 MRRSS_OBSIDIAN_VAULT 指定已有仓库才能导出。导出时保留已有笔记，同名文件自动添加序号。
+  - 服务端自定义翻译仅可访问公网网页服务。自定义翻译请直接填写最终地址，避免重定向。
+  - 更新前端开发工具中的 glob、minimatch 和 ws，修复相关安全问题。
+ReleaseNotesUrl: https://github.com/DevXDojo/MrRSS/releases/tag/v1.4.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
